@@ -1,0 +1,16 @@
+{
+ "_id": "fyxwsO4nYELwEE5U",
+ "_key": "!folders!fyxwsO4nYELwEE5U",
+ "name": "Berserker — Beast-paths",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 50,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

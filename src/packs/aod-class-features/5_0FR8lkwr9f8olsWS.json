@@ -1,0 +1,32 @@
+{
+ "_id": "0FR8lkwr9f8olsWS",
+ "_key": "!items!0FR8lkwr9f8olsWS",
+ "name": "5",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker · Beast-paths</em></p><p><strong>Bear-shirt (berserkr): holds and crushes:</strong> Temporary HP equal to your level when you enter the trance</p><p><strong>Wolf-coat (úlfhéðinn): hunts in packs:</strong> Take a 5-foot step as a swift action, even after moving</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "fyxwsO4nYELwEE5U",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "option": "Beast-paths"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

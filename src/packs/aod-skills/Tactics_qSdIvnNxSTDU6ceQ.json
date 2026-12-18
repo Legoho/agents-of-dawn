@@ -1,0 +1,28 @@
+{
+ "_id": "qSdIvnNxSTDU6ceQ",
+ "_key": "!items!qSdIvnNxSTDU6ceQ",
+ "name": "Tactics",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "tactics",
+  "ability": "int",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Int</p><p><strong>Used for:</strong> Modern small-unit tactics, logistics, planning, maps and radio drill.</p><p><strong>Where it meets magic:</strong> Once per combat, a successful DC 20 check before initiative grants one Teamwork feat you know to allies who can hear you, as a Skald's battle-chant.</p><p><em>Modern skill: needs kit and power.</em></p>"
+  }
+ },
+ "folder": null,
+ "sort": 34000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

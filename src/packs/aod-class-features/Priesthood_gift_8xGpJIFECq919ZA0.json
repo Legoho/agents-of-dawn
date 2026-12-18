@@ -1,0 +1,32 @@
+{
+ "_id": "8xGpJIFECq919ZA0",
+ "_key": "!items!8xGpJIFECq919ZA0",
+ "name": "Priesthood gift",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Oathsworn class feature, 6th level.</em></p><ul>\n<li><em>Asgardian Council: Shield of Asgard.</em> When you shield block for an ally, add your Cha mod to the Block value. At 12th, you may make such a block on an ally within 10 ft.</li>\n<li><em>Children of the End: Teeth of the End.</em> A hit from oath-strike against a Hated foe also deals a Wound (once per strike). At 12th, you choose the Wound.</li>\n<li><em>Wanderers of the World Tree: Keeper of parley.</em> You can call parley like a Wanderer. At 12th, anyone who breaks a parley you called becomes the target of a free oath-strike.</li>\n</ul>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Oathsworn"
+   ]
+  }
+ },
+ "folder": "X8KV9BnGdv93yPEq",
+ "sort": 90,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "oathsworn",
+   "level": 6
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

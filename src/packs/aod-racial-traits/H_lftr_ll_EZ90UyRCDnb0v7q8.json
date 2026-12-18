@@ -1,0 +1,16 @@
+{
+ "_id": "EZ90UyRCDnb0v7q8",
+ "_key": "!folders!EZ90UyRCDnb0v7q8",
+ "name": "Hálftröll",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 12,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

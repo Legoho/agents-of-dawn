@@ -1,0 +1,16 @@
+{
+ "_id": "Xyw6MeHUZcMbdmNQ",
+ "_key": "!folders!Xyw6MeHUZcMbdmNQ",
+ "name": "Múspell-born",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 7,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

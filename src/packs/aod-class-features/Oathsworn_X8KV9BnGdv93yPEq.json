@@ -1,0 +1,16 @@
+{
+ "_id": "X8KV9BnGdv93yPEq",
+ "_key": "!folders!X8KV9BnGdv93yPEq",
+ "name": "Oathsworn",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 3,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

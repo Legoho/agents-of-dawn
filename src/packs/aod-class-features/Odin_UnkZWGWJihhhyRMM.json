@@ -1,0 +1,32 @@
+{
+ "_id": "UnkZWGWJihhhyRMM",
+ "_key": "!items!UnkZWGWJihhhyRMM",
+ "name": "Odin",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja · The gods for Goðar and Oathsworn</em></p><p><strong>Tenets:</strong> Seek wisdom; pay what it costs; honour sacrifice</p><p><strong>Weapon:</strong> Spear</p><p><strong>Hallowing:</strong> Smite (Will half); you learn one fact (HP, a weakness) about one creature hit</p><p><strong>Patron gift:</strong> Once per day ask the GM a yes/no question, taking 1d6 damage</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "9TDj0SIXktuoExYQ",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "option": "The gods for Goðar and Oathsworn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

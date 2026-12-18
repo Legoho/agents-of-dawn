@@ -1,0 +1,27 @@
+{
+ "_id": "B50nQZrCLQsLKukD",
+ "_key": "!items!B50nQZrCLQsLKukD",
+ "name": "Fate-sight (skill bonus)",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Vanirborn racial trait.</em></p><p>+2 Sense Motive</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "OkweKZqH6RHSDq0A",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "vanirborn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

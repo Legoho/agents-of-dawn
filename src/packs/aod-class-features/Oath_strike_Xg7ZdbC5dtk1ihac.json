@@ -1,0 +1,32 @@
+{
+ "_id": "Xg7ZdbC5dtk1ihac",
+ "_key": "!items!Xg7ZdbC5dtk1ihac",
+ "name": "Oath-strike",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Oathsworn class feature, 1st level.</em></p><p>As a swift action, name one foe in sight. Until it falls or you rest, you add your Cha mod to attacks against it and your level to damage on your first hit each round. Against a Hated foe, the first hit deals double your level. Uses per day are in the table.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Oathsworn"
+   ]
+  }
+ },
+ "folder": "X8KV9BnGdv93yPEq",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "oathsworn",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

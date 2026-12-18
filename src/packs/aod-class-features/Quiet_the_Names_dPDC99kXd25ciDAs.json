@@ -1,0 +1,32 @@
+{
+ "_id": "dPDC99kXd25ciDAs",
+ "_key": "!items!dPDC99kXd25ciDAs",
+ "name": "Quiet the Names",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker class feature, 2nd level.</em></p><p>Meditating for 10 minutes lowers Strain by Wis mod + 1.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "9DwrhaItxVj5OQOG",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "level": 2
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

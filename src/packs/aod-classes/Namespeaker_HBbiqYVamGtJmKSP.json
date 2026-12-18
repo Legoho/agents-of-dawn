@@ -9,8 +9,11 @@
    "value": "<p>The Namespeaker is the spontaneous Name caster: a galdr-singer who has caught a fragment of a great creature's true Name and speaks the world into new shapes through it. It casts with Wisdom and has no bloodline. Instead it chooses a Great Name, which steers its magic the way a bloodline steers a sorcerer's.</p>\n<p>A Great Name is a piece of the true name of a whole kind of creature: the wyrms, the jötnar, the dead. Those creatures can sometimes feel it being spoken. That is why the Listener Surge so often brings one of them to the Namespeaker's door.</p>\n<p><strong>Hit die</strong> d6. <strong>Skills</strong> 2 + Int per level (Bluff, Craft, Fly, Intimidate, Knowledge (arcana, nature, planes), Perception, Spellcraft). <strong>Proficiency</strong> simple weapons, no armour or shields (armour does not hinder casting; it is simply not trained). <strong>Casting</strong> Name magic, Wisdom, full caster (tier 9).</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>BAB</th>\n<th>Fort</th>\n<th>Ref</th>\n<th>Will</th>\n<th>Features</th>\n<th>Slots, tier 0 / 1 / 2 …</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>+0</td>\n<td>+0</td>\n<td>+0</td>\n<td>+2</td>\n<td>Great Name, Name power, two Names, Forms, improvising</td>\n<td>3 / 1</td>\n</tr>\n<tr>\n<td>2</td>\n<td>+1</td>\n<td>+0</td>\n<td>+0</td>\n<td>+3</td>\n<td>Quiet the Names</td>\n<td>4 / 2</td>\n</tr>\n<tr>\n<td>3</td>\n<td>+1</td>\n<td>+1</td>\n<td>+1</td>\n<td>+3</td>\n<td>Name power, Great-Name Form, naming of things</td>\n<td>4 / 2 / 1</td>\n</tr>\n<tr>\n<td>4</td>\n<td>+2</td>\n<td>+1</td>\n<td>+1</td>\n<td>+4</td>\n<td>New Name</td>\n<td>4 / 3 / 2</td>\n</tr>\n<tr>\n<td>5</td>\n<td>+2</td>\n<td>+1</td>\n<td>+1</td>\n<td>+4</td>\n<td>Great-Name Form</td>\n<td>4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>6</td>\n<td>+3</td>\n<td>+2</td>\n<td>+2</td>\n<td>+5</td>\n<td>Steady tongue</td>\n<td>4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>7</td>\n<td>+3</td>\n<td>+2</td>\n<td>+2</td>\n<td>+5</td>\n<td>Great-Name Form</td>\n<td>4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>8</td>\n<td>+4</td>\n<td>+2</td>\n<td>+2</td>\n<td>+6</td>\n<td>New Name</td>\n<td>4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>9</td>\n<td>+4</td>\n<td>+3</td>\n<td>+3</td>\n<td>+6</td>\n<td>Name power, Great-Name Form</td>\n<td>4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>10</td>\n<td>+5</td>\n<td>+3</td>\n<td>+3</td>\n<td>+7</td>\n<td>Kin-recognition</td>\n<td>4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>11</td>\n<td>+5</td>\n<td>+3</td>\n<td>+3</td>\n<td>+7</td>\n<td>Great-Name Form</td>\n<td>4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>12</td>\n<td>+6/+1</td>\n<td>+4</td>\n<td>+4</td>\n<td>+8</td>\n<td>New Name</td>\n<td>4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>13</td>\n<td>+6/+1</td>\n<td>+4</td>\n<td>+4</td>\n<td>+8</td>\n<td>Great-Name Form</td>\n<td>4 / 4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>14</td>\n<td>+7/+2</td>\n<td>+4</td>\n<td>+4</td>\n<td>+9</td>\n<td>Hard-won calm</td>\n<td>4 / 4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>15</td>\n<td>+7/+2</td>\n<td>+5</td>\n<td>+5</td>\n<td>+9</td>\n<td>Name power, Great-Name Form</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>16</td>\n<td>+8/+3</td>\n<td>+5</td>\n<td>+5</td>\n<td>+10</td>\n<td>New Name</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>17</td>\n<td>+8/+3</td>\n<td>+5</td>\n<td>+5</td>\n<td>+10</td>\n<td>Great-Name Form</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>18</td>\n<td>+9/+4</td>\n<td>+6</td>\n<td>+6</td>\n<td>+11</td>\n<td>—</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>19</td>\n<td>+9/+4</td>\n<td>+6</td>\n<td>+6</td>\n<td>+11</td>\n<td>Great-Name Form</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 4 / 3 / 3</td>\n</tr>\n<tr>\n<td>20</td>\n<td>+10/+5</td>\n<td>+6</td>\n<td>+6</td>\n<td>+12</td>\n<td>New Name, Name power</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 4 / 4 / 4</td>\n</tr>\n</tbody>\n</table>\n<h3>Class features</h3>\n<p><strong>Names, Forms and improvising (1st).</strong> You start with two Names and gain one at 4th, 8th, 12th, 16th and 20th, as in the magic doc. At least one starting Name must be an affinity Name of your Great Name. You know 4 cantrip Forms, +1 at 5th, 11th and 17th. When you gain a new tier you learn 2 Forms of it, and at each later level you learn 1 more Form of any tier you can cast. You can improvise and Overspeak as in the magic doc.</p>\n<p><strong>Great Name (1st).</strong> Choose one Great Name (below). It gives you affinity Names, an affinity bonus, and Name powers at 1st, 3rd, 9th, 15th and 20th.</p>\n<p><strong>Great-Name Forms (3rd).</strong> At 3rd level and every odd level after, learn one extra Form from an affinity Name, of the highest tier you can cast (tier 1 at 3rd, up to tier 9 at 19th).</p>\n<p><strong>Naming of things (3rd).</strong> You can give an object a true name and bind one Form you know into it, making a permanent Named thing at half the item's price. Its bearer speaks the object's name to use it, and the Form fires at your CL with no Strain for the bearer. The object carries the Strain instead: it gains 1 Strain per use, rolls the Surge die like a caster, and loses all Strain at dawn. Anyone who learns its name (from you, or with Namesight DC 20 + your CL) can command it, and another Namespeaker who knows it can unmake it.</p>\n<p><strong>Quiet the Names (2nd).</strong> Meditating for 10 minutes lowers Strain by Wis mod + 1.</p>\n<p><strong>Steady tongue (6th).</strong> +2 on Concentration checks, and you ignore the headache stage of Strain sickness.</p>\n<p><strong>Kin-recognition (10th).</strong> Creatures of your Great Name recognise what you carry. You gain +4 on Diplomacy and Intimidate with them, and a Listener Surge from your Great Name's kind starts out curious, not hostile.</p>\n<p><strong>Hard-won calm (14th).</strong> Once per day, reroll the Surge d12 and take either result.</p>\n<h3>Great Names</h3>\n<table>\n<thead>\n<tr>\n<th>Great Name</th>\n<th>Affinity Names</th>\n<th>Speciality</th>\n<th>Affinity bonus</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Wyrm (dragons, Níðhöggr's brood)</td>\n<td>Fire, Frost, Wind, Sea</td>\n<td>Elemental force</td>\n<td>Damage from affinity Names deals +1 per die</td>\n</tr>\n<tr>\n<td>Jötunn (giants)</td>\n<td>Stone, Flesh, Iron, Growth</td>\n<td>Transmutation: changing shape, size or substance</td>\n<td>Such effects last twice as long and have +1 save DC</td>\n</tr>\n<tr>\n<td>Álfr (light-elves)</td>\n<td>Light, Mind</td>\n<td>Illusion and charm</td>\n<td>Effects that deceive, charm or blind have +1 save DC</td>\n</tr>\n<tr>\n<td>Draugr (the restless dead)</td>\n<td>Shadow, Flesh</td>\n<td>Death, decay and dread</td>\n<td>Effects that harm the living or cause fear have +1 save DC</td>\n</tr>\n<tr>\n<td>Varg (wolves and wild beasts)</td>\n<td>Beast, Growth</td>\n<td>Calling and shaping beasts</td>\n<td>Creatures you summon last twice as long and gain +2 Str and Con</td>\n</tr>\n<tr>\n<td>Hrafn (ravens)</td>\n<td>Wind, Mind, Shadow</td>\n<td>Sight, secrets and distance</td>\n<td>Effects that reveal, scry or carry words cost 1 less Strain (minimum 0)</td>\n</tr>\n</tbody>\n</table>\n<table>\n<thead>\n<tr>\n<th>Great Name</th>\n<th>1st</th>\n<th>3rd</th>\n<th>9th</th>\n<th>15th</th>\n<th>20th</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Wyrm</td>\n<td>Wyrm-scale: +1 natural armour (+2 at 9th, +3 at 15th)</td>\n<td>Resist 5 to one affinity element (10 at 9th)</td>\n<td>Wyrm-breath: 30-ft cone, 1d6 per level, Reflex half, once per day (twice at 17th), no Strain</td>\n<td>Wings: fly 60 ft for 1 minute per level per day</td>\n<td>Immune to your element; wyrms treat you as kin, not prey</td>\n</tr>\n<tr>\n<td>Jötunn</td>\n<td>Giant's grip: +2 CMB; count as one size larger for carrying</td>\n<td>Stone-skin: DR 1/— (2 at 9th, 3 at 15th)</td>\n<td>Once per day become Large for 1 minute per level (+2 Str, reach), no Strain</td>\n<td>Mountain's patience: Strain sickness counts as one stage lower</td>\n<td>Immune to petrification and unwilling shape change; once per day become Huge</td>\n</tr>\n<tr>\n<td>Álfr</td>\n<td>+4 on Bluff and Disguise; a free illusion cantrip</td>\n<td>Once per day, a creature you charm does not know afterwards that it was charmed</td>\n<td>Álf-light: 20-ft light at will; undead and Shadow creatures inside take −2 on attacks</td>\n<td>Change your appearance at will</td>\n<td>Immune to charm and blindness; once per day cast a Light or Mind Form of tier 7 or lower with no Strain</td>\n</tr>\n<tr>\n<td>Draugr</td>\n<td>Grave-touch: melee touch, 1d6 + 1/2 level cold, a cantrip with no Strain</td>\n<td>+2 on saves against death and disease; you stabilise automatically</td>\n<td>Barrow-dread: once per day, foes within 30 ft make a Will save or are frightened 1d4 rounds</td>\n<td>DR 5, bypassed by silver or rune-etched weapons</td>\n<td>Once per day, when you would die, you rise next round at 1 HP; mindless undead ignore you</td>\n</tr>\n<tr>\n<td>Varg</td>\n<td>Scent; +2 on Perception and Survival</td>\n<td>A wolf companion, as a Wanderer's at your level − 2</td>\n<td>Speak with beasts at will; a beast must make a Will save to attack you</td>\n<td>Once per day summon a pack of dire wolves with no slot or Strain</td>\n<td>Your summoned beasts and companion gain +4 Str and Con and are immune to fear</td>\n</tr>\n<tr>\n<td>Hrafn</td>\n<td>+2 Perception; all Knowledge skills are class skills</td>\n<td>Once per day, ask the GM one question about something you can see</td>\n<td>See through a raven's eyes within 1 mile, 10 minutes per level per day</td>\n<td>Learn a fragment of the true name of a creature you have fought: it takes −2 on saves against you</td>\n<td>You cannot be surprised; see through illusions and invisibility at will</td>\n</tr>\n</tbody>\n</table>\n<p>Varg Namespeakers walk close to Fenrir and Váli, and Hrafn ones close to Odin; the priesthoods notice this, for good and ill.</p>"
   },
   "subType": "base",
+  "tag": "namespeaker",
   "hd": 6,
+  "hp": 6,
   "bab": "low",
+  "level": 1,
   "skillsPerLevel": 2,
   "savingThrows": {
    "fort": {
@@ -23,7 +26,65 @@
     "value": "high"
    }
   },
-  "level": 1
+  "classSkills": [
+   "craft",
+   "guile",
+   "intimidate",
+   "loreDead",
+   "loreRealms",
+   "namesight",
+   "perception",
+   "profession",
+   "senseMotive"
+  ],
+  "weaponProf": [
+   "simple"
+  ],
+  "armorProf": [],
+  "wealth": "2d6 * 10",
+  "links": {
+   "supplements": [
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.2KXnyan6rGMGB35v",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.EuYw1Pqxcdy7FXEI",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.icIQlcivPvdmLU62",
+     "level": 3
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.gR1Uj9LLnkn4eaIF",
+     "level": 3
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.dPDC99kXd25ciDAs",
+     "level": 2
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.TEXeYQXawYyVJe0z",
+     "level": 6
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.zE5UJnRSpgi1RWXD",
+     "level": 10
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.ztWn1orcTuJkOVxo",
+     "level": 14
+    }
+   ]
+  },
+  "casting": {
+   "type": "prepared",
+   "progression": "high",
+   "ability": "wis",
+   "spells": "psychic",
+   "cantrips": true
+  }
  },
  "folder": null,
  "sort": 2000,

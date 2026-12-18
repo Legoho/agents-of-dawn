@@ -1,0 +1,28 @@
+{
+ "_id": "8FRVjZZrKmzMMhz8",
+ "_key": "!items!8FRVjZZrKmzMMhz8",
+ "name": "Acrobatics",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "acrobatics",
+  "ability": "dex",
+  "acp": true,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Dex</p><p><strong>Flags:</strong> ACP</p><p><strong>Used for:</strong> Balance on oar-shafts and icy ridges, tumble past foes, run the oars (leap along the oars of a moving ship).</p>"
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

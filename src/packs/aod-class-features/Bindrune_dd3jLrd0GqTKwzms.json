@@ -1,0 +1,32 @@
+{
+ "_id": "dd3jLrd0GqTKwzms",
+ "_key": "!items!dd3jLrd0GqTKwzms",
+ "name": "Bindrune",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior class feature, 5th level.</em></p><p>Two different edge-runes on the same item cost 1 point less in total.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "Fr8Cc4PrqIVcODnG",
+ "sort": 60,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "level": 5
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

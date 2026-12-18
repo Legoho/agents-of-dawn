@@ -1,0 +1,27 @@
+{
+ "_id": "wIbCWzbWJc9n3RAL",
+ "_key": "!items!wIbCWzbWJc9n3RAL",
+ "name": "Skill bonus (Survival)",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Ylfingar racial trait.</em></p><p>+2 Survival</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "quo1floLUNhfAaPg",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "ylfingar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

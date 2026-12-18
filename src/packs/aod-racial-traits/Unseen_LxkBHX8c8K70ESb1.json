@@ -1,0 +1,27 @@
+{
+ "_id": "LxkBHX8c8K70ESb1",
+ "_key": "!items!LxkBHX8c8K70ESb1",
+ "name": "Unseen",
+ "type": "feat",
+ "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Huldufólk racial trait · gift.</em></p><p>1/day: become invisible for 1 round per level (tier 2)</p>"
+  },
+  "subType": "racial",
+  "abilityType": "su"
+ },
+ "folder": "dmsuRwhtHKQAGP5G",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "huldufolk"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

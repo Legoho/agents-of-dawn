@@ -1,0 +1,32 @@
+{
+ "_id": "7Frq5lzhRYv835NW",
+ "_key": "!items!7Frq5lzhRYv835NW",
+ "name": "1",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer · Paths</em></p><p><strong>Root-keeper (druid): beasts and growing things:</strong> Animal companion at full level</p><p><strong>Well-seer (oracle): the Norns' threads:</strong> Omen: Cha times per day, as an immediate action, make an ally or a foe within 30 ft reroll a d20</p><p><strong>Way-walker (guide): the roads of the Nine Worlds:</strong> Pathfinder: your group is never lost and travels 50% farther overland; +10 ft speed</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "dZXQtaVjt6seJwpX",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "option": "Paths"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

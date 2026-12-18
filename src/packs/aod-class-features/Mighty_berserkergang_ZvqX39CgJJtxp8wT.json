@@ -1,0 +1,32 @@
+{
+ "_id": "ZvqX39CgJJtxp8wT",
+ "_key": "!items!ZvqX39CgJJtxp8wT",
+ "name": "Mighty berserkergang",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker class feature, 20th level.</em></p><p>The trance grants +8 Strength, +4 on Will saves and DR 3/—. Once per day, entering it also grants 2 Glory.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "R38nBXfsZouznk3H",
+ "sort": 100,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "level": 20
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

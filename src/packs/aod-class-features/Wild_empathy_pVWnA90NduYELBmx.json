@@ -1,0 +1,32 @@
+{
+ "_id": "pVWnA90NduYELBmx",
+ "_key": "!items!pVWnA90NduYELBmx",
+ "name": "Wild empathy",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer class feature, 1st level.</em></p><p>Improve an animal's attitude as with Diplomacy, using d20 + level + Cha mod.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "nbkuJ8dMLEoqrJ7M",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

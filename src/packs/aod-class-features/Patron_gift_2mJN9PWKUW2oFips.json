@@ -1,0 +1,32 @@
+{
+ "_id": "2mJN9PWKUW2oFips",
+ "_key": "!items!2mJN9PWKUW2oFips",
+ "name": "Patron gift",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja class feature, 1st level.</em></p><p>A lasting gift from your god (table below).</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "lgbtJZ257HM0YU0b",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

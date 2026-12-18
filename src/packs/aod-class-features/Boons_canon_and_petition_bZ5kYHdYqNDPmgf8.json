@@ -1,0 +1,32 @@
+{
+ "_id": "bZ5kYHdYqNDPmgf8",
+ "_key": "!items!bZ5kYHdYqNDPmgf8",
+ "name": "Boons, canon and petition",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja class feature, 1st level.</em></p><p>You receive Boons at sunrise, prepare liturgies from your god's full canon and can petition, all as in the magic doc.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "lgbtJZ257HM0YU0b",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "OnFWstrRDX1GZY1b",
+ "_key": "!items!OnFWstrRDX1GZY1b",
+ "name": "Investigation",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "investigation",
+  "ability": "int",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Int</p><p><strong>Used for:</strong> Forensics, archives, records, interviews, searching a database or the web.</p><p><strong>Where it meets magic:</strong> Find a hidden pattern in sagas, omens or rune records; trace who carved a stave.</p><p><em>Modern skill: needs kit and power.</em></p>"
+  }
+ },
+ "folder": null,
+ "sort": 33000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

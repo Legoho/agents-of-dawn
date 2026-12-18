@@ -51,17 +51,28 @@ Runes, Names and Gods tabs appear when the character has a class of that traditi
 | Compendium | Contents |
 | --- | --- |
 | Rules | All 14 rules docs as journals, one page per section |
-| Races | 19 races, Aesterlar included (PF1e race items) |
-| Classes | 10 classes (PF1e class items with hit die, BAB and saves) |
+| Skills | The 27 saga skills and 8 modern skills as PF1e skill items |
+| Races | 19 races with PF1e creature type, subtype, size, speeds, ability changes, skill bonuses, darkvision and low-light vision, natural armour, resistances, immunities, conditional notes and languages |
+| Racial traits | 88 racial traits and gifts, added to the character with their race |
+| Classes | 10 classes with hit die, BAB, saves, class skills, proficiencies, starting wealth and spell slots |
+| Class features | 237 class features: each class's features are added automatically as it levels up, and its option lists (rune-secrets, fury powers, callings…) are there to drag in |
 | Feats | 150 feats in General, Combat, Metamagic and Teamwork folders |
 | Backgrounds | 11 backgrounds (trait items), Earthborn and Saga-born |
 | Liturgies | 127 common liturgies by tier and 84 canon liturgies by god (PF1e spell items) |
 | Equipment | 352 items: weapons, armour, shields, gear, Dawn-made devices and hopper relics |
 | Macros | Open Saga sheet, Set active DC, Start a new session, Roll a Wound, Saga check |
 
-## Known limits of version 0.1
+### Using the saga skills on the PF1e sheet
 
-- PF1e 12.0 came out this week and its new code isn't public yet, so the module doesn't change PF1e's own sheet. It keeps its own data on the Saga sheet and only reads PF1e values (ability modifiers, level, armour check penalty, AC, CMD, HP, Will save). PF1e's own Skills tab still shows the PF1e skill list; use the Saga sheet's Skills tab instead.
-- Compendium items carry their full text but only basic PF1e numbers (price, weight, armour bonus, spell tier, class hit die and progression). Weapon attacks, race ability adjustments, class features and spell actions still need to be filled in on the items in PF1e.
+In PF1e's settings, set the skill list to **Agents of Dawn (saga skills)**. The PF1e character sheet then lists the 35 saga skills, racial skill bonuses and class skills apply to them, and the Saga sheet hides its own Skills tab.
+
+### Spell slots
+
+Classes set up PF1e spellcasting that matches the slot tables in the Classes doc: full casters use the Wizard progression, partial casters (Seiðr-seer, Skald) the Magus progression and half casters (Oathsworn, Rune-Warrior) the Paladin progression. Runic and Name magic use PF1e's psychic casting, so armour never adds spell failure. The Skald is set up as an ordained (Charisma, divine) Skald; an unordained Skald changes the spellbook's ability to Wisdom.
+
+## Known limits
+
+- The Saga sheet's Strain and Wound penalties apply to its own rolls, not yet to PF1e's skill and save rolls.
+- Natural attacks (Aesterlar claws, the Ylfingar wolf-bite) are described in their racial traits but are not yet attack items.
 - PF1e's own attack cards still use its confirmation rolls; read the degree box instead.
 - Staves can't yet be handed to another character's sheet; the stave card shows the maker's CL and DC for whoever fires it.

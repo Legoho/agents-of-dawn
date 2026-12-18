@@ -1,0 +1,16 @@
+{
+ "_id": "Iclqo77IIXanZHAs",
+ "_key": "!folders!Iclqo77IIXanZHAs",
+ "name": "Aesterlar",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 18,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

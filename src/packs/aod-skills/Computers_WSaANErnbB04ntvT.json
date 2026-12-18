@@ -1,0 +1,28 @@
+{
+ "_id": "WSaANErnbB04ntvT",
+ "_key": "!items!WSaANErnbB04ntvT",
+ "name": "Computers",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "computers",
+  "ability": "int",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Int</p><p><strong>Used for:</strong> Program, hack, recover data, run and repair software.</p><p><strong>Where it meets magic:</strong> Rune programs are code. 5 ranks in Computers gives +2 on Runelore, and the reverse.</p><p><em>Modern skill: needs kit and power.</em></p>"
+  }
+ },
+ "folder": null,
+ "sort": 27000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

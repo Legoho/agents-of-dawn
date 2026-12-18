@@ -1,0 +1,16 @@
+{
+ "_id": "KfHhkQn4Wd1ZwPGp",
+ "_key": "!folders!KfHhkQn4Wd1ZwPGp",
+ "name": "Valkyrie-born",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 16,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

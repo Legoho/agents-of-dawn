@@ -1,0 +1,32 @@
+{
+ "_id": "gspYwKrrj9SL4wdX",
+ "_key": "!items!gspYwKrrj9SL4wdX",
+ "name": "Jörmungandr",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja · The gods for Goðar and Oathsworn</em></p><p><strong>Tenets:</strong> Encircle; wait; poison what you cannot hold</p><p><strong>Weapon:</strong> Spear</p><p><strong>Hallowing:</strong> Smite poison (Fort half); foes who fail cannot leave the burst next round</p><p><strong>Patron gift:</strong> Immune to poison; swim 20 ft</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "9TDj0SIXktuoExYQ",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "option": "The gods for Goðar and Oathsworn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

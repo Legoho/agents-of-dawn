@@ -1,0 +1,27 @@
+{
+ "_id": "VAoEGhHDVZXEqe8e",
+ "_key": "!items!VAoEGhHDVZXEqe8e",
+ "name": "Skill bonus (Handle Animal)",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Nissar racial trait.</em></p><p>+2 Handle Animal</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "CHxGLkAmIOsKskfK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "nissar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

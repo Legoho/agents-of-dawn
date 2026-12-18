@@ -1,0 +1,32 @@
+{
+ "_id": "pJvQDvzxXrnQqMzE",
+ "_key": "!items!pJvQDvzxXrnQqMzE",
+ "name": "Undying saga",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Skald class feature, 20th level.</em></p><p>Your sagas give each named hero +3 Glory into the next session. Once per session, the whole warband may spend Glory from one shared pool for a single round.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Skald"
+   ]
+  }
+ },
+ "folder": "eYvhbj51qLDoJnlw",
+ "sort": 80,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "skald",
+   "level": 20
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

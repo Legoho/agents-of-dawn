@@ -1,0 +1,28 @@
+{
+ "_id": "nWuXODHaZO3bKuwi",
+ "_key": "!items!nWuXODHaZO3bKuwi",
+ "name": "Science",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "science",
+  "ability": "int",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Int</p><p><strong>Used for:</strong> Chemistry, physics, biology, geology: analyse a sample, make a reagent, explain a phenomenon.</p><p><strong>Where it meets magic:</strong> Measure a spell's effects; does not explain why magic works (no check can).</p><p><em>Modern skill: needs kit and power.</em></p>"
+  }
+ },
+ "folder": null,
+ "sort": 30000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

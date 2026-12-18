@@ -1,0 +1,27 @@
+{
+ "_id": "QXpI1nTBxnl6hkPd",
+ "_key": "!items!QXpI1nTBxnl6hkPd",
+ "name": "Grudge-keeper",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Nissar racial trait.</em></p><p>+1 on attack rolls against a creature that has harmed your household</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "CHxGLkAmIOsKskfK",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "nissar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

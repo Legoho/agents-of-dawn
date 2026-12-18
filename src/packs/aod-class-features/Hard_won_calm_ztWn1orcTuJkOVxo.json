@@ -1,0 +1,32 @@
+{
+ "_id": "ztWn1orcTuJkOVxo",
+ "_key": "!items!ztWn1orcTuJkOVxo",
+ "name": "Hard-won calm",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker class feature, 14th level.</em></p><p>Once per day, reroll the Surge d12 and take either result.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "9DwrhaItxVj5OQOG",
+ "sort": 70,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "level": 14
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

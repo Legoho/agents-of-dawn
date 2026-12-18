@@ -1,0 +1,32 @@
+{
+ "_id": "DFzev8rcK3N4iSMN",
+ "_key": "!items!DFzev8rcK3N4iSMN",
+ "name": "Jera (year)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior · Skin-runes</em></p><p><strong>Effect:</strong> Regain extra HP equal to your level on a night's rest; Wounds heal in half the time</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "AAO1B96F0LWhmBkU",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "option": "Skin-runes"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

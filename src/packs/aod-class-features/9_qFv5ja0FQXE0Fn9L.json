@@ -1,0 +1,32 @@
+{
+ "_id": "qFv5ja0FQXE0Fn9L",
+ "_key": "!items!qFv5ja0FQXE0Fn9L",
+ "name": "9",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker · Beast-paths</em></p><p><strong>Bear-shirt (berserkr): holds and crushes:</strong> Grappled foes take 1d6 + Str damage at the start of your turn</p><p><strong>Wolf-coat (úlfhéðinn): hunts in packs:</strong> On a critical hit you choose the Wound instead of rolling</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "fyxwsO4nYELwEE5U",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "option": "Beast-paths"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

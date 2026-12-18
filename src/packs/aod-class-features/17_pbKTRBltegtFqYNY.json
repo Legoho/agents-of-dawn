@@ -1,0 +1,32 @@
+{
+ "_id": "pbKTRBltegtFqYNY",
+ "_key": "!items!pbKTRBltegtFqYNY",
+ "name": "17",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker · Beast-paths</em></p><p><strong>Bear-shirt (berserkr): holds and crushes:</strong> Once per day, Stand fast costs no Glory</p><p><strong>Wolf-coat (úlfhéðinn): hunts in packs:</strong> +2d6 damage against flat-footed, prone or flanked foes</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "fyxwsO4nYELwEE5U",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "option": "Beast-paths"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

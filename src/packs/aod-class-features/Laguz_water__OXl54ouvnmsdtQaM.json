@@ -1,0 +1,32 @@
+{
+ "_id": "OXl54ouvnmsdtQaM",
+ "_key": "!items!OXl54ouvnmsdtQaM",
+ "name": "Laguz (water)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior · Skin-runes</em></p><p><strong>Effect:</strong> Swim 20 ft; hold your breath ten times as long</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "AAO1B96F0LWhmBkU",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "option": "Skin-runes"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

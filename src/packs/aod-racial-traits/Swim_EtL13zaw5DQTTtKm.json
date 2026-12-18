@@ -1,0 +1,27 @@
+{
+ "_id": "EtL13zaw5DQTTtKm",
+ "_key": "!items!EtL13zaw5DQTTtKm",
+ "name": "Swim",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Marbendlar racial trait.</em></p><p>Swim speed 30 ft.</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "ZB17frcuRCO3jXmZ",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "marbendlar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

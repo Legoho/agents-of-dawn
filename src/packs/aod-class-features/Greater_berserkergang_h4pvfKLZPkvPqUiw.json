@@ -1,0 +1,32 @@
+{
+ "_id": "h4pvfKLZPkvPqUiw",
+ "_key": "!items!h4pvfKLZPkvPqUiw",
+ "name": "Greater berserkergang",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker class feature, 11th level.</em></p><p>The trance grants +6 Strength, +3 on Will saves and DR 2/—.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "R38nBXfsZouznk3H",
+ "sort": 70,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "level": 11
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

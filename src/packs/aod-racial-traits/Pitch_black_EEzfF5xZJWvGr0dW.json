@@ -1,0 +1,27 @@
+{
+ "_id": "EEzfF5xZJWvGr0dW",
+ "_key": "!items!EEzfF5xZJWvGr0dW",
+ "name": "Pitch-black",
+ "type": "feat",
+ "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Dökkálfar racial trait · gift.</em></p><p>1/day: darkness (tier 2)</p>"
+  },
+  "subType": "racial",
+  "abilityType": "su"
+ },
+ "folder": "zWMxk2XbEFGB1Zhe",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "dokkalfar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

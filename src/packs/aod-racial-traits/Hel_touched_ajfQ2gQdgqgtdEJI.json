@@ -1,0 +1,16 @@
+{
+ "_id": "ajfQ2gQdgqgtdEJI",
+ "_key": "!folders!ajfQ2gQdgqgtdEJI",
+ "name": "Hel-touched",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 6,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

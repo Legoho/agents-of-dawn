@@ -1,0 +1,27 @@
+{
+ "_id": "TKa3QoAwkVgbw3v5",
+ "_key": "!items!TKa3QoAwkVgbw3v5",
+ "name": "Sun-fair",
+ "type": "feat",
+ "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Ljósálfar racial trait · gift.</em></p><p>At will: shed light as a torch (tier 0)</p>"
+  },
+  "subType": "racial",
+  "abilityType": "su"
+ },
+ "folder": "0EO7TxaZU7UqHrW8",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "ljosalfar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

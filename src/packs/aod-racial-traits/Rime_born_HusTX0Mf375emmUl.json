@@ -1,0 +1,16 @@
+{
+ "_id": "HusTX0Mf375emmUl",
+ "_key": "!folders!HusTX0Mf375emmUl",
+ "name": "Rime-born",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 8,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

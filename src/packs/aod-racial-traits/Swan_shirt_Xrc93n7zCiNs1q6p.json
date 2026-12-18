@@ -1,0 +1,27 @@
+{
+ "_id": "Xrc93n7zCiNs1q6p",
+ "_key": "!items!Xrc93n7zCiNs1q6p",
+ "name": "Swan-shirt",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Valkyrie-born racial trait.</em></p><p>Take no falling damage; while falling, glide 5 ft. sideways for every 5 ft. down</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "KfHhkQn4Wd1ZwPGp",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "valkyrie-born"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

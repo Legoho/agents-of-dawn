@@ -9,8 +9,11 @@
    "value": "<p>The Oathsworn is a warrior sworn to one god, who fights with full martial skill and a small store of liturgies. Its power runs on Favor: the better its standing with the god, the harder it strikes and heals, and a broken oath weakens it at once. Boasts sworn by its god feed Glory and Favor together.</p>\n<p>Most Oathsworn serve the Asgardian Council or the Children of the End. A few, the root-wardens, swear to Yggdrasil itself and guard the Wanderers' parleys.</p>\n<p><strong>Hit die</strong> d10. <strong>Skills</strong> 2 + Int per level (Diplomacy, Handle Animal, Heal, Intimidate, Knowledge (nobility, religion), Ride, Sense Motive). <strong>Proficiency</strong> simple and martial weapons, all armour, shields. <strong>Casting</strong> divine, Charisma, half caster (tier 4) from the patron's canon.</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>BAB</th>\n<th>Fort</th>\n<th>Ref</th>\n<th>Will</th>\n<th>Features</th>\n<th>Slots (Boons), tier 1 / 2 / 3 / 4</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>+1</td>\n<td>+2</td>\n<td>+0</td>\n<td>+2</td>\n<td>Oath, oath-strike 1/day, sworn boasts</td>\n<td>—</td>\n</tr>\n<tr>\n<td>2</td>\n<td>+2</td>\n<td>+3</td>\n<td>+0</td>\n<td>+3</td>\n<td>Divine grace, god's hand</td>\n<td>—</td>\n</tr>\n<tr>\n<td>3</td>\n<td>+3</td>\n<td>+3</td>\n<td>+1</td>\n<td>+3</td>\n<td>Unshaken, Favor's edge</td>\n<td>—</td>\n</tr>\n<tr>\n<td>4</td>\n<td>+4</td>\n<td>+4</td>\n<td>+1</td>\n<td>+4</td>\n<td>Boons and canon, oath-strike 2/day</td>\n<td>0</td>\n</tr>\n<tr>\n<td>5</td>\n<td>+5</td>\n<td>+4</td>\n<td>+1</td>\n<td>+4</td>\n<td>Sworn bond</td>\n<td>1</td>\n</tr>\n<tr>\n<td>6</td>\n<td>+6/+1</td>\n<td>+5</td>\n<td>+2</td>\n<td>+5</td>\n<td>Priesthood gift</td>\n<td>1</td>\n</tr>\n<tr>\n<td>7</td>\n<td>+7/+2</td>\n<td>+5</td>\n<td>+2</td>\n<td>+5</td>\n<td>Oath-strike 3/day, oath-rings</td>\n<td>1 / 0</td>\n</tr>\n<tr>\n<td>8</td>\n<td>+8/+3</td>\n<td>+6</td>\n<td>+2</td>\n<td>+6</td>\n<td>Aura of resolve</td>\n<td>1 / 1</td>\n</tr>\n<tr>\n<td>9</td>\n<td>+9/+4</td>\n<td>+6</td>\n<td>+3</td>\n<td>+6</td>\n<td>Sworn bond improves</td>\n<td>2 / 1</td>\n</tr>\n<tr>\n<td>10</td>\n<td>+10/+5</td>\n<td>+7</td>\n<td>+3</td>\n<td>+7</td>\n<td>Oath-strike 4/day</td>\n<td>2 / 1 / 0</td>\n</tr>\n<tr>\n<td>11</td>\n<td>+11/+6/+1</td>\n<td>+7</td>\n<td>+3</td>\n<td>+7</td>\n<td>Shared strike</td>\n<td>2 / 1 / 1</td>\n</tr>\n<tr>\n<td>12</td>\n<td>+12/+7/+2</td>\n<td>+8</td>\n<td>+4</td>\n<td>+8</td>\n<td>Priesthood gift improves</td>\n<td>2 / 2 / 1</td>\n</tr>\n<tr>\n<td>13</td>\n<td>+13/+8/+3</td>\n<td>+8</td>\n<td>+4</td>\n<td>+8</td>\n<td>Oath-strike 5/day</td>\n<td>3 / 2 / 1 / 0</td>\n</tr>\n<tr>\n<td>14</td>\n<td>+14/+9/+4</td>\n<td>+9</td>\n<td>+4</td>\n<td>+9</td>\n<td>Aura of the god</td>\n<td>3 / 2 / 1 / 1</td>\n</tr>\n<tr>\n<td>15</td>\n<td>+15/+10/+5</td>\n<td>+9</td>\n<td>+5</td>\n<td>+9</td>\n<td>Sworn bond improves</td>\n<td>3 / 2 / 2 / 1</td>\n</tr>\n<tr>\n<td>16</td>\n<td>+16/+11/+6/+1</td>\n<td>+10</td>\n<td>+5</td>\n<td>+10</td>\n<td>Oath-strike 6/day</td>\n<td>3 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>17</td>\n<td>+17/+12/+7/+2</td>\n<td>+10</td>\n<td>+5</td>\n<td>+10</td>\n<td>Unbending</td>\n<td>4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>18</td>\n<td>+18/+13/+8/+3</td>\n<td>+11</td>\n<td>+6</td>\n<td>+11</td>\n<td>—</td>\n<td>4 / 3 / 2 / 2</td>\n</tr>\n<tr>\n<td>19</td>\n<td>+19/+14/+9/+4</td>\n<td>+11</td>\n<td>+6</td>\n<td>+11</td>\n<td>Oath-strike 7/day</td>\n<td>4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>20</td>\n<td>+20/+15/+10/+5</td>\n<td>+12</td>\n<td>+6</td>\n<td>+12</td>\n<td>Champion of the god</td>\n<td>4 / 4 / 3 / 3</td>\n</tr>\n</tbody>\n</table>\n<h3>Class features</h3>\n<p><strong>Oath (1st).</strong> Swear to one god (see the gods table under Goði / Gyðja) or to Yggdrasil. The oath is your ordination: there are no unordained Oathsworn. You follow the god's tenets and carry the priesthood's enmities, parley rights and Favor costs. Acting against the tenets costs Favor as in the magic doc.</p>\n<p><strong>Oath-strike (1st).</strong> As a swift action, name one foe in sight. Until it falls or you rest, you add your Cha mod to attacks against it and your level to damage on your first hit each round. Against a Hated foe, the first hit deals double your level. Uses per day are in the table.</p>\n<p><strong>Sworn boasts (1st).</strong> Fulfilling a boast sworn by your god always grants +2 Glory and +1 Favor; breaking one costs all Glory and 1 Favor. You may also spend Favor as if it were Glory, one for one.</p>\n<p><strong>Divine grace (2nd).</strong> Add your Cha mod to all saves.</p>\n<p><strong>God's hand (2nd).</strong> 1/2 level + Cha times per day, heal 1d6 per two levels by touch (swift action on yourself, standard on another). An Oathsworn of the Children of the End may instead deal the same damage with a melee touch attack. A root-warden's touch also ends shaken, confused or frightened.</p>\n<p><strong>Unshaken (3rd).</strong> You are immune to fear, and allies within 10 ft gain +4 on saves against it.</p>\n<p><strong>Favor's edge (3rd).</strong> Favor fuels your powers:</p>\n<table>\n<thead>\n<tr>\n<th>Favor</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>+1 or more</td>\n<td>Oath-strike adds your Favor to damage on its first hit each round</td>\n</tr>\n<tr>\n<td>+3 or more</td>\n<td>God's hand heals your Favor extra per use</td>\n</tr>\n<tr>\n<td>−2 to 0</td>\n<td>No bonus</td>\n</tr>\n<tr>\n<td>−3 or less</td>\n<td>Oath-strike, God's hand and your auras stop working until Favor is back to −2</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Boons and canon (4th).</strong> You receive Boons at sunrise and prepare liturgies from your god's canon. You may petition, but at −4.</p>\n<p><strong>Sworn bond (5th).</strong> Choose a sworn weapon or a sworn steed. A sworn weapon gains +1 to attack and damage once per day for 1 minute per level (+2 at 9th, +3 at 15th) and counts as rune-etched for DR. A sworn steed is a loyal horse (or, for Sleipnir, an eight-legged-blooded one) that improves at 9th and 15th like a Wanderer's companion.</p>\n<p><strong>Priesthood gift (6th, improves at 12th).</strong></p>\n<ul>\n<li><em>Asgardian Council: Shield of Asgard.</em> When you shield block for an ally, add your Cha mod to the Block value. At 12th, you may make such a block on an ally within 10 ft.</li>\n<li><em>Children of the End: Teeth of the End.</em> A hit from oath-strike against a Hated foe also deals a Wound (once per strike). At 12th, you choose the Wound.</li>\n<li><em>Wanderers of the World Tree: Keeper of parley.</em> You can call parley like a Wanderer. At 12th, anyone who breaks a parley you called becomes the target of a free oath-strike.</li>\n</ul>\n<p><strong>Oath-rings (7th).</strong> You can swear an oath onto an arm-ring for one named ally or yourself, at 100 gp × your level. The ring grants one narrow benefit tied to that oath, chosen when it is made: +2 on attacks against one named foe, +2 AC while guarding one named person, or +4 on saves against one named kind of creature. It works only while its bearer keeps the oath. If they break it, the ring cracks and you both lose 1 Favor. You can have as many oath-rings sworn at once as your Cha mod (minimum 1).</p>\n<p><strong>Aura of resolve (8th).</strong> You are immune to charm; allies within 10 ft gain +4 on saves against it.</p>\n<p><strong>Shared strike (11th).</strong> When you use oath-strike, allies within 10 ft gain its attack bonus against that foe.</p>\n<p><strong>Aura of the god (14th).</strong> Allies within 10 ft gain your Hated foe bonus, and their weapons count as rune-etched for DR.</p>\n<p><strong>Unbending (17th).</strong> DR 3/—; immune to compulsion.</p>\n<p><strong>Champion of the god (20th).</strong> Oath-strike becomes unlimited. Once per day, when you fall, your god answers at once: you Stand fast with no Glory and heal 50 HP.</p>"
   },
   "subType": "base",
+  "tag": "oathsworn",
   "hd": 10,
+  "hp": 10,
   "bab": "high",
+  "level": 1,
   "skillsPerLevel": 2,
   "savingThrows": {
    "fort": {
@@ -23,7 +26,104 @@
     "value": "high"
    }
   },
-  "level": 1
+  "classSkills": [
+   "animalHandling",
+   "craft",
+   "diplomacy",
+   "flyting",
+   "healing",
+   "loreGods",
+   "loreLaw",
+   "profession",
+   "rites",
+   "senseMotive"
+  ],
+  "weaponProf": [
+   "simple",
+   "martial"
+  ],
+  "armorProf": [
+   "lgt",
+   "med",
+   "hvy",
+   "shl"
+  ],
+  "wealth": "5d6 * 10",
+  "links": {
+   "supplements": [
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.tUUOgPIqqJWg2046",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.Xg7ZdbC5dtk1ihac",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.Hkq7wKxlxxPIYVse",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.TkqZRkuP4qhVsACv",
+     "level": 2
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.aqsZHddJZf95Xp6H",
+     "level": 2
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.cTMCfvKZk5uvcXxI",
+     "level": 3
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.hTEAM4E1MVda6I4O",
+     "level": 3
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.jCZPh1xkFhB2mhP9",
+     "level": 4
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.jWBTMOLJVXVnQ0Sp",
+     "level": 5
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.8xGpJIFECq919ZA0",
+     "level": 6
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.8c7VEnb80orEsLEl",
+     "level": 7
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.MEgxbkc319wXR6lb",
+     "level": 8
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.Mdbsz9n4A7MVUSOV",
+     "level": 11
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.2zH6ANup6qpd8fbC",
+     "level": 14
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.5Nd8JYcYY1slf6rb",
+     "level": 17
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.g6sAeMKFbV4XOXJU",
+     "level": 20
+    }
+   ]
+  },
+  "casting": {
+   "type": "prepared",
+   "progression": "low",
+   "ability": "cha",
+   "spells": "divine",
+   "cantrips": false
+  }
  },
  "folder": null,
  "sort": 3000,

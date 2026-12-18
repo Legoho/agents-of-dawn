@@ -1,0 +1,32 @@
+{
+ "_id": "GvQuPYwQoaRoZJlH",
+ "_key": "!items!GvQuPYwQoaRoZJlH",
+ "name": "Swift liturgy",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja class feature, 10th level.</em></p><p>Cast a liturgy as a swift action once per day, twice at 14th, three times at 18th.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "lgbtJZ257HM0YU0b",
+ "sort": 100,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "level": 10
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

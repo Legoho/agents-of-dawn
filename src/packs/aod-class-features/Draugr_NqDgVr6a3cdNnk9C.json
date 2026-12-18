@@ -1,0 +1,32 @@
+{
+ "_id": "NqDgVr6a3cdNnk9C",
+ "_key": "!items!NqDgVr6a3cdNnk9C",
+ "name": "Draugr",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker · Great Names</em></p><p><strong>1st:</strong> Grave-touch: melee touch, 1d6 + 1/2 level cold, a cantrip with no Strain</p><p><strong>3rd:</strong> +2 on saves against death and disease; you stabilise automatically</p><p><strong>9th:</strong> Barrow-dread: once per day, foes within 30 ft make a Will save or are frightened 1d4 rounds</p><p><strong>15th:</strong> DR 5, bypassed by silver or rune-etched weapons</p><p><strong>20th:</strong> Once per day, when you would die, you rise next round at 1 HP; mindless undead ignore you</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "YdWRa46GcGFHBLZK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "option": "Great Names"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

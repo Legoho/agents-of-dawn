@@ -1,0 +1,32 @@
+{
+ "_id": "PZfxxn1M0JUGJZRh",
+ "_key": "!items!PZfxxn1M0JUGJZRh",
+ "name": "Names and Forms",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Seiðr-seer class feature, 1st level.</em></p><p>You start with two Names, one of which must be an affinity Name of your Great Name, and gain a third at 7th and a fourth at 13th. You know 3 cantrip Forms and 2 Forms of each tier when you gain it, +1 Form of any tier you can cast every even level. You can improvise and Overspeak, and you gain Strain and Surges as in the magic doc.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Seiðr-seer"
+   ]
+  }
+ },
+ "folder": "xj9IgGTdFGxhJuNX",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "seidrSeer",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

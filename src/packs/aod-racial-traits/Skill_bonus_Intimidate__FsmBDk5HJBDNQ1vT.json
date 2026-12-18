@@ -1,0 +1,27 @@
+{
+ "_id": "FsmBDk5HJBDNQ1vT",
+ "_key": "!items!FsmBDk5HJBDNQ1vT",
+ "name": "Skill bonus (Intimidate)",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Hálftröll racial trait.</em></p><p>+2 Intimidate</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "EZ90UyRCDnb0v7q8",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "halftroll"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

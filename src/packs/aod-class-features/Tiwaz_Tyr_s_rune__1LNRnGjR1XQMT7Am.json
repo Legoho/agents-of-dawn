@@ -1,0 +1,32 @@
+{
+ "_id": "1LNRnGjR1XQMT7Am",
+ "_key": "!items!1LNRnGjR1XQMT7Am",
+ "name": "Tiwaz (Tyr's rune)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior · Edge-runes</em></p><p><strong>Item:</strong> Weapon</p><p><strong>Cost:</strong> 1 per +1</p><p><strong>Effect:</strong> +1 attack per point, up to +3</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "rYtVS5C5hTewLGU4",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "option": "Edge-runes"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

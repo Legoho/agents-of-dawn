@@ -1,0 +1,27 @@
+{
+ "_id": "A6m6Y5CDQySJblSU",
+ "_key": "!items!A6m6Y5CDQySJblSU",
+ "name": "Hall-won",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Einherjar racial trait.</em></p><p>Start each day with 1 Glory instead of 0</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "cP3GPiz0p75ygOB6",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "einherjar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

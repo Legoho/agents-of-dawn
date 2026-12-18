@@ -1,0 +1,32 @@
+{
+ "_id": "46eclLVFKkVsooLj",
+ "_key": "!items!46eclLVFKkVsooLj",
+ "name": "Name-hunter",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Seiðr-seer class feature, 5th level.</em></p><p>+1/2 level on checks to learn true names. After you hit the same creature with seiðr-strike three times in one fight, you learn a fragment of its true name: it takes −2 on saves against your Name magic for the rest of your life.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Seiðr-seer"
+   ]
+  }
+ },
+ "folder": "xj9IgGTdFGxhJuNX",
+ "sort": 70,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "seidrSeer",
+   "level": 5
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

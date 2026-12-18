@@ -1,0 +1,32 @@
+{
+ "_id": "tQ0VSzFItgK42j6G",
+ "_key": "!items!tQ0VSzFItgK42j6G",
+ "name": "Ward-breaker",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune Carver · Rune-secrets</em></p><p><strong>Min. level:</strong> 8</p><p><strong>Effect:</strong> Thrown at a creature, a stone also darkens one stave it carries unless it wins a caster-level check (d20 + its CL vs 11 + your CL)</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune Carver"
+   ]
+  }
+ },
+ "folder": "Sm7FimK7hIKgIgfy",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeCarver",
+   "option": "Rune-secrets"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

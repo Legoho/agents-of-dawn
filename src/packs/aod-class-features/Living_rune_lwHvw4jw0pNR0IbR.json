@@ -1,0 +1,32 @@
+{
+ "_id": "lwHvw4jw0pNR0IbR",
+ "_key": "!items!lwHvw4jw0pNR0IbR",
+ "name": "Living rune",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior class feature, 20th level.</em></p><p>You gain 4 extra etching points that can only be placed on your skin and never go dark. Once per day, a rune-burst does not darken its etchings.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "Fr8Cc4PrqIVcODnG",
+ "sort": 140,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "level": 20
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

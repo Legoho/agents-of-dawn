@@ -1,0 +1,28 @@
+{
+ "_id": "NAX25tUeEHQ222lm",
+ "_key": "!items!NAX25tUeEHQ222lm",
+ "name": "Lore (Gods)",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "loreGods",
+  "ability": "int",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Covers:</strong> The Æsir, Vanir, the Children of the End and Yggdrasil; the three priesthoods, their feuds, holy days and taboos; Lucifer and his Pact with Asgard; identify divine creatures and relics.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 16000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

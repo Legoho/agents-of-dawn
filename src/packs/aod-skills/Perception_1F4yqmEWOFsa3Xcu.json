@@ -1,0 +1,28 @@
+{
+ "_id": "1F4yqmEWOFsa3Xcu",
+ "_key": "!items!1F4yqmEWOFsa3Xcu",
+ "name": "Perception",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "perception",
+  "ability": "wis",
+  "acp": false,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Wis</p><p><strong>Used for:</strong> Notice ambushes, hidden doors, a ship on the horizon, a lie in someone's gear.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 9000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "RuQkVTB4Prgje0Ug",
+ "_key": "!items!RuQkVTB4Prgje0Ug",
+ "name": "Fire-tongued",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Múspell-born racial trait.</em></p><p>+1 save DC on fire spells of any tradition</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "Xyw6MeHUZcMbdmNQ",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "muspell-born"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

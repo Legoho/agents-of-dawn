@@ -1,0 +1,32 @@
+{
+ "_id": "F8ZcvBA6AVREInnC",
+ "_key": "!items!F8ZcvBA6AVREInnC",
+ "name": "Jötunn",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker · Great Names</em></p><p><strong>1st:</strong> Giant's grip: +2 CMB; count as one size larger for carrying</p><p><strong>3rd:</strong> Stone-skin: DR 1/— (2 at 9th, 3 at 15th)</p><p><strong>9th:</strong> Once per day become Large for 1 minute per level (+2 Str, reach), no Strain</p><p><strong>15th:</strong> Mountain's patience: Strain sickness counts as one stage lower</p><p><strong>20th:</strong> Immune to petrification and unwilling shape change; once per day become Huge</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "YdWRa46GcGFHBLZK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "option": "Great Names"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "vttmco6q24eo58FX",
+ "_key": "!items!vttmco6q24eo58FX",
+ "name": "Shieldwork",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Shield-Maiden / Huskarl class feature, 1st level.</em></p><p>You can shield block for an adjacent ally who is hit. Each block you make on an ally's behalf earns 1 Glory, not just the first one each fight.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Shield-Maiden / Huskarl"
+   ]
+  }
+ },
+ "folder": "bnzcTJxqm1gQGAHA",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "shieldMaiden",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

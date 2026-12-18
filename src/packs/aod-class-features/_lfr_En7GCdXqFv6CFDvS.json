@@ -1,0 +1,32 @@
+{
+ "_id": "En7GCdXqFv6CFDvS",
+ "_key": "!items!En7GCdXqFv6CFDvS",
+ "name": "Álfr",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker · Great Names</em></p><p><strong>1st:</strong> +4 on Bluff and Disguise; a free illusion cantrip</p><p><strong>3rd:</strong> Once per day, a creature you charm does not know afterwards that it was charmed</p><p><strong>9th:</strong> Álf-light: 20-ft light at will; undead and Shadow creatures inside take −2 on attacks</p><p><strong>15th:</strong> Change your appearance at will</p><p><strong>20th:</strong> Immune to charm and blindness; once per day cast a Light or Mind Form of tier 7 or lower with no Strain</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "YdWRa46GcGFHBLZK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "option": "Great Names"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

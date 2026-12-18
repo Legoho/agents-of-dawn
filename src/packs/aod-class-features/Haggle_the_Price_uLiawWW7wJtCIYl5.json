@@ -1,0 +1,32 @@
+{
+ "_id": "uLiawWW7wJtCIYl5",
+ "_key": "!items!uLiawWW7wJtCIYl5",
+ "name": "Haggle the Price",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja class feature, 12th level.</em></p><p>When your god names a Price, make a Diplomacy check (DC 20 + tier). On a success the GM lightens the Price by one step.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "lgbtJZ257HM0YU0b",
+ "sort": 110,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "level": 12
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

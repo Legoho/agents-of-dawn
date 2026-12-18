@@ -1,0 +1,27 @@
+{
+ "_id": "1Vy1KTDDaVuVeAnY",
+ "_key": "!items!1Vy1KTDDaVuVeAnY",
+ "name": "Skill bonus (Survival)",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rime-born racial trait.</em></p><p>+2 Survival</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "HusTX0Mf375emmUl",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "rime-born"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

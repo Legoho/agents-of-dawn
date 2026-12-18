@@ -1,0 +1,32 @@
+{
+ "_id": "6XkeISqDr7oafte0",
+ "_key": "!items!6XkeISqDr7oafte0",
+ "name": "Great Name",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Seiðr-seer class feature, 1st level.</em></p><p>Choose a Great Name from the Namespeaker's list. You gain its affinity bonus at 1st level and its Name powers later than a Namespeaker: its 1st-level power at 3rd, its 3rd-level power at 9th and its 9th-level power at 15th. You do not gain bonus Great-Name Forms.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Seiðr-seer"
+   ]
+  }
+ },
+ "folder": "xj9IgGTdFGxhJuNX",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "seidrSeer",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

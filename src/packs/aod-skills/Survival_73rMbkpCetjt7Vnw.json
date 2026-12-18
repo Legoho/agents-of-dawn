@@ -1,0 +1,28 @@
+{
+ "_id": "73rMbkpCetjt7Vnw",
+ "_key": "!items!73rMbkpCetjt7Vnw",
+ "name": "Survival",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "survival",
+  "ability": "wis",
+  "acp": false,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Wis</p><p><strong>Used for:</strong> Track, forage, find shelter in a blizzard, avoid trolls' paths, read weather on land.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 14000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

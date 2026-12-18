@@ -1,0 +1,32 @@
+{
+ "_id": "gR1Uj9LLnkn4eaIF",
+ "_key": "!items!gR1Uj9LLnkn4eaIF",
+ "name": "Naming of things",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker class feature, 3rd level.</em></p><p>You can give an object a true name and bind one Form you know into it, making a permanent Named thing at half the item's price. Its bearer speaks the object's name to use it, and the Form fires at your CL with no Strain for the bearer. The object carries the Strain instead: it gains 1 Strain per use, rolls the Surge die like a caster, and loses all Strain at dawn. Anyone who learns its name (from you, or with Namesight DC 20 + your CL) can command it, and another Namespeaker who knows it can unmake it.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "9DwrhaItxVj5OQOG",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "level": 3
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

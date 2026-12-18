@@ -1,0 +1,32 @@
+{
+ "_id": "NfyEIFqwyocokPnt",
+ "_key": "!items!NfyEIFqwyocokPnt",
+ "name": "Gebo (gift)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior · Skin-runes</em></p><p><strong>Effect:</strong> Once per day, lend one etching to an ally's weapon for 1 minute</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "AAO1B96F0LWhmBkU",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "option": "Skin-runes"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "2zH6ANup6qpd8fbC",
+ "_key": "!items!2zH6ANup6qpd8fbC",
+ "name": "Aura of the god",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Oathsworn class feature, 14th level.</em></p><p>Allies within 10 ft gain your Hated foe bonus, and their weapons count as rune-etched for DR.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Oathsworn"
+   ]
+  }
+ },
+ "folder": "X8KV9BnGdv93yPEq",
+ "sort": 130,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "oathsworn",
+   "level": 14
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

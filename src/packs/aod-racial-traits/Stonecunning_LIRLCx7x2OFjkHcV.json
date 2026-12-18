@@ -1,0 +1,27 @@
+{
+ "_id": "LIRLCx7x2OFjkHcV",
+ "_key": "!items!LIRLCx7x2OFjkHcV",
+ "name": "Stonecunning",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Dvergar racial trait.</em></p><p>+2 Perception vs stonework; automatic check within 10 ft.</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "5lFMLTmypgGvluNi",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "dvergar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

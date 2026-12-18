@@ -1,0 +1,27 @@
+{
+ "_id": "TsxvGrSQLw7AIS4f",
+ "_key": "!items!TsxvGrSQLw7AIS4f",
+ "name": "Natural armor",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Dwarf-wrought racial trait.</em></p><p>+1 natural armour bonus to AC</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "BXA2U4rKBusTBD8Q",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "dwarf-wrought"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

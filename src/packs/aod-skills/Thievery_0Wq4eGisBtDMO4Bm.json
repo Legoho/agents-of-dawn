@@ -1,0 +1,28 @@
+{
+ "_id": "0Wq4eGisBtDMO4Bm",
+ "_key": "!items!0Wq4eGisBtDMO4Bm",
+ "name": "Thievery",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "thievery",
+  "ability": "dex",
+  "acp": true,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Dex</p><p><strong>Flags:</strong> T, ACP</p><p><strong>Used for:</strong> Pick locks and pockets, disarm traps, palm small objects. Replaces Disable Device and Sleight of Hand.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 15000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

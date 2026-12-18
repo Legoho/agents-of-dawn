@@ -1,0 +1,32 @@
+{
+ "_id": "8ByJblJ1qxVLBwjl",
+ "_key": "!items!8ByJblJ1qxVLBwjl",
+ "name": "Trap-wise",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune Carver class feature, 3rd level.</em></p><p>Your bonus is added to Reflex saves and AC against traps, rising as the table shows.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune Carver"
+   ]
+  }
+ },
+ "folder": "9Jzf4BwCDFjTdnHQ",
+ "sort": 70,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeCarver",
+   "level": 3
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

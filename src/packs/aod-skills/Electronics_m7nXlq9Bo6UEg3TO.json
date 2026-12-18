@@ -1,0 +1,28 @@
+{
+ "_id": "m7nXlq9Bo6UEg3TO",
+ "_key": "!items!m7nXlq9Bo6UEg3TO",
+ "name": "Electronics",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "electronics",
+  "ability": "int",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Int</p><p><strong>Used for:</strong> Build and fix circuits, radios, power supplies, sensors; scavenge parts.</p><p><strong>Where it meets magic:</strong> Rune-circuits: carved runes that carry current. Needed to wire a device to a rune-battery.</p><p><em>Modern skill: needs kit and power.</em></p>"
+  }
+ },
+ "folder": null,
+ "sort": 28000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

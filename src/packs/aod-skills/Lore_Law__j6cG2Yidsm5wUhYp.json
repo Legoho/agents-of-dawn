@@ -1,0 +1,28 @@
+{
+ "_id": "j6cG2Yidsm5wUhYp",
+ "_key": "!items!j6cG2Yidsm5wUhYp",
+ "name": "Lore (Law)",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "loreLaw",
+  "ability": "int",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Covers:</strong> Thing law, oaths and their binding, wergild prices, outlawry, inheritance, the rules of hospitality and the duel (hólmganga).</p>"
+  }
+ },
+ "folder": null,
+ "sort": 19000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

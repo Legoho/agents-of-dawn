@@ -1,0 +1,32 @@
+{
+ "_id": "al4btvGogHqSsXpk",
+ "_key": "!items!al4btvGogHqSsXpk",
+ "name": "Armour training",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Shield-Maiden / Huskarl class feature, 3rd level.</em></p><p>Each step lowers armour check penalty by 1 and raises max Dex by 1. From step 2 you move at full speed in medium armour, from step 3 in heavy.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Shield-Maiden / Huskarl"
+   ]
+  }
+ },
+ "folder": "bnzcTJxqm1gQGAHA",
+ "sort": 50,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "shieldMaiden",
+   "level": 3
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

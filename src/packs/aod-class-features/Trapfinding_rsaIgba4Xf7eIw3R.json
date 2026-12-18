@@ -1,0 +1,32 @@
+{
+ "_id": "rsaIgba4Xf7eIw3R",
+ "_key": "!items!rsaIgba4Xf7eIw3R",
+ "name": "Trapfinding",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer class feature, 1st level.</em></p><p>Add 1/2 level (minimum 1) to Perception checks to find traps and to Disable Device checks. You can disarm magical traps.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "nbkuJ8dMLEoqrJ7M",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "2D23702RRUi4ga0u",
+ "_key": "!items!2D23702RRUi4ga0u",
+ "name": "Nature bond",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer class feature, 1st level.</em></p><p>Choose an animal companion (a wolf, hawk, boar, horse or bear) that advances like a PF1e druid's at your level − 3, or full level on the Root-keeper path. Or choose the Tree's favour: one extra Boon per day of your highest tier, for a growth, weather or travel liturgy only.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "nbkuJ8dMLEoqrJ7M",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

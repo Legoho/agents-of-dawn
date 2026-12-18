@@ -1,0 +1,32 @@
+{
+ "_id": "aqsZHddJZf95Xp6H",
+ "_key": "!items!aqsZHddJZf95Xp6H",
+ "name": "God's hand",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Oathsworn class feature, 2nd level.</em></p><p>1/2 level + Cha times per day, heal 1d6 per two levels by touch (swift action on yourself, standard on another). An Oathsworn of the Children of the End may instead deal the same damage with a melee touch attack. A root-warden's touch also ends shaken, confused or frightened.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Oathsworn"
+   ]
+  }
+ },
+ "folder": "X8KV9BnGdv93yPEq",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "oathsworn",
+   "level": 2
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

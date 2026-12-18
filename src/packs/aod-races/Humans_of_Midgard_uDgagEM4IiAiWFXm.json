@@ -6,9 +6,47 @@
  "img": "icons/environment/people/group.webp",
  "system": {
   "description": {
-   "value": "<p><em>9 race points.</em></p><p>Humans are the adaptable baseline race, built exactly as PF1e humans. In the myths, Odin and his brothers shaped the first pair, Askr and Embla, from two trees on the shore. Two humans, Líf and Lífþrasir, hid in Hoddmímir's wood through Ragnarök and repopulated the world. Midgard's people can trace their line to that pair.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (human)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Human heritage: +2 to any one</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Linguist: Norse + any one; bonus languages: any</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Flexible bonus feat</td>\n<td>One extra feat at 1st level</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Skilled</td>\n<td>+1 skill rank per level</td>\n<td>4</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> any one, chosen at 1st level. Humans take only the standard reward.</p>"
+   "value": "<p><em>9 race points.</em></p><p><strong>Human heritage:</strong> add +2 to one ability score of your choice on the race's Changes tab.</p><p>Humans are the adaptable baseline race, built exactly as PF1e humans. In the myths, Odin and his brothers shaped the first pair, Askr and Embla, from two trees on the shore. Two humans, Líf and Lífþrasir, hid in Hoddmímir's wood through Ragnarök and repopulated the world. Midgard's people can trace their line to that pair.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (human)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Human heritage: +2 to any one</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Linguist: Norse + any one; bonus languages: any</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Flexible bonus feat</td>\n<td>One extra feat at 1st level</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Skilled</td>\n<td>+1 skill rank per level</td>\n<td>4</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> any one, chosen at 1st level. Humans take only the standard reward.</p>"
   },
-  "size": "med"
+  "creatureTypes": [
+   "humanoid"
+  ],
+  "creatureSubtypes": [
+   "human"
+  ],
+  "size": "med",
+  "speeds": {
+   "land": 30
+  },
+  "changes": {
+   "8tj8spcc": {
+    "_id": "8tj8spcc",
+    "formula": "1",
+    "target": "bonusFeats",
+    "type": "untyped"
+   },
+   "zm2g2jxz": {
+    "_id": "zm2g2jxz",
+    "formula": "@attributes.hd.total",
+    "target": "bonusSkillRanks",
+    "type": "untyped"
+   }
+  },
+  "changeFlags": [],
+  "contextNotes": {},
+  "languages": [
+   "Norse"
+  ],
+  "links": {
+   "supplements": [
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.c0aQZFSByx2eA8ML"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.kr6jGx4l0ASYxAfK"
+    }
+   ]
+  }
  },
  "folder": null,
  "sort": 0,

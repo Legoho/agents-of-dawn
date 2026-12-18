@@ -1,0 +1,27 @@
+{
+ "_id": "tvKeYgXqMxqtFk13",
+ "_key": "!items!tvKeYgXqMxqtFk13",
+ "name": "Energy resistance",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Marbendlar racial trait.</em></p><p>Cold 5 (the deep sea)</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "ZB17frcuRCO3jXmZ",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "marbendlar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

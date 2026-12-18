@@ -1,0 +1,32 @@
+{
+ "_id": "Ea71G2qy7mapHyQy",
+ "_key": "!items!Ea71G2qy7mapHyQy",
+ "name": "Fury powers",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker class feature, 2nd level.</em></p><p>One at 2nd level and every two levels after. Powers only work during the berserkergang.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "R38nBXfsZouznk3H",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "level": 2
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

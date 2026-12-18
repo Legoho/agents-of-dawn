@@ -1,0 +1,32 @@
+{
+ "_id": "FtZL1GPgCpJfmXpJ",
+ "_key": "!items!FtZL1GPgCpJfmXpJ",
+ "name": "Eihwaz (yew)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior · Edge-runes</em></p><p><strong>Item:</strong> Bow</p><p><strong>Cost:</strong> 1</p><p><strong>Effect:</strong> +1 range increment and +1 damage</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "rYtVS5C5hTewLGU4",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "option": "Edge-runes"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

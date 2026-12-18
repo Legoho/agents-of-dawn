@@ -8,7 +8,88 @@
   "description": {
    "value": "<p><em>9 race points.</em></p><p>Draugar are the walking dead of the sagas: the dead who never went to Hel and stayed in their burial mounds. They are heavy, strong, and guard their treasure. In Grettis saga, the draugr Glámr curses Grettir with a single look in the moonlight. In Eyrbyggja saga, Þórólfr's corpse grows so heavy that oxen can barely drag it. A playable draugr is still half-alive, returned to finish something.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (draugr, half-undead); darkvision 60 ft., +2 saves vs disease and mind-affecting effects, harmed by positive and healed by negative energy</td>\n<td>5</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / slow (20 ft., never reduced by armour or load)</td>\n<td>–1</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Str, +2 Cha, –2 Dex</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Grave-heavy <em>(stability)</em></td>\n<td>+4 CMD vs bull rush and trip while standing on the ground</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Intimidate</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Mound-hoard <em>(greed)</em></td>\n<td>+2 Appraise on gold, gems and grave-goods</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Glámr's look <em>(gift)</em></td>\n<td>1/day: one creature within 30 ft. takes –2 on attacks and saves for 1 round per level (Will negates; tier 1)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Light sensitivity</td>\n<td>Dazzled in bright light</td>\n<td>–1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Goði / Gyðja. Alternate reward: +1/2 on Intimidate checks per level.</p>"
   },
-  "size": "med"
+  "creatureTypes": [
+   "humanoid"
+  ],
+  "creatureSubtypes": [
+   "draugr",
+   "half-undead"
+  ],
+  "size": "med",
+  "speeds": {
+   "land": 20
+  },
+  "changes": {
+   "k4oxtnrc": {
+    "_id": "k4oxtnrc",
+    "formula": "2",
+    "target": "str",
+    "type": "racial"
+   },
+   "jjwcryv2": {
+    "_id": "jjwcryv2",
+    "formula": "2",
+    "target": "cha",
+    "type": "racial"
+   },
+   "14fsvuv1": {
+    "_id": "14fsvuv1",
+    "formula": "-2",
+    "target": "dex",
+    "type": "racial"
+   },
+   "sotkr8vs": {
+    "_id": "sotkr8vs",
+    "formula": "2",
+    "target": "skill.intimidate",
+    "type": "racial"
+   },
+   "nnv570sv": {
+    "_id": "nnv570sv",
+    "formula": "60",
+    "target": "sensedv",
+    "type": "untyped",
+    "operator": "set"
+   }
+  },
+  "changeFlags": [
+   "mediumArmorFullSpeed",
+   "heavyArmorFullSpeed",
+   "noMediumEncumbrance",
+   "noHeavyEncumbrance"
+  ],
+  "contextNotes": {
+   "Sn1ZchVumncKguom": {
+    "target": "allSavingThrows",
+    "text": "+[[2]] Racial vs disease and mind-affecting effects"
+   },
+   "czwsNeUeIG4sGdN6": {
+    "target": "cmd",
+    "text": "+[[4]] vs bull rush and trip while standing on the ground"
+   }
+  },
+  "languages": [
+   "Norse"
+  ],
+  "links": {
+   "supplements": [
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.Bb0EhQ5LAZXhvRjJ"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.DsmHeUOjJef1FjIw"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.kJgpuGuybO8dCyDB"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.qZUlad8yOt3O9JT4"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.8DkJSHA2TOuf8E0k"
+    }
+   ]
+  }
  },
  "folder": null,
  "sort": 15000,

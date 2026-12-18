@@ -1,0 +1,16 @@
+{
+ "_id": "BXA2U4rKBusTBD8Q",
+ "_key": "!folders!BXA2U4rKBusTBD8Q",
+ "name": "Dwarf-wrought",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 17,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

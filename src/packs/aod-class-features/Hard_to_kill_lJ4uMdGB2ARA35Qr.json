@@ -1,0 +1,32 @@
+{
+ "_id": "lJ4uMdGB2ARA35Qr",
+ "_key": "!items!lJ4uMdGB2ARA35Qr",
+ "name": "Hard to kill",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker · Fury powers</em></p><p><strong>Min. level:</strong> 10</p><p><strong>Effect in the trance:</strong> Stand fast costs 1 Glory instead of 2</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "17TUGawaP1vReirt",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "option": "Fury powers"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

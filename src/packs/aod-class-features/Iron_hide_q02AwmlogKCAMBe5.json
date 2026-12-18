@@ -1,0 +1,32 @@
+{
+ "_id": "q02AwmlogKCAMBe5",
+ "_key": "!items!q02AwmlogKCAMBe5",
+ "name": "Iron hide",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker class feature, 7th level.</em></p><p>DR 1/— at all times, rising by 1 every three levels to DR 5/— at 19th.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "R38nBXfsZouznk3H",
+ "sort": 60,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "level": 7
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

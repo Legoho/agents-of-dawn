@@ -1,0 +1,29 @@
+{
+ "_id": "9WYornNdqcyFApRK",
+ "_key": "!items!9WYornNdqcyFApRK",
+ "name": "Profession",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "profession",
+  "ability": "wis",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": ""
+  },
+  "subskills": true
+ },
+ "folder": null,
+ "sort": 23000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

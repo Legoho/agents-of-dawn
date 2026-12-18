@@ -1,0 +1,27 @@
+{
+ "_id": "G6DeHBSNF0qsKt6C",
+ "_key": "!items!G6DeHBSNF0qsKt6C",
+ "name": "Darkvision",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Dvergar racial trait.</em></p><p>60 ft.</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "5lFMLTmypgGvluNi",
+ "sort": 70,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "dvergar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

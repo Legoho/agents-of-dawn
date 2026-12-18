@@ -1,0 +1,32 @@
+{
+ "_id": "bcefJ0QhIZid3csm",
+ "_key": "!items!bcefJ0QhIZid3csm",
+ "name": "Varg",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker · Great Names</em></p><p><strong>1st:</strong> Scent; +2 on Perception and Survival</p><p><strong>3rd:</strong> A wolf companion, as a Wanderer's at your level − 2</p><p><strong>9th:</strong> Speak with beasts at will; a beast must make a Will save to attack you</p><p><strong>15th:</strong> Once per day summon a pack of dire wolves with no slot or Strain</p><p><strong>20th:</strong> Your summoned beasts and companion gain +4 Str and Con and are immune to fear</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "YdWRa46GcGFHBLZK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "option": "Great Names"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

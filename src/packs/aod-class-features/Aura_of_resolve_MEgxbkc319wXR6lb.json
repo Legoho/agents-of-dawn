@@ -1,0 +1,32 @@
+{
+ "_id": "MEgxbkc319wXR6lb",
+ "_key": "!items!MEgxbkc319wXR6lb",
+ "name": "Aura of resolve",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Oathsworn class feature, 8th level.</em></p><p>You are immune to charm; allies within 10 ft gain +4 on saves against it.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Oathsworn"
+   ]
+  }
+ },
+ "folder": "X8KV9BnGdv93yPEq",
+ "sort": 110,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "oathsworn",
+   "level": 8
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

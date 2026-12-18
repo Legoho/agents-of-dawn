@@ -1,0 +1,28 @@
+{
+ "_id": "gcQMH6lSbmc5HU26",
+ "_key": "!items!gcQMH6lSbmc5HU26",
+ "name": "Guile",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "guile",
+  "ability": "cha",
+  "acp": false,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Cha</p><p><strong>Used for:</strong> Lie, feint, wear a disguise, pass a hidden message. Replaces Bluff and Disguise.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 5000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

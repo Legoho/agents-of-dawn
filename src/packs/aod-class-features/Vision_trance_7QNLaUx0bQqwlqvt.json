@@ -1,0 +1,32 @@
+{
+ "_id": "7QNLaUx0bQqwlqvt",
+ "_key": "!items!7QNLaUx0bQqwlqvt",
+ "name": "Vision-trance",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Seiðr-seer class feature, 4th level.</em></p><p>As a move action, spend 1 pool point to lower your Strain by 1. From 11th (Improved) it lowers Strain by 2; from 19th (Greater) it is a swift action.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Seiðr-seer"
+   ]
+  }
+ },
+ "folder": "xj9IgGTdFGxhJuNX",
+ "sort": 60,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "seidrSeer",
+   "level": 4
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

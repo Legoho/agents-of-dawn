@@ -1,0 +1,28 @@
+{
+ "_id": "hwcCZwFXytwsTUoz",
+ "_key": "!items!hwcCZwFXytwsTUoz",
+ "name": "Stealth",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "stealth",
+  "ability": "dex",
+  "acp": true,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Dex</p><p><strong>Flags:</strong> ACP</p><p><strong>Used for:</strong> Move unseen and unheard, hide in snow or forest.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 13000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

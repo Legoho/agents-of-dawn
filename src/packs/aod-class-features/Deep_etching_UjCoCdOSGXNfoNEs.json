@@ -1,0 +1,32 @@
+{
+ "_id": "UjCoCdOSGXNfoNEs",
+ "_key": "!items!UjCoCdOSGXNfoNEs",
+ "name": "Deep etching",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior class feature, 11th level.</em></p><p>When a shield splinters, its etchings pass into the next shield you draw instead of going dark.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "Fr8Cc4PrqIVcODnG",
+ "sort": 100,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "level": 11
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

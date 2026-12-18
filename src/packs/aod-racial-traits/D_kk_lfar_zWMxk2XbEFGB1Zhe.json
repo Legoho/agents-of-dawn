@@ -1,0 +1,16 @@
+{
+ "_id": "zWMxk2XbEFGB1Zhe",
+ "_key": "!folders!zWMxk2XbEFGB1Zhe",
+ "name": "Dökkálfar",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 3,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

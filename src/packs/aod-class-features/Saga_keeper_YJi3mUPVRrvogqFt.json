@@ -1,0 +1,32 @@
+{
+ "_id": "YJi3mUPVRrvogqFt",
+ "_key": "!items!YJi3mUPVRrvogqFt",
+ "name": "Saga-keeper",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Skald class feature, 1st level.</em></p><p>After a battle, you may compose its saga during downtime, as in the combat doc: each hero you name keeps +1 Glory into the next session (+2 from 11th). Only a Skald can do this.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Skald"
+   ]
+  }
+ },
+ "folder": "eYvhbj51qLDoJnlw",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "skald",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

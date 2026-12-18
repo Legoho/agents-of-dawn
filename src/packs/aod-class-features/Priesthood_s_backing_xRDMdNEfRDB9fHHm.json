@@ -1,0 +1,32 @@
+{
+ "_id": "xRDMdNEfRDB9fHHm",
+ "_key": "!items!xRDMdNEfRDB9fHHm",
+ "name": "Priesthood's backing",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja class feature, 4th level.</em></p><p>Temples of your priesthood give you shelter, healing at cost and a hearing with local leaders. They will also call on you.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "lgbtJZ257HM0YU0b",
+ "sort": 70,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "level": 4
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

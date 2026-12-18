@@ -1,0 +1,32 @@
+{
+ "_id": "vt7LxxFUl2K5xxdI",
+ "_key": "!items!vt7LxxFUl2K5xxdI",
+ "name": "Fury verse",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Skald class feature, 3rd level.</em></p><p>At 3rd level and every three levels after, choose one Berserker fury power of your level or lower. Allies under your battle-chant gain it as if they were in the berserkergang, without its limits.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Skald"
+   ]
+  }
+ },
+ "folder": "eYvhbj51qLDoJnlw",
+ "sort": 50,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "skald",
+   "level": 3
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "NXAHX0JscSkf5v4D",
+ "_key": "!items!NXAHX0JscSkf5v4D",
+ "name": "Lore",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Skald class feature, 1st level.</em></p><p>Add 1/2 level to all Knowledge checks, and you can try them untrained.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Skald"
+   ]
+  }
+ },
+ "folder": "eYvhbj51qLDoJnlw",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "skald",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

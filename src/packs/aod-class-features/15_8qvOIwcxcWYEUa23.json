@@ -1,0 +1,32 @@
+{
+ "_id": "8qvOIwcxcWYEUa23",
+ "_key": "!items!8qvOIwcxcWYEUa23",
+ "name": "15",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer · Paths</em></p><p><strong>Root-keeper (druid): beasts and growing things:</strong> Call the wild: once per day, summon beasts as a tier 6 liturgy with no Boon</p><p><strong>Well-seer (oracle): the Norns' threads:</strong> True-name glimpse: once per day, learn a fragment of a true name you see written in a creature's fate (−2 on its saves against you)</p><p><strong>Way-walker (guide): the roads of the Nine Worlds:</strong> Guide of the lost: speak with any spirit of the dead, and undead take −2 on attacks against you</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "dZXQtaVjt6seJwpX",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "option": "Paths"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

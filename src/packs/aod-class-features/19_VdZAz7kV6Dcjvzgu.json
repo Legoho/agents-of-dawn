@@ -1,0 +1,32 @@
+{
+ "_id": "VdZAz7kV6Dcjvzgu",
+ "_key": "!items!VdZAz7kV6Dcjvzgu",
+ "name": "19",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer · Paths</em></p><p><strong>Root-keeper (druid): beasts and growing things:</strong> Heart of the forest: in woodland you cannot be surprised, gain +10 on Stealth and fast healing 2</p><p><strong>Well-seer (oracle): the Norns' threads:</strong> Urðr's well: once per week, ask any question and get a true answer; the first time, it costs you an eye (lost eye Wound)</p><p><strong>Way-walker (guide): the roads of the Nine Worlds:</strong> Root of all ways: Root-road once per day</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "dZXQtaVjt6seJwpX",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "option": "Paths"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

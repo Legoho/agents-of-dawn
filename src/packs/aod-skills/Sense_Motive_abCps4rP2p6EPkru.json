@@ -1,0 +1,28 @@
+{
+ "_id": "abCps4rP2p6EPkru",
+ "_key": "!items!abCps4rP2p6EPkru",
+ "name": "Sense Motive",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "senseMotive",
+  "ability": "wis",
+  "acp": false,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Wis</p><p><strong>Used for:</strong> Spot a lie, read a mood, tell if an oath is meant.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 12000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "kr6jGx4l0ASYxAfK",
+ "_key": "!items!kr6jGx4l0ASYxAfK",
+ "name": "Skilled",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Humans of Midgard racial trait.</em></p><p>+1 skill rank per level</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "QBamhaULOO7YXffB",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "humans-of-midgard"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

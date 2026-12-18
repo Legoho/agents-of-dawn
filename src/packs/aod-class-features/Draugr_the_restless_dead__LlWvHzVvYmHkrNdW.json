@@ -1,0 +1,32 @@
+{
+ "_id": "LlWvHzVvYmHkrNdW",
+ "_key": "!items!LlWvHzVvYmHkrNdW",
+ "name": "Draugr (the restless dead)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker · Great Names</em></p><p><strong>Affinity Names:</strong> Shadow, Flesh</p><p><strong>Speciality:</strong> Death, decay and dread</p><p><strong>Affinity bonus:</strong> Effects that harm the living or cause fear have +1 save DC</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "YdWRa46GcGFHBLZK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "option": "Great Names"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

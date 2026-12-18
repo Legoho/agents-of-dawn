@@ -1,0 +1,16 @@
+{
+ "_id": "dmsuRwhtHKQAGP5G",
+ "_key": "!folders!dmsuRwhtHKQAGP5G",
+ "name": "Huldufólk",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 14,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

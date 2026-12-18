@@ -1,0 +1,32 @@
+{
+ "_id": "k2QjhtJxxp3UwkJV",
+ "_key": "!items!k2QjhtJxxp3UwkJV",
+ "name": "Trader",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer · Trade-talents</em></p><p><strong>Min. level:</strong> 4</p><p><strong>Effect:</strong> Buy at 10% less and sell at 10% more in any market</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "IrCGMDPqRZ7dSH1S",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "option": "Trade-talents"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

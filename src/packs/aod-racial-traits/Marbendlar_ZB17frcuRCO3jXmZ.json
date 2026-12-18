@@ -1,0 +1,16 @@
+{
+ "_id": "ZB17frcuRCO3jXmZ",
+ "_key": "!folders!ZB17frcuRCO3jXmZ",
+ "name": "Marbendlar",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 10,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

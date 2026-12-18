@@ -1,0 +1,32 @@
+{
+ "_id": "Aa9keGRELva9PHEc",
+ "_key": "!items!Aa9keGRELva9PHEc",
+ "name": "Bound to iron",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior class feature, 1st level.</em></p><p>You cannot carve staves or stones, but you can fire staves and throw stones made by others, with their maker's CL and DC. Once initiative is rolled you cannot inscribe, re-etch or move runes until the fight ends. Outside combat, re-etching one item takes 10 minutes.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "Fr8Cc4PrqIVcODnG",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "Xy2ICdlDbZ1Syg3l",
+ "_key": "!items!Xy2ICdlDbZ1Syg3l",
+ "name": "Resist level drain",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Hel-touched racial trait.</em></p><p>No penalties from the first negative level each day; +2 saves vs level drain</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "ajfQ2gQdgqgtdEJI",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "hel-touched"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

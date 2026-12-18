@@ -1,0 +1,27 @@
+{
+ "_id": "Bb0EhQ5LAZXhvRjJ",
+ "_key": "!items!Bb0EhQ5LAZXhvRjJ",
+ "name": "Grave-heavy",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Draugr racial trait.</em></p><p>+4 CMD vs bull rush and trip while standing on the ground</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "skhiubgwMigJUEDS",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "draugr"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

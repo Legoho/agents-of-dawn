@@ -1,0 +1,32 @@
+{
+ "_id": "qWvqEBqdUG1XSwSa",
+ "_key": "!items!qWvqEBqdUG1XSwSa",
+ "name": "Hallowed ground",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja class feature, 16th level.</em></p><p>Your hallowing can instead consecrate its burst for 1 minute: its rider applies to everyone inside at the start of each of their turns.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "lgbtJZ257HM0YU0b",
+ "sort": 120,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "level": 16
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

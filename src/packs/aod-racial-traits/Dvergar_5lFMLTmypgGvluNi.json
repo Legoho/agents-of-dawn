@@ -1,0 +1,16 @@
+{
+ "_id": "5lFMLTmypgGvluNi",
+ "_key": "!folders!5lFMLTmypgGvluNi",
+ "name": "Dvergar",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 1,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

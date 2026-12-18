@@ -1,0 +1,32 @@
+{
+ "_id": "cBdivYv7saEAHPnW",
+ "_key": "!items!cBdivYv7saEAHPnW",
+ "name": "Breaking-staves",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune Carver class feature, 1st level.</em></p><p>Breaking a stave is a standard action. An area spell is centred on whoever breaks it; a single-target spell affects the breaker or a creature they touch. Use Triggers (When struck, When crossed) for staves that fire with no action.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune Carver"
+   ]
+  }
+ },
+ "folder": "9Jzf4BwCDFjTdnHQ",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeCarver",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

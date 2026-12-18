@@ -1,0 +1,32 @@
+{
+ "_id": "xVEZT1z67JYLOCoL",
+ "_key": "!items!xVEZT1z67JYLOCoL",
+ "name": "Tyr",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja · The gods for Goðar and Oathsworn</em></p><p><strong>Tenets:</strong> Keep oaths; judge fairly; every remedy has a price</p><p><strong>Weapon:</strong> Sword</p><p><strong>Hallowing:</strong> Smite (Will half), only against creatures that have harmed someone this fight</p><p><strong>Patron gift:</strong> Once per hour, know whether one sworn statement is a lie</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "9TDj0SIXktuoExYQ",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "option": "The gods for Goðar and Oathsworn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "I5sjIMDWdtGD5Q23",
+ "_key": "!items!I5sjIMDWdtGD5Q23",
+ "name": "Stability",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Dvergar racial trait.</em></p><p>+4 CMD vs bull rush and trip while standing on the ground</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "5lFMLTmypgGvluNi",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "dvergar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

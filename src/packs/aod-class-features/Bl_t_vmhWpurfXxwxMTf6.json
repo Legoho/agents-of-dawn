@@ -1,0 +1,32 @@
+{
+ "_id": "vmhWpurfXxwxMTf6",
+ "_key": "!items!vmhWpurfXxwxMTf6",
+ "name": "Blót",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja class feature, 2nd level.</em></p><p>A one-hour sacrifice worth 10 gp × your level, at most once per week. If the GM judges it worthy, gain 1 Favor.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "lgbtJZ257HM0YU0b",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "level": 2
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

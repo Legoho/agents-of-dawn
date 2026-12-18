@@ -1,0 +1,32 @@
+{
+ "_id": "qrjYPB3itjRteI6a",
+ "_key": "!items!qrjYPB3itjRteI6a",
+ "name": "Skin-runes",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior class feature, 3rd level.</em></p><p>At 3rd, 7th, 11th, 15th and 19th level, tattoo one skin-rune on yourself (table below). Skin-runes never go dark and can never be re-etched, changed or removed, so choose with care.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "Fr8Cc4PrqIVcODnG",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "level": 3
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

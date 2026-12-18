@@ -1,0 +1,32 @@
+{
+ "_id": "5TiJhiyRGpMsTA9z",
+ "_key": "!items!5TiJhiyRGpMsTA9z",
+ "name": "Uncanny dodge",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer · Trade-talents</em></p><p><strong>Min. level:</strong> 4</p><p><strong>Effect:</strong> You cannot be caught flat-footed</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "IrCGMDPqRZ7dSH1S",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "option": "Trade-talents"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

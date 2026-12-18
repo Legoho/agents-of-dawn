@@ -1,0 +1,27 @@
+{
+ "_id": "2ntrZioeChimrP7P",
+ "_key": "!items!2ntrZioeChimrP7P",
+ "name": "Fall and rise (ferocity)",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Einherjar racial trait.</em></p><p>Stay conscious and keep acting below 0 hp; staggered, and lose 1 hp each round you act</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "cP3GPiz0p75ygOB6",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "einherjar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

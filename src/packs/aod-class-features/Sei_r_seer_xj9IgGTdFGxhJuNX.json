@@ -1,0 +1,16 @@
+{
+ "_id": "xj9IgGTdFGxhJuNX",
+ "_key": "!folders!xj9IgGTdFGxhJuNX",
+ "name": "Seiðr-seer",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 6,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

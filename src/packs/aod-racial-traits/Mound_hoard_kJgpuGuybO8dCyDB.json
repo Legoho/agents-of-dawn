@@ -1,0 +1,27 @@
+{
+ "_id": "kJgpuGuybO8dCyDB",
+ "_key": "!items!kJgpuGuybO8dCyDB",
+ "name": "Mound-hoard",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Draugr racial trait.</em></p><p>+2 Appraise on gold, gems and grave-goods</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "skhiubgwMigJUEDS",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "draugr"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

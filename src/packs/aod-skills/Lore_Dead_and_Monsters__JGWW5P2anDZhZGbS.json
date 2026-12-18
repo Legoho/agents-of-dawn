@@ -1,0 +1,28 @@
+{
+ "_id": "JGWW5P2anDZhZGbS",
+ "_key": "!items!JGWW5P2anDZhZGbS",
+ "name": "Lore (Dead and Monsters)",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "loreDead",
+  "ability": "int",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Covers:</strong> Draugar, haugbúar, trolls, jötnar, dragons and the restless dead; how to lay them to rest or keep them in their mounds.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 21000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

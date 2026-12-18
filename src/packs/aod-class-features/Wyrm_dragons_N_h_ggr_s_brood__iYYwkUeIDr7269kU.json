@@ -1,0 +1,32 @@
+{
+ "_id": "iYYwkUeIDr7269kU",
+ "_key": "!items!iYYwkUeIDr7269kU",
+ "name": "Wyrm (dragons, Níðhöggr's brood)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker · Great Names</em></p><p><strong>Affinity Names:</strong> Fire, Frost, Wind, Sea</p><p><strong>Speciality:</strong> Elemental force</p><p><strong>Affinity bonus:</strong> Damage from affinity Names deals +1 per die</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "YdWRa46GcGFHBLZK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "option": "Great Names"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

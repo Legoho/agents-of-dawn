@@ -1,0 +1,32 @@
+{
+ "_id": "0U3wGvT4rfc56YpG",
+ "_key": "!items!0U3wGvT4rfc56YpG",
+ "name": "Fate-knots",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Seiðr-seer class feature, 7th level.</em></p><p>You can tie one Form you know into a knotted cord made for one named creature, at 50 gp × tier × your level. When you tie it, name a fate, such as \"when she falls below 0 HP\" or \"when he is lied to\". The Form fires on the bearer the moment that fate comes to pass, with no action. A knot works for no one else and unties once used. You can have as many knots out as your Wis mod (minimum 1).</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Seiðr-seer"
+   ]
+  }
+ },
+ "folder": "xj9IgGTdFGxhJuNX",
+ "sort": 80,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "seidrSeer",
+   "level": 7
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

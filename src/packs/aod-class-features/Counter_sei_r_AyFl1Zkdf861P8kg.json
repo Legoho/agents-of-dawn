@@ -1,0 +1,32 @@
+{
+ "_id": "AyFl1Zkdf861P8kg",
+ "_key": "!items!AyFl1Zkdf861P8kg",
+ "name": "Counter-seiðr",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Seiðr-seer class feature, 16th level.</em></p><p>When a foe you hit this round casts a spell, counter it as an immediate action, without readying and without the usual +2 Strain for an immediate counter.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Seiðr-seer"
+   ]
+  }
+ },
+ "folder": "xj9IgGTdFGxhJuNX",
+ "sort": 100,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "seidrSeer",
+   "level": 16
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

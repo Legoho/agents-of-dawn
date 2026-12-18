@@ -1,0 +1,27 @@
+{
+ "_id": "8DkJSHA2TOuf8E0k",
+ "_key": "!items!8DkJSHA2TOuf8E0k",
+ "name": "Light sensitivity",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Draugr racial trait.</em></p><p>Dazzled in bright light</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "skhiubgwMigJUEDS",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "draugr"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

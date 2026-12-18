@@ -1,0 +1,32 @@
+{
+ "_id": "I24hSpeKTBc38zAS",
+ "_key": "!items!I24hSpeKTBc38zAS",
+ "name": "Armour mastery",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Shield-Maiden / Huskarl class feature, 19th level.</em></p><p>DR 5/— while wearing armour or carrying a shield.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Shield-Maiden / Huskarl"
+   ]
+  }
+ },
+ "folder": "bnzcTJxqm1gQGAHA",
+ "sort": 70,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "shieldMaiden",
+   "level": 19
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

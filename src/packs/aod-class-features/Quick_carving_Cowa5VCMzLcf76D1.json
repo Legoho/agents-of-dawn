@@ -1,0 +1,32 @@
+{
+ "_id": "Cowa5VCMzLcf76D1",
+ "_key": "!items!Cowa5VCMzLcf76D1",
+ "name": "Quick carving",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune Carver class feature, 9th level.</em></p><p>You carve two runes per full-round action in the field.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune Carver"
+   ]
+  }
+ },
+ "folder": "9Jzf4BwCDFjTdnHQ",
+ "sort": 90,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeCarver",
+   "level": 9
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

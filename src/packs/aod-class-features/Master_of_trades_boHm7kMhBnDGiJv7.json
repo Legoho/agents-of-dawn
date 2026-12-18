@@ -1,0 +1,32 @@
+{
+ "_id": "boHm7kMhBnDGiJv7",
+ "_key": "!items!boHm7kMhBnDGiJv7",
+ "name": "Master of trades",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer class feature, 1st level.</em></p><p>Add 1/2 level to all Craft and Profession checks, and you can attempt any Craft or Profession untrained. Once per day you may take 10 on a Craft, Profession or Appraise check even under pressure.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "nbkuJ8dMLEoqrJ7M",
+ "sort": 50,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

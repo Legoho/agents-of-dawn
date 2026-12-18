@@ -1,0 +1,32 @@
+{
+ "_id": "qpn4Vcr71lc5ytyB",
+ "_key": "!items!qpn4Vcr71lc5ytyB",
+ "name": "Shield-biter",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker · Fury powers</em></p><p><strong>Min. level:</strong> 2</p><p><strong>Effect in the trance:</strong> When you enter the trance, foes within 30 ft who see you make a Will save (DC 10 + 1/2 level + Con) or are shaken for 1 round</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "17TUGawaP1vReirt",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "option": "Fury powers"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

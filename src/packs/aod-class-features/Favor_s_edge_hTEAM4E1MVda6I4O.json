@@ -1,0 +1,32 @@
+{
+ "_id": "hTEAM4E1MVda6I4O",
+ "_key": "!items!hTEAM4E1MVda6I4O",
+ "name": "Favor's edge",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Oathsworn class feature, 3rd level.</em></p><p>Favor fuels your powers:</p>\n<table>\n<thead>\n<tr>\n<th>Favor</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>+1 or more</td>\n<td>Oath-strike adds your Favor to damage on its first hit each round</td>\n</tr>\n<tr>\n<td>+3 or more</td>\n<td>God's hand heals your Favor extra per use</td>\n</tr>\n<tr>\n<td>−2 to 0</td>\n<td>No bonus</td>\n</tr>\n<tr>\n<td>−3 or less</td>\n<td>Oath-strike, God's hand and your auras stop working until Favor is back to −2</td>\n</tr>\n</tbody>\n</table>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Oathsworn"
+   ]
+  }
+ },
+ "folder": "X8KV9BnGdv93yPEq",
+ "sort": 60,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "oathsworn",
+   "level": 3
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

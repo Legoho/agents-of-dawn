@@ -1,0 +1,27 @@
+{
+ "_id": "eyMG5rS9MVZn3DOD",
+ "_key": "!items!eyMG5rS9MVZn3DOD",
+ "name": "Claws",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Aesterlar racial trait.</em></p><p>Two claws, 1d4 each, primary natural attacks</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "Iclqo77IIXanZHAs",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "aesterlar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

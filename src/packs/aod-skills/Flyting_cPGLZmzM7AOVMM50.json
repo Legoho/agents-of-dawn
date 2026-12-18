@@ -1,0 +1,28 @@
+{
+ "_id": "cPGLZmzM7AOVMM50",
+ "_key": "!items!cPGLZmzM7AOVMM50",
+ "name": "Flyting",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "flyting",
+  "ability": "cha",
+  "acp": false,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Cha</p><p><strong>Used for:</strong> Ritual boasts and insult-duels. A good boast before battle earns Glory (see Combat system); a won flyting can shame a foe (shaken) or end a feud without blood.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 4000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

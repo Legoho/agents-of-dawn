@@ -1,0 +1,27 @@
+{
+ "_id": "TIHadRzRveWNVzKd",
+ "_key": "!items!TIHadRzRveWNVzKd",
+ "name": "Negative energy affinity",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Hel-touched racial trait.</em></p><p>Healed by negative energy, harmed by positive</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "ajfQ2gQdgqgtdEJI",
+ "sort": 60,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "hel-touched"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

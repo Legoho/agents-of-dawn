@@ -1,0 +1,27 @@
+{
+ "_id": "Yksrylocde4uUiDg",
+ "_key": "!items!Yksrylocde4uUiDg",
+ "name": "Ferocity (1/day)",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Ylfingar racial trait.</em></p><p>Once per day, keep acting for 1 round after dropping below 0 hp</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "quo1floLUNhfAaPg",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "ylfingar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

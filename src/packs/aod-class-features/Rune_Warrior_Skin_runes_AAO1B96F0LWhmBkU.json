@@ -1,0 +1,16 @@
+{
+ "_id": "AAO1B96F0LWhmBkU",
+ "_key": "!folders!AAO1B96F0LWhmBkU",
+ "name": "Rune-Warrior — Skin-runes",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 550,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "nn9r60KSjLV75yg6",
+ "_key": "!items!nn9r60KSjLV75yg6",
+ "name": "Terrain stride",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rime-born racial trait.</em></p><p>Ice and snow: no movement penalty from snow, ice or cold difficult terrain</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "HusTX0Mf375emmUl",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "rime-born"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -9,8 +9,11 @@
    "value": "<p>The Wanderer is a druid–rogue hybrid: an ordained keeper of the World Tree who casts as a full divine caster, and also the master of trades who walks every road of Midgard. It calls parley between the warring priesthoods, finds and disarms traps, and knows a craft for every village it passes through. It never takes animal shape and has no sneak attack. Instead it follows one of three paths (druid, oracle or guide) and picks up trade-talents along the way.</p>\n<p><strong>Hit die</strong> d8. <strong>Skills</strong> 6 + Int per level (Appraise, Bluff, Climb, Craft, Diplomacy, Disable Device, Handle Animal, Heal, Knowledge (geography, local, nature, planes, religion), Perception, Profession, Sense Motive, Sleight of Hand, Stealth, Survival, Swim). <strong>Proficiency</strong> simple weapons, spear, seax, hand axe, sling, short bow, light and medium armour, wooden shields. <strong>Casting</strong> divine (Yggdrasil), Charisma, full caster (tier 9).</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>BAB</th>\n<th>Fort</th>\n<th>Ref</th>\n<th>Will</th>\n<th>Features</th>\n<th>Slots (Boons), tier 0 / 1 / 2 …</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>+0</td>\n<td>+0</td>\n<td>+2</td>\n<td>+2</td>\n<td>Boons and the Tree's canon, petition, path, parley, nature bond, trapfinding, master of trades</td>\n<td>3 / 1</td>\n</tr>\n<tr>\n<td>2</td>\n<td>+1</td>\n<td>+0</td>\n<td>+3</td>\n<td>+3</td>\n<td>Woodland stride, trade-talent</td>\n<td>4 / 2</td>\n</tr>\n<tr>\n<td>3</td>\n<td>+2</td>\n<td>+1</td>\n<td>+3</td>\n<td>+3</td>\n<td>Path feature, trackless step, tree-grown gifts</td>\n<td>4 / 2 / 1</td>\n</tr>\n<tr>\n<td>4</td>\n<td>+3</td>\n<td>+1</td>\n<td>+4</td>\n<td>+4</td>\n<td>Neutral ground, trade-talent</td>\n<td>4 / 3 / 2</td>\n</tr>\n<tr>\n<td>5</td>\n<td>+3</td>\n<td>+1</td>\n<td>+4</td>\n<td>+4</td>\n<td>Bark and root</td>\n<td>4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>6</td>\n<td>+4</td>\n<td>+2</td>\n<td>+5</td>\n<td>+5</td>\n<td>Parley 2/fight, trade-talent</td>\n<td>4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>7</td>\n<td>+5</td>\n<td>+2</td>\n<td>+5</td>\n<td>+5</td>\n<td>Path feature</td>\n<td>4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>8</td>\n<td>+6/+1</td>\n<td>+2</td>\n<td>+6</td>\n<td>+6</td>\n<td>Trade-talent</td>\n<td>4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>9</td>\n<td>+6/+1</td>\n<td>+3</td>\n<td>+6</td>\n<td>+6</td>\n<td>Venom immunity</td>\n<td>4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>10</td>\n<td>+7/+2</td>\n<td>+3</td>\n<td>+7</td>\n<td>+7</td>\n<td>Root-sense, trade-talent</td>\n<td>4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>11</td>\n<td>+8/+3</td>\n<td>+3</td>\n<td>+7</td>\n<td>+7</td>\n<td>Path feature</td>\n<td>4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>12</td>\n<td>+9/+4</td>\n<td>+4</td>\n<td>+8</td>\n<td>+8</td>\n<td>Trade-talent</td>\n<td>4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>13</td>\n<td>+9/+4</td>\n<td>+4</td>\n<td>+8</td>\n<td>+8</td>\n<td>Rootways</td>\n<td>4 / 4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>14</td>\n<td>+10/+5</td>\n<td>+4</td>\n<td>+9</td>\n<td>+9</td>\n<td>Parley 3/fight, trade-talent</td>\n<td>4 / 4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>15</td>\n<td>+11/+6/+1</td>\n<td>+5</td>\n<td>+9</td>\n<td>+9</td>\n<td>Path feature</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>16</td>\n<td>+12/+7/+2</td>\n<td>+5</td>\n<td>+10</td>\n<td>+10</td>\n<td>Trade-talent</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>17</td>\n<td>+12/+7/+2</td>\n<td>+5</td>\n<td>+10</td>\n<td>+10</td>\n<td>Timeless body</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>18</td>\n<td>+13/+8/+3</td>\n<td>+6</td>\n<td>+11</td>\n<td>+11</td>\n<td>Trade-talent</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>19</td>\n<td>+14/+9/+4</td>\n<td>+6</td>\n<td>+11</td>\n<td>+11</td>\n<td>Path feature</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 4 / 3 / 3</td>\n</tr>\n<tr>\n<td>20</td>\n<td>+15/+10/+5</td>\n<td>+6</td>\n<td>+12</td>\n<td>+12</td>\n<td>Voice of the Tree, trade-talent</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 4 / 4 / 4</td>\n</tr>\n</tbody>\n</table>\n<h3>Class features</h3>\n<p><strong>Boons, the Tree's canon and petition (1st).</strong> You receive Boons at sunrise and prepare liturgies from Yggdrasil's canon (growth, beasts, weather, healing, travel, balance). Petitions are read through the Tree's bias: it restores balance, not comfort.</p>\n<p><strong>Parley (1st).</strong> You call parley as in the combat doc, once per fight (twice from 6th, three times from 14th).</p>\n<p><strong>Nature bond (1st).</strong> Choose an animal companion (a wolf, hawk, boar, horse or bear) that advances like a PF1e druid's at your level − 3, or full level on the Root-keeper path. Or choose the Tree's favour: one extra Boon per day of your highest tier, for a growth, weather or travel liturgy only.</p>\n<p><strong>Wild empathy (1st).</strong> Improve an animal's attitude as with Diplomacy, using d20 + level + Cha mod.</p>\n<p><strong>Trapfinding (1st).</strong> Add 1/2 level (minimum 1) to Perception checks to find traps and to Disable Device checks. You can disarm magical traps.</p>\n<p><strong>Master of trades (1st).</strong> Add 1/2 level to all Craft and Profession checks, and you can attempt any Craft or Profession untrained. Once per day you may take 10 on a Craft, Profession or Appraise check even under pressure.</p>\n<p><strong>Trade-talents (2nd).</strong> One at 2nd level and every two levels after (list below).</p>\n<p><strong>Woodland stride (2nd).</strong> Natural undergrowth does not slow or harm you.</p>\n<p><strong>Trackless step (3rd).</strong> You leave no trail in natural surroundings unless you choose to.</p>\n<p><strong>Tree-grown gifts (3rd).</strong> You can grow permanent divine items from the World Tree's living things: an ash staff, a seed necklace, a bark-faced shield. Each costs half the item's price in rare soils and offerings and takes a week per 1,000 gp to grow. A gift must be tended: after a month away from soil, sunlight and water it falls dormant until it is. The Tree takes no sides, so anyone of any priesthood can use a gift.</p>\n<p><strong>Neutral ground (4th).</strong> Hated foe bonuses never apply against you, and priests of either side take −2 on petitions that target you.</p>\n<p><strong>Bark and root (5th).</strong> +2 on saves against liturgies and petitions from the Asgardian Council and the Children of the End.</p>\n<p><strong>Venom immunity (9th).</strong> You are immune to poison, including Jörmungandr's.</p>\n<p><strong>Root-sense (10th).</strong> You always know the direction to the nearest place where Yggdrasil's roots break the surface.</p>\n<p><strong>Rootways (13th).</strong> Once per day, step into a living tree and out of another of the same kind within 1 mile per level.</p>\n<p><strong>Timeless body (17th).</strong> You no longer suffer penalties from age.</p>\n<p><strong>Voice of the Tree (20th).</strong> Once per day, a parley you call cannot be refused, even by zealots, and lasts until someone breaks it. Breaking it costs that creature 2 Favor with its own god.</p>\n<h3>Paths</h3>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Root-keeper (druid): beasts and growing things</th>\n<th>Well-seer (oracle): the Norns' threads</th>\n<th>Way-walker (guide): the roads of the Nine Worlds</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Animal companion at full level</td>\n<td>Omen: Cha times per day, as an immediate action, make an ally or a foe within 30 ft reroll a d20</td>\n<td>Pathfinder: your group is never lost and travels 50% farther overland; +10 ft speed</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Speak with animals and plants at will</td>\n<td>+2 initiative; you cannot be surprised</td>\n<td>Shortcut: once per day, find a hidden path that saves a day of travel</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Root-grip: Cha times per day, as a swift action, entangle one creature on natural ground within 30 ft (Reflex negates)</td>\n<td>Norns' thread: once per day, ask whether an action will bring weal or woe in the next hour</td>\n<td>Branch-step: once per day, step from one tree to another you can see within 60 ft per level</td>\n</tr>\n<tr>\n<td>11</td>\n<td>Thornward: allies within 10 ft gain DR 2/—</td>\n<td>Thread-cut: once per day, turn a critical hit against an ally into a normal hit</td>\n<td>Root-road: once per week, lead your group to another of the Nine Worlds through Yggdrasil's roots (one day's journey)</td>\n</tr>\n<tr>\n<td>15</td>\n<td>Call the wild: once per day, summon beasts as a tier 6 liturgy with no Boon</td>\n<td>True-name glimpse: once per day, learn a fragment of a true name you see written in a creature's fate (−2 on its saves against you)</td>\n<td>Guide of the lost: speak with any spirit of the dead, and undead take −2 on attacks against you</td>\n</tr>\n<tr>\n<td>19</td>\n<td>Heart of the forest: in woodland you cannot be surprised, gain +10 on Stealth and fast healing 2</td>\n<td>Urðr's well: once per week, ask any question and get a true answer; the first time, it costs you an eye (lost eye Wound)</td>\n<td>Root of all ways: Root-road once per day</td>\n</tr>\n</tbody>\n</table>\n<h3>Trade-talents</h3>\n<table>\n<thead>\n<tr>\n<th>Talent</th>\n<th>Min. level</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Evasion</td>\n<td>2</td>\n<td>On a successful Reflex save for half damage, you take none</td>\n</tr>\n<tr>\n<td>Herb-lore</td>\n<td>2</td>\n<td>A poultice heals 1d6 + your level, once per person per day; 10 minutes to make</td>\n</tr>\n<tr>\n<td>Lock-breaker</td>\n<td>2</td>\n<td>Open a lock with Disable Device as a move action</td>\n</tr>\n<tr>\n<td>Fast hands</td>\n<td>2</td>\n<td>Draw or stow an item as a swift action; +2 on Sleight of Hand</td>\n</tr>\n<tr>\n<td>Silver tongue</td>\n<td>2</td>\n<td>Take 10 on Diplomacy and Bluff even under pressure</td>\n</tr>\n<tr>\n<td>Tracker</td>\n<td>2</td>\n<td>Add 1/2 level to Survival checks to follow tracks</td>\n</tr>\n<tr>\n<td>Sailor</td>\n<td>2</td>\n<td>+4 on Profession (sailor) and Swim; you never get seasick</td>\n</tr>\n<tr>\n<td>Sure-footed</td>\n<td>2</td>\n<td>Climb at half your speed; no penalty on ice or a moving deck</td>\n</tr>\n<tr>\n<td>Trap-wright</td>\n<td>4</td>\n<td>Build a mundane trap in 10 minutes; its DC is 10 + level + Int</td>\n</tr>\n<tr>\n<td>Shield-mender</td>\n<td>4</td>\n<td>During a night's rest, make one new linden shield from timber</td>\n</tr>\n<tr>\n<td>Trader</td>\n<td>4</td>\n<td>Buy at 10% less and sell at 10% more in any market</td>\n</tr>\n<tr>\n<td>Weatherwise</td>\n<td>4</td>\n<td>Know the weather for the next 24 hours; +2 Survival</td>\n</tr>\n<tr>\n<td>Uncanny dodge</td>\n<td>4</td>\n<td>You cannot be caught flat-footed</td>\n</tr>\n<tr>\n<td>Disguise of the road</td>\n<td>6</td>\n<td>Pass as a local of any place you have spent a week in (+4 Disguise and Bluff)</td>\n</tr>\n<tr>\n<td>Improved evasion</td>\n<td>10</td>\n<td>On a failed Reflex save, you take half damage</td>\n</tr>\n<tr>\n<td>Jack of all trades</td>\n<td>10</td>\n<td>Take 10 on any skill check, even under pressure</td>\n</tr>\n</tbody>\n</table>"
   },
   "subType": "base",
+  "tag": "wanderer",
   "hd": 8,
+  "hp": 8,
   "bab": "med",
+  "level": 1,
   "skillsPerLevel": 6,
   "savingThrows": {
    "fort": {
@@ -23,7 +26,117 @@
     "value": "high"
    }
   },
-  "level": 1
+  "classSkills": [
+   "acrobatics",
+   "animalHandling",
+   "athletics",
+   "craft",
+   "diplomacy",
+   "healing",
+   "loreNature",
+   "loreRealms",
+   "perception",
+   "profession",
+   "rites",
+   "seafaring",
+   "senseMotive",
+   "stealth",
+   "survival",
+   "thievery"
+  ],
+  "weaponProf": [
+   "simple",
+   "Spear",
+   "Seax",
+   "Hand axe",
+   "Sling",
+   "Short bow"
+  ],
+  "armorProf": [
+   "lgt",
+   "med",
+   "shl"
+  ],
+  "wealth": "3d6 * 10",
+  "links": {
+   "supplements": [
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.O1uiVZGBM0pSpQkV",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.anqx4y9uD6V542y1",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.2D23702RRUi4ga0u",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.pVWnA90NduYELBmx",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.rsaIgba4Xf7eIw3R",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.boHm7kMhBnDGiJv7",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.xrdEr9wmOZnDSixe",
+     "level": 2
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.ywLmepXWFoOtP7rj",
+     "level": 2
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.WhHfdI00AgZkjT8m",
+     "level": 3
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.TnuzICOAmzo7gl9b",
+     "level": 3
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.Z2VwYwHHAINmLDpB",
+     "level": 4
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.hDKHsNaMOrILPbQs",
+     "level": 5
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.LMSpjMtOZnl6aMdy",
+     "level": 9
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.eL64CleutLlRX9D4",
+     "level": 10
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.93EIoaL7IGB3ivG3",
+     "level": 13
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.sqsFWFccKKlKtGi3",
+     "level": 17
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.uXdPnixZfYzIxnQG",
+     "level": 20
+    }
+   ]
+  },
+  "casting": {
+   "type": "prepared",
+   "progression": "high",
+   "ability": "cha",
+   "spells": "divine",
+   "cantrips": true
+  }
  },
  "folder": null,
  "sort": 9000,

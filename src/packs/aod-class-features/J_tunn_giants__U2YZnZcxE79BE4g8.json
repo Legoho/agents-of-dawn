@@ -1,0 +1,32 @@
+{
+ "_id": "U2YZnZcxE79BE4g8",
+ "_key": "!items!U2YZnZcxE79BE4g8",
+ "name": "Jötunn (giants)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker · Great Names</em></p><p><strong>Affinity Names:</strong> Stone, Flesh, Iron, Growth</p><p><strong>Speciality:</strong> Transmutation: changing shape, size or substance</p><p><strong>Affinity bonus:</strong> Such effects last twice as long and have +1 save DC</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "YdWRa46GcGFHBLZK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "option": "Great Names"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

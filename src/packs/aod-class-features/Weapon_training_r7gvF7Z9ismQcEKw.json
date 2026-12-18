@@ -1,0 +1,32 @@
+{
+ "_id": "r7gvF7Z9ismQcEKw",
+ "_key": "!items!r7gvF7Z9ismQcEKw",
+ "name": "Weapon training",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Shield-Maiden / Huskarl class feature, 5th level.</em></p><p>Choose a group: axes, spears, swords and seaxes, bows, or shields. You gain +1 attack and damage with it. Each later step adds a new group at +1 and raises earlier groups by 1.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Shield-Maiden / Huskarl"
+   ]
+  }
+ },
+ "folder": "bnzcTJxqm1gQGAHA",
+ "sort": 60,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "shieldMaiden",
+   "level": 5
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "Q1J8YHu1jymYdruF",
+ "_key": "!items!Q1J8YHu1jymYdruF",
+ "name": "Uruz (aurochs)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior · Skin-runes</em></p><p><strong>Effect:</strong> +2 CMB and +2 on Strength checks</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "AAO1B96F0LWhmBkU",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "option": "Skin-runes"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

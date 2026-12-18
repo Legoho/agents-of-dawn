@@ -1,0 +1,27 @@
+{
+ "_id": "4djaO7GRMYWNjzW6",
+ "_key": "!items!4djaO7GRMYWNjzW6",
+ "name": "Darkvision",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Hálftröll racial trait.</em></p><p>60 ft.</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "EZ90UyRCDnb0v7q8",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "halftroll"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "wu643UNtFtQoTVv0",
+ "_key": "!items!wu643UNtFtQoTVv0",
+ "name": "13",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker · Beast-paths</em></p><p><strong>Bear-shirt (berserkr): holds and crushes:</strong> Count as Large for CMB, CMD and carrying</p><p><strong>Wolf-coat (úlfhéðinn): hunts in packs:</strong> Howl (standard): foes within 30 ft make a Will save (DC 10 + 1/2 level + Con) or are frightened for 1 round</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "fyxwsO4nYELwEE5U",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "option": "Beast-paths"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

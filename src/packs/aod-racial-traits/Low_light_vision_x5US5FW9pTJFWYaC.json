@@ -1,0 +1,27 @@
+{
+ "_id": "x5US5FW9pTJFWYaC",
+ "_key": "!items!x5US5FW9pTJFWYaC",
+ "name": "Low-light vision",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Jötunborn racial trait.</em></p><p>See twice as far in dim light</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "KOXVMs8HqWm68AuN",
+ "sort": 50,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "jotunborn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

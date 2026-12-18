@@ -2,10 +2,10 @@
   "id": "agents-of-dawn",
   "title": "Agents of Dawn",
   "description": "The Agents of Dawn saga rules on top of Pathfinder 1e: Glory, Strain, Favor and Wounds, temperament alignment, the saga skill list, PF2e-style degrees of success, and the runic, Name and divine magic traditions. Includes compendiums of races, classes, feats, backgrounds, liturgies, equipment and the full rules.",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "url": "https://github.com/Legoho/agents-of-dawn",
   "manifest": "https://github.com/Legoho/agents-of-dawn/releases/latest/download/module.json",
-  "download": "https://github.com/Legoho/agents-of-dawn/releases/download/v0.1.1/agents-of-dawn.zip",
+  "download": "https://github.com/Legoho/agents-of-dawn/releases/download/v0.2.0/agents-of-dawn.zip",
   "authors": [
     {
       "name": "Almos"
@@ -51,6 +51,17 @@
       }
     },
     {
+      "name": "aod-skills",
+      "label": "Agents of Dawn — Skills",
+      "path": "packs/aod-skills",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
       "name": "aod-races",
       "label": "Agents of Dawn — Races",
       "path": "packs/aod-races",
@@ -62,9 +73,31 @@
       }
     },
     {
+      "name": "aod-racial-traits",
+      "label": "Agents of Dawn — Racial traits",
+      "path": "packs/aod-racial-traits",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
       "name": "aod-classes",
       "label": "Agents of Dawn — Classes",
       "path": "packs/aod-classes",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "aod-class-features",
+      "label": "Agents of Dawn — Class features",
+      "path": "packs/aod-class-features",
       "type": "Item",
       "system": "pf1",
       "ownership": {
@@ -134,8 +167,11 @@
       "color": "#7a3b12",
       "packs": [
         "aod-rules",
+        "aod-skills",
         "aod-races",
+        "aod-racial-traits",
         "aod-classes",
+        "aod-class-features",
         "aod-feats",
         "aod-backgrounds",
         "aod-liturgies",

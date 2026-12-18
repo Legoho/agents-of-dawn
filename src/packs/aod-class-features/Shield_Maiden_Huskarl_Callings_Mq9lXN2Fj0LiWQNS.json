@@ -1,0 +1,16 @@
+{
+ "_id": "Mq9lXN2Fj0LiWQNS",
+ "_key": "!folders!Mq9lXN2Fj0LiWQNS",
+ "name": "Shield-Maiden / Huskarl — Callings",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 750,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

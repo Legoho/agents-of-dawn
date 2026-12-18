@@ -1,0 +1,27 @@
+{
+ "_id": "snGLF7sCxfKg6MvX",
+ "_key": "!items!snGLF7sCxfKg6MvX",
+ "name": "Low-light vision",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Hel-touched racial trait.</em></p><p>See twice as far in dim light</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "ajfQ2gQdgqgtdEJI",
+ "sort": 50,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "hel-touched"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

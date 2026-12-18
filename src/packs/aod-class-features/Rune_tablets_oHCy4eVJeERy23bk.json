@@ -1,0 +1,32 @@
+{
+ "_id": "oHCy4eVJeERy23bk",
+ "_key": "!items!oHCy4eVJeERy23bk",
+ "name": "Rune-tablets",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune Carver class feature, 1st level.</em></p><p>Outside your slots, you can carve a known recipe onto a tablet of bone or stone that never goes dark until used, like a scroll. It costs 25 gp × tier × CL in materials (12 gp for tier 0) and 1 hour per tier. Anyone who can read runes can fire a tablet once, as a standard action. Tablets do not count towards your limit of charged staves.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune Carver"
+   ]
+  }
+ },
+ "folder": "9Jzf4BwCDFjTdnHQ",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeCarver",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

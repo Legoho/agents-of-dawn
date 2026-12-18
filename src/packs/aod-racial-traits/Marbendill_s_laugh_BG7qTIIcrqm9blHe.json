@@ -1,0 +1,27 @@
+{
+ "_id": "BG7qTIIcrqm9blHe",
+ "_key": "!items!BG7qTIIcrqm9blHe",
+ "name": "Marbendill's laugh",
+ "type": "feat",
+ "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Marbendlar racial trait · gift.</em></p><p>1/day: learn whether a course of action brings weal, woe, both or neither within the hour (tier 2)</p>"
+  },
+  "subType": "racial",
+  "abilityType": "su"
+ },
+ "folder": "ZB17frcuRCO3jXmZ",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "marbendlar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

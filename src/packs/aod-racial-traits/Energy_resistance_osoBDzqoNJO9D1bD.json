@@ -1,0 +1,27 @@
+{
+ "_id": "osoBDzqoNJO9D1bD",
+ "_key": "!items!osoBDzqoNJO9D1bD",
+ "name": "Energy resistance",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Jötunborn racial trait.</em></p><p>Cold 5</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "KOXVMs8HqWm68AuN",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "jotunborn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

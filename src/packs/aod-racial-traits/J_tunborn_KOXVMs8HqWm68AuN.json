@@ -1,0 +1,16 @@
+{
+ "_id": "KOXVMs8HqWm68AuN",
+ "_key": "!folders!KOXVMs8HqWm68AuN",
+ "name": "Jötunborn",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 4,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

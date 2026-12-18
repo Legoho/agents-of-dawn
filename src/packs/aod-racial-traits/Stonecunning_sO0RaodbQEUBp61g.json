@@ -1,0 +1,27 @@
+{
+ "_id": "sO0RaodbQEUBp61g",
+ "_key": "!items!sO0RaodbQEUBp61g",
+ "name": "Stonecunning",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Huldufólk racial trait.</em></p><p>+2 Perception vs stonework; automatic check within 10 ft.</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "dmsuRwhtHKQAGP5G",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "huldufolk"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

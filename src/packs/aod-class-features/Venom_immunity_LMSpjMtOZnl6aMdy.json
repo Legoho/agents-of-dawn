@@ -1,0 +1,32 @@
+{
+ "_id": "LMSpjMtOZnl6aMdy",
+ "_key": "!items!LMSpjMtOZnl6aMdy",
+ "name": "Venom immunity",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer class feature, 9th level.</em></p><p>You are immune to poison, including Jörmungandr's.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "nbkuJ8dMLEoqrJ7M",
+ "sort": 120,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "level": 9
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

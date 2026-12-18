@@ -1,0 +1,32 @@
+{
+ "_id": "qbUqyctFuuCaG3hL",
+ "_key": "!items!qbUqyctFuuCaG3hL",
+ "name": "1",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker · Beast-paths</em></p><p><strong>Bear-shirt (berserkr): holds and crushes:</strong> +2 CMB on grapple and bull rush in the trance</p><p><strong>Wolf-coat (úlfhéðinn): hunts in packs:</strong> Flanking gives you +4 instead of +2; an ally flanking with you gets +1 more. During the trance, allies adjacent to you or flanking with you count as having your teamwork feats</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "fyxwsO4nYELwEE5U",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "option": "Beast-paths"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

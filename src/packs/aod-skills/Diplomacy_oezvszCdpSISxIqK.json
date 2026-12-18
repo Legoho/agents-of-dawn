@@ -1,0 +1,28 @@
+{
+ "_id": "oezvszCdpSISxIqK",
+ "_key": "!items!oezvszCdpSISxIqK",
+ "name": "Diplomacy",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "diplomacy",
+  "ability": "cha",
+  "acp": false,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Cha</p><p><strong>Used for:</strong> Speak at the Thing, broker peace and wergild, gather rumours in the mead-hall, ask a jarl for hospitality.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 3000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

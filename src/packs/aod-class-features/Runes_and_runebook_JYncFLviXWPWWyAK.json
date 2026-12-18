@@ -1,0 +1,32 @@
+{
+ "_id": "JYncFLviXWPWWyAK",
+ "_key": "!items!JYncFLviXWPWWyAK",
+ "name": "Runes and runebook",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune Carver class feature, 1st level.</em></p><p>You know runes, keep a runebook of tested recipes and carve your slots during the morning hour, as in the magic doc. Each slot becomes either a rune-stone or a breaking-stave. Anyone you hand one to can use it, with your CL and DC.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune Carver"
+   ]
+  }
+ },
+ "folder": "9Jzf4BwCDFjTdnHQ",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeCarver",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

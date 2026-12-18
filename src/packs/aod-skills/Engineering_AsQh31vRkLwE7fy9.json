@@ -1,0 +1,28 @@
+{
+ "_id": "AsQh31vRkLwE7fy9",
+ "_key": "!items!AsQh31vRkLwE7fy9",
+ "name": "Engineering",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "engineering",
+  "ability": "int",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Int</p><p><strong>Used for:</strong> Mechanics, structures, engines, hydraulics, siege-scale building, reading blueprints.</p><p><strong>Where it meets magic:</strong> Dvergar forge-craft and Dwarf-wrought bodies can be studied (Lore and Engineering both work, +2 if you have both).</p><p><em>Modern skill: needs kit and power.</em></p>"
+  }
+ },
+ "folder": null,
+ "sort": 29000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

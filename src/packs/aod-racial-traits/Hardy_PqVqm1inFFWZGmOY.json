@@ -1,0 +1,27 @@
+{
+ "_id": "PqVqm1inFFWZGmOY",
+ "_key": "!items!PqVqm1inFFWZGmOY",
+ "name": "Hardy",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Dvergar racial trait.</em></p><p>+2 saves vs poison, spells and gifts</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "5lFMLTmypgGvluNi",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "dvergar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

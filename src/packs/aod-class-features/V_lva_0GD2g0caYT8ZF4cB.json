@@ -1,0 +1,32 @@
+{
+ "_id": "0GD2g0caYT8ZF4cB",
+ "_key": "!items!0GD2g0caYT8ZF4cB",
+ "name": "Völva",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Seiðr-seer class feature, 20th level.</em></p><p>Forms delivered by seiðr-strike roll the Surge die as if your Strain were 4 lower. Once per day, when you hit a creature, you learn its full true name.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Seiðr-seer"
+   ]
+  }
+ },
+ "folder": "xj9IgGTdFGxhJuNX",
+ "sort": 110,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "seidrSeer",
+   "level": 20
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

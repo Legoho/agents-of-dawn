@@ -1,0 +1,27 @@
+{
+ "_id": "E7mXSLgJKfi7cKWx",
+ "_key": "!items!E7mXSLgJKfi7cKWx",
+ "name": "Seiðr-gift",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Vanirborn racial trait.</em></p><p>1/day, when you cast a Name spell, gain 1 less Strain (minimum 0)</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "OkweKZqH6RHSDq0A",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "vanirborn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

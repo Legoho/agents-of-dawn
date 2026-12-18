@@ -1,0 +1,32 @@
+{
+ "_id": "2KXnyan6rGMGB35v",
+ "_key": "!items!2KXnyan6rGMGB35v",
+ "name": "Names, Forms and improvising",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker class feature, 1st level.</em></p><p>You start with two Names and gain one at 4th, 8th, 12th, 16th and 20th, as in the magic doc. At least one starting Name must be an affinity Name of your Great Name. You know 4 cantrip Forms, +1 at 5th, 11th and 17th. When you gain a new tier you learn 2 Forms of it, and at each later level you learn 1 more Form of any tier you can cast. You can improvise and Overspeak as in the magic doc.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "9DwrhaItxVj5OQOG",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "BbyX4WrjA12oKci7",
+ "_key": "!items!BbyX4WrjA12oKci7",
+ "name": "Trapfinding",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune Carver class feature, 1st level.</em></p><p>Add 1/2 level (minimum 1) to Perception checks to find traps and to Disable Device checks. You can disarm magical traps, and you read a runic trap's Trigger as soon as you find it.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune Carver"
+   ]
+  }
+ },
+ "folder": "9Jzf4BwCDFjTdnHQ",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeCarver",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

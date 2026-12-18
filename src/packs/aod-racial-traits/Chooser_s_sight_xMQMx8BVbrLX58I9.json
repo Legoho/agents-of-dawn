@@ -1,0 +1,27 @@
+{
+ "_id": "xMQMx8BVbrLX58I9",
+ "_key": "!items!xMQMx8BVbrLX58I9",
+ "name": "Chooser's sight",
+ "type": "feat",
+ "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Valkyrie-born racial trait · gift.</em></p><p>At will: see how close to death each creature within 30 ft. is (tier 0)</p>"
+  },
+  "subType": "racial",
+  "abilityType": "su"
+ },
+ "folder": "KfHhkQn4Wd1ZwPGp",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "valkyrie-born"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

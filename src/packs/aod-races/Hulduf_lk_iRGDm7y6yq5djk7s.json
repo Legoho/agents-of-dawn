@@ -8,7 +8,66 @@
   "description": {
    "value": "<p><em>7 race points, Small.</em></p><p>Huldufólk are the hidden folk who live inside rocks and hills and are seen only when they choose to be. They come from Icelandic folklore rather than the Eddas. In most of those tales they are human-sized; here they are Small, so the game has a second Small race.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Fey; low-light vision included</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Small / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Dex, +2 Cha, –2 Con</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Huldumál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Stealth</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Stonecunning</td>\n<td>+2 Perception vs stonework; automatic check within 10 ft.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Unseen <em>(gift)</em></td>\n<td>1/day: become invisible for 1 round per level (tier 2)</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>7</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Namespeaker. Alternate reward: +1/2 on Bluff checks per level.</p>"
   },
-  "size": "sm"
+  "creatureTypes": [
+   "fey"
+  ],
+  "creatureSubtypes": [],
+  "size": "sm",
+  "speeds": {
+   "land": 30
+  },
+  "changes": {
+   "7athuv4k": {
+    "_id": "7athuv4k",
+    "formula": "2",
+    "target": "dex",
+    "type": "racial"
+   },
+   "mijuc5vk": {
+    "_id": "mijuc5vk",
+    "formula": "2",
+    "target": "cha",
+    "type": "racial"
+   },
+   "nanv1xat": {
+    "_id": "nanv1xat",
+    "formula": "-2",
+    "target": "con",
+    "type": "racial"
+   },
+   "n2orwudg": {
+    "_id": "n2orwudg",
+    "formula": "2",
+    "target": "skill.stealth",
+    "type": "racial"
+   }
+  },
+  "changeFlags": [
+   "lowLightVision"
+  ],
+  "contextNotes": {
+   "bqzqeDsYPRDqBvJF": {
+    "target": "skill.perception",
+    "text": "+[[2]] to notice unusual stonework; automatic check within 10 ft"
+   }
+  },
+  "languages": [
+   "Norse",
+   "Huldumál"
+  ],
+  "links": {
+   "supplements": [
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.bnhHt2zdoM17A3zk"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.sO0RaodbQEUBp61g"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.LxkBHX8c8K70ESb1"
+    }
+   ]
+  }
  },
  "folder": null,
  "sort": 14000,

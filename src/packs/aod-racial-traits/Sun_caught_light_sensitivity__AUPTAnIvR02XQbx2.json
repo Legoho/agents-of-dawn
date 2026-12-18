@@ -1,0 +1,27 @@
+{
+ "_id": "AUPTAnIvR02XQbx2",
+ "_key": "!items!AUPTAnIvR02XQbx2",
+ "name": "Sun-caught (light sensitivity)",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Dvergar racial trait.</em></p><p>Dazzled in bright sunlight</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "5lFMLTmypgGvluNi",
+ "sort": 80,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "dvergar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

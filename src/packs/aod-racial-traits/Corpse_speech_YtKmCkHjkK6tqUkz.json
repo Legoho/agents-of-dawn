@@ -1,0 +1,27 @@
+{
+ "_id": "YtKmCkHjkK6tqUkz",
+ "_key": "!items!YtKmCkHjkK6tqUkz",
+ "name": "Corpse-speech",
+ "type": "feat",
+ "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Hel-touched racial trait · gift.</em></p><p>1/day: ask a corpse one question it could have answered in life (tier 2; needs a voice)</p>"
+  },
+  "subType": "racial",
+  "abilityType": "su"
+ },
+ "folder": "ajfQ2gQdgqgtdEJI",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "hel-touched"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

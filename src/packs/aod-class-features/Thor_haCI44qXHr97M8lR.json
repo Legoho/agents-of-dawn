@@ -1,0 +1,32 @@
+{
+ "_id": "haCI44qXHr97M8lR",
+ "_key": "!items!haCI44qXHr97M8lR",
+ "name": "Thor",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja · The gods for Goðar and Oathsworn</em></p><p><strong>Tenets:</strong> Protect Midgard; meet threats head-on; keep your word to the weak</p><p><strong>Weapon:</strong> War hammer</p><p><strong>Hallowing:</strong> Smite lightning (Reflex half); foes who fail are deafened 1 round</p><p><strong>Patron gift:</strong> Heavy armour proficiency; +1 damage with hammers</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "9TDj0SIXktuoExYQ",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "option": "The gods for Goðar and Oathsworn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

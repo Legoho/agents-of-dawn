@@ -1,0 +1,32 @@
+{
+ "_id": "XLs2pFegRnrpRGJg",
+ "_key": "!items!XLs2pFegRnrpRGJg",
+ "name": "Improved evasion",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer · Trade-talents</em></p><p><strong>Min. level:</strong> 10</p><p><strong>Effect:</strong> On a failed Reflex save, you take half damage</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "IrCGMDPqRZ7dSH1S",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "option": "Trade-talents"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

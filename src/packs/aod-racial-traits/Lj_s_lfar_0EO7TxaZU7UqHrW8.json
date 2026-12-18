@@ -1,0 +1,16 @@
+{
+ "_id": "0EO7TxaZU7UqHrW8",
+ "_key": "!folders!0EO7TxaZU7UqHrW8",
+ "name": "Ljósálfar",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 2,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

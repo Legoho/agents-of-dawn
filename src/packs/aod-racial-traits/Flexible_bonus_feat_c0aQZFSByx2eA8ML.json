@@ -1,0 +1,27 @@
+{
+ "_id": "c0aQZFSByx2eA8ML",
+ "_key": "!items!c0aQZFSByx2eA8ML",
+ "name": "Flexible bonus feat",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Humans of Midgard racial trait.</em></p><p>One extra feat at 1st level</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "QBamhaULOO7YXffB",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "humans-of-midgard"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

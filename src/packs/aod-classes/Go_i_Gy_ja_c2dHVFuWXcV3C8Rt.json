@@ -9,8 +9,11 @@
    "value": "<p>The Goði (male) or Gyðja (female) is an ordained priest of one god of the Asgardian Council or the Children of the End, and the strongest divine caster in the game. They are reliable through liturgy, dangerous through petition, and always caught up in the war between the priesthoods. Priests of Yggdrasil are Wanderers, not Goðar.</p>\n<p><strong>Hit die</strong> d8. <strong>Skills</strong> 2 + Int per level (Diplomacy, Heal, Intimidate, Knowledge (history, nobility, planes, religion), Linguistics, Sense Motive, Spellcraft). <strong>Proficiency</strong> simple weapons and the patron's weapon (below), light and medium armour, shields. <strong>Casting</strong> divine, Charisma, full caster (tier 9).</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>BAB</th>\n<th>Fort</th>\n<th>Ref</th>\n<th>Will</th>\n<th>Features</th>\n<th>Slots (Boons), tier 0 / 1 / 2 …</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>+0</td>\n<td>+2</td>\n<td>+0</td>\n<td>+2</td>\n<td>Ordination, Boons and canon, petition, hallowing 1d6, patron gift</td>\n<td>3 / 1</td>\n</tr>\n<tr>\n<td>2</td>\n<td>+1</td>\n<td>+3</td>\n<td>+0</td>\n<td>+3</td>\n<td>Blót</td>\n<td>4 / 2</td>\n</tr>\n<tr>\n<td>3</td>\n<td>+2</td>\n<td>+3</td>\n<td>+1</td>\n<td>+3</td>\n<td>Read the god, relic-hallowing, hallowing 2d6</td>\n<td>4 / 2 / 1</td>\n</tr>\n<tr>\n<td>4</td>\n<td>+3</td>\n<td>+4</td>\n<td>+1</td>\n<td>+4</td>\n<td>Priesthood's backing</td>\n<td>4 / 3 / 2</td>\n</tr>\n<tr>\n<td>5</td>\n<td>+3</td>\n<td>+4</td>\n<td>+1</td>\n<td>+4</td>\n<td>Hallowing 3d6</td>\n<td>4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>6</td>\n<td>+4</td>\n<td>+5</td>\n<td>+2</td>\n<td>+5</td>\n<td>Steady voice</td>\n<td>4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>7</td>\n<td>+5</td>\n<td>+5</td>\n<td>+2</td>\n<td>+5</td>\n<td>Hallowing 4d6</td>\n<td>4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>8</td>\n<td>+6/+1</td>\n<td>+6</td>\n<td>+2</td>\n<td>+6</td>\n<td>Second asking</td>\n<td>4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>9</td>\n<td>+6/+1</td>\n<td>+6</td>\n<td>+3</td>\n<td>+6</td>\n<td>Hallowing 5d6</td>\n<td>4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>10</td>\n<td>+7/+2</td>\n<td>+7</td>\n<td>+3</td>\n<td>+7</td>\n<td>Swift liturgy 1/day</td>\n<td>4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>11</td>\n<td>+8/+3</td>\n<td>+7</td>\n<td>+3</td>\n<td>+7</td>\n<td>Hallowing 6d6</td>\n<td>4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>12</td>\n<td>+9/+4</td>\n<td>+8</td>\n<td>+4</td>\n<td>+8</td>\n<td>Haggle the Price</td>\n<td>4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>13</td>\n<td>+9/+4</td>\n<td>+8</td>\n<td>+4</td>\n<td>+8</td>\n<td>Hallowing 7d6</td>\n<td>4 / 4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>14</td>\n<td>+10/+5</td>\n<td>+9</td>\n<td>+4</td>\n<td>+9</td>\n<td>Swift liturgy 2/day</td>\n<td>4 / 4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>15</td>\n<td>+11/+6/+1</td>\n<td>+9</td>\n<td>+5</td>\n<td>+9</td>\n<td>Hallowing 8d6</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>16</td>\n<td>+12/+7/+2</td>\n<td>+10</td>\n<td>+5</td>\n<td>+10</td>\n<td>Hallowed ground</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>17</td>\n<td>+12/+7/+2</td>\n<td>+10</td>\n<td>+5</td>\n<td>+10</td>\n<td>Hallowing 9d6</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>18</td>\n<td>+13/+8/+3</td>\n<td>+11</td>\n<td>+6</td>\n<td>+11</td>\n<td>Swift liturgy 3/day</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>19</td>\n<td>+14/+9/+4</td>\n<td>+11</td>\n<td>+6</td>\n<td>+11</td>\n<td>Hallowing 10d6</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 4 / 3 / 3</td>\n</tr>\n<tr>\n<td>20</td>\n<td>+15/+10/+5</td>\n<td>+12</td>\n<td>+6</td>\n<td>+12</td>\n<td>Chosen voice</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 4 / 4 / 4</td>\n</tr>\n</tbody>\n</table>\n<h3>Class features</h3>\n<p><strong>Ordination (1st).</strong> Choose a priesthood and one patron god from it. You have the priesthood's backing and its enmities: Hated foe against the other side, and the Favor costs of the combat doc.</p>\n<p><strong>Boons, canon and petition (1st).</strong> You receive Boons at sunrise, prepare liturgies from your god's full canon and can petition, all as in the magic doc.</p>\n<p><strong>Hallowing (1st).</strong> As a standard action, you call your god's attention onto a 30-ft burst centred on you, 3 + Cha times per day. It deals or heals 1d6, +1d6 at every odd level (save DC 10 + 1/2 level + Cha, half). Your god sets whether it mends allies or smites foes, and adds a rider (table below).</p>\n<p><strong>Patron gift (1st).</strong> A lasting gift from your god (table below).</p>\n<p><strong>Blót (2nd).</strong> A one-hour sacrifice worth 10 gp × your level, at most once per week. If the GM judges it worthy, gain 1 Favor.</p>\n<p><strong>Read the god (3rd).</strong> Before a petition, make a Knowledge (religion) check, DC 15 + tier. On a success the GM tells you in one sentence how the god will read your words, and you may rephrase once.</p>\n<p><strong>Relic-hallowing (3rd).</strong> You can hallow permanent divine relics: an object consecrated to your god by a blót, with half the item's price offered as sacrifice. A relic works only for a bearer the god tolerates. An ordained member of the enemy priesthood gets nothing from it, and a bearer who acts against the god's tenets finds it silent until they atone. If your own Favor falls to −3 or lower, your god may withdraw the power of every relic you made.</p>\n<p><strong>Priesthood's backing (4th).</strong> Temples of your priesthood give you shelter, healing at cost and a hearing with local leaders. They will also call on you.</p>\n<p><strong>Steady voice (6th).</strong> +4 on Concentration checks for petitions.</p>\n<p><strong>Second asking (8th).</strong> Once per day, after an Interpreted petition, roll the Petition check again and take the new result.</p>\n<p><strong>Swift liturgy (10th).</strong> Cast a liturgy as a swift action once per day, twice at 14th, three times at 18th.</p>\n<p><strong>Haggle the Price (12th).</strong> When your god names a Price, make a Diplomacy check (DC 20 + tier). On a success the GM lightens the Price by one step.</p>\n<p><strong>Hallowed ground (16th).</strong> Your hallowing can instead consecrate its burst for 1 minute: its rider applies to everyone inside at the start of each of their turns.</p>\n<p><strong>Chosen voice (20th).</strong> Your Favor can rise to +7. Once per day, a petition that would be Interpreted is Granted instead.</p>\n<h3>The gods for Goðar and Oathsworn</h3>\n<p>Tenets are what the god expects. Acting against them costs Favor, as in the magic doc. The Oathsworn uses the same tenets.</p>\n<table>\n<thead>\n<tr>\n<th>God</th>\n<th>Tenets</th>\n<th>Weapon</th>\n<th>Hallowing</th>\n<th>Patron gift</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Odin</td>\n<td>Seek wisdom; pay what it costs; honour sacrifice</td>\n<td>Spear</td>\n<td>Smite (Will half); you learn one fact (HP, a weakness) about one creature hit</td>\n<td>Once per day ask the GM a yes/no question, taking 1d6 damage</td>\n</tr>\n<tr>\n<td>Thor</td>\n<td>Protect Midgard; meet threats head-on; keep your word to the weak</td>\n<td>War hammer</td>\n<td>Smite lightning (Reflex half); foes who fail are deafened 1 round</td>\n<td>Heavy armour proficiency; +1 damage with hammers</td>\n</tr>\n<tr>\n<td>Frigg</td>\n<td>Guard the household; keep counsel; think ahead</td>\n<td>Seax</td>\n<td>Mend; allies +1 AC until your next turn</td>\n<td>You always act in a surprise round</td>\n</tr>\n<tr>\n<td>Tyr</td>\n<td>Keep oaths; judge fairly; every remedy has a price</td>\n<td>Sword</td>\n<td>Smite (Will half), only against creatures that have harmed someone this fight</td>\n<td>Once per hour, know whether one sworn statement is a lie</td>\n</tr>\n<tr>\n<td>Heimdall</td>\n<td>Stand watch; warn others; guard thresholds</td>\n<td>Sword</td>\n<td>Mend; reveals invisible creatures in the burst for 1 round</td>\n<td>+4 Perception; darkvision 60 ft</td>\n</tr>\n<tr>\n<td>Sif</td>\n<td>Tend the land; share the harvest; honour work</td>\n<td>Sickle</td>\n<td>Mend; the burst is difficult terrain for foes for 1 round</td>\n<td>Once per day, create food for 10 people</td>\n</tr>\n<tr>\n<td>Idunn</td>\n<td>Heal; renew; protect the young</td>\n<td>Staff</td>\n<td>Mend with d8s instead of d6s; ends fatigue</td>\n<td>Your healing liturgies heal +1 per die</td>\n</tr>\n<tr>\n<td>Bragi</td>\n<td>Remember the deeds; speak well; honour the skalds</td>\n<td>Sword</td>\n<td>Mend; one ally in the burst gains 1 Glory (once per fight)</td>\n<td>+2 on Perform and Diplomacy; boasts sworn by Bragi grant +1 extra Glory</td>\n</tr>\n<tr>\n<td>Balder</td>\n<td>Bring light; spare the innocent; trust in return</td>\n<td>Spear</td>\n<td>Mend; undead in the burst take the same amount as damage</td>\n<td>Light 60 ft at will; +2 on saves against death effects</td>\n</tr>\n<tr>\n<td>Fenrir</td>\n<td>Break every chain; feed the pack; take what you need</td>\n<td>Bearded axe</td>\n<td>Smite (Fort half); foes who fail are sickened 1 round</td>\n<td>All axes; +4 to escape grapples and bindings</td>\n</tr>\n<tr>\n<td>Jörmungandr</td>\n<td>Encircle; wait; poison what you cannot hold</td>\n<td>Spear</td>\n<td>Smite poison (Fort half); foes who fail cannot leave the burst next round</td>\n<td>Immune to poison; swim 20 ft</td>\n</tr>\n<tr>\n<td>Hel</td>\n<td>All things end; honour the dishonoured dead; take no bribe from death</td>\n<td>Seax</td>\n<td>Smite (Will half) the living, or heal undead; dying creatures in the burst make a Fort save or die</td>\n<td>Once per day, ask a corpse dead less than a day one question</td>\n</tr>\n<tr>\n<td>Sleipnir</td>\n<td>Keep moving; carry others; open the roads</td>\n<td>Spear</td>\n<td>Mend; allies gain +10 ft speed for 1 round</td>\n<td>+10 ft speed; your mount gains +10 ft too</td>\n</tr>\n<tr>\n<td>Nari</td>\n<td>Bind what is dangerous; grieve your kin; never forget</td>\n<td>Flail or chain</td>\n<td>Smite (Will half); foes who fail are entangled 1 round</td>\n<td>+2 CMB to grapple; tie up a pinned foe as a move action</td>\n</tr>\n<tr>\n<td>Váli</td>\n<td>Change; avenge kin; let rage serve you</td>\n<td>Hand axe</td>\n<td>Mend; allies gain +2 Strength for 1 round</td>\n<td>Once per day, +2 Strength and Con for Cha rounds</td>\n</tr>\n</tbody>\n</table>"
   },
   "subType": "base",
+  "tag": "godi",
   "hd": 8,
+  "hp": 8,
   "bab": "med",
+  "level": 1,
   "skillsPerLevel": 2,
   "savingThrows": {
    "fort": {
@@ -23,14 +26,102 @@
     "value": "high"
    }
   },
-  "level": 1
+  "classSkills": [
+   "craft",
+   "diplomacy",
+   "healing",
+   "linguistics",
+   "loreGods",
+   "loreLaw",
+   "loreRealms",
+   "loreSagas",
+   "profession",
+   "rites",
+   "senseMotive"
+  ],
+  "weaponProf": [
+   "simple"
+  ],
+  "armorProf": [
+   "lgt",
+   "med",
+   "shl"
+  ],
+  "wealth": "4d6 * 10",
+  "links": {
+   "supplements": [
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.j5PPgfwfm3gOwwt9",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.bZ5kYHdYqNDPmgf8",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.CM3e1fN25X3dbs7z",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.2mJN9PWKUW2oFips",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.vmhWpurfXxwxMTf6",
+     "level": 2
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.fr82uVJn60sIDhVw",
+     "level": 3
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.W2Ej6QgoAUFTZmiD",
+     "level": 3
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.xRDMdNEfRDB9fHHm",
+     "level": 4
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.IjkdG0eskDMnkZFe",
+     "level": 6
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.zm3nHPuxLFubqKGv",
+     "level": 8
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.GvQuPYwQoaRoZJlH",
+     "level": 10
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.uLiawWW7wJtCIYl5",
+     "level": 12
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.qWvqEBqdUG1XSwSa",
+     "level": 16
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.wg8LWiVRRGrrRDkq",
+     "level": 20
+    }
+   ]
+  },
+  "casting": {
+   "type": "prepared",
+   "progression": "high",
+   "ability": "cha",
+   "spells": "divine",
+   "cantrips": true
+  }
  },
  "folder": null,
  "sort": 1000,
  "effects": [],
  "flags": {
   "agents-of-dawn": {
-   "aodClass": "godi-gydja"
+   "aodClass": "godi"
   }
  },
  "_stats": {

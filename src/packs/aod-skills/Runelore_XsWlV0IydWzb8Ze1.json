@@ -1,0 +1,28 @@
+{
+ "_id": "XsWlV0IydWzb8Ze1",
+ "_key": "!items!XsWlV0IydWzb8Ze1",
+ "name": "Runelore",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "runelore",
+  "ability": "int",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Int</p><p><strong>Tradition:</strong> Runic</p><p><strong>Used for:</strong> Read a rune program and predict what it will do; identify a rune item or a spell being carved; find and fix a Bug in a stave before it runs (DC 15 + tier); trigger a stave or stone you can't carve (DC 20 + tier).</p>"
+  }
+ },
+ "folder": null,
+ "sort": 24000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

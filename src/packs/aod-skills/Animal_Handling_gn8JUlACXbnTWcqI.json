@@ -1,0 +1,28 @@
+{
+ "_id": "gn8JUlACXbnTWcqI",
+ "_key": "!items!gn8JUlACXbnTWcqI",
+ "name": "Animal Handling",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "animalHandling",
+  "ability": "wis",
+  "acp": false,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Wis</p><p><strong>Used for:</strong> Train and calm horses, hounds, hawks and ravens; ride in battle; push a mount to a gallop or a swim. Replaces Handle Animal and Ride.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 1000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

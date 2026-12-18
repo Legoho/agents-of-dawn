@@ -1,0 +1,28 @@
+{
+ "_id": "s9FrgbVuiexGwf3C",
+ "_key": "!items!s9FrgbVuiexGwf3C",
+ "name": "Intimidate",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "intimidate",
+  "ability": "cha",
+  "acp": false,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Cha or Str</p><p><strong>Used for:</strong> Cow by threat or by sheer size; Str when the threat is the arm, not the words.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 7000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

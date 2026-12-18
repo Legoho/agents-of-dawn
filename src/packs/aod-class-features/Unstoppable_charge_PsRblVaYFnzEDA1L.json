@@ -1,0 +1,32 @@
+{
+ "_id": "PsRblVaYFnzEDA1L",
+ "_key": "!items!PsRblVaYFnzEDA1L",
+ "name": "Unstoppable charge",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker · Fury powers</em></p><p><strong>Min. level:</strong> 2</p><p><strong>Effect in the trance:</strong> Charge through difficult terrain; no AC penalty after charging</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "17TUGawaP1vReirt",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "option": "Fury powers"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

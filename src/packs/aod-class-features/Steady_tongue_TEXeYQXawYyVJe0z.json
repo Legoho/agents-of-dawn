@@ -1,0 +1,32 @@
+{
+ "_id": "TEXeYQXawYyVJe0z",
+ "_key": "!items!TEXeYQXawYyVJe0z",
+ "name": "Steady tongue",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker class feature, 6th level.</em></p><p>+2 on Concentration checks, and you ignore the headache stage of Strain sickness.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "9DwrhaItxVj5OQOG",
+ "sort": 50,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "level": 6
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

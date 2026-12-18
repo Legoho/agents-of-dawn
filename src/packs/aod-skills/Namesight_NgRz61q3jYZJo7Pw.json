@@ -1,0 +1,28 @@
+{
+ "_id": "NgRz61q3jYZJo7Pw",
+ "_key": "!items!NgRz61q3jYZJo7Pw",
+ "name": "Namesight",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "namesight",
+  "ability": "wis",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Wis</p><p><strong>Tradition:</strong> Name</p><p><strong>Used for:</strong> Sense a Name being spoken and guess the spell; perceive the true Name of a thing or place; read fate-knots; tell how close a caster is to a Surge by their fever.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 25000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "_id": "Bgx6J4wEuiMG8CFK",
+ "_key": "!folders!Bgx6J4wEuiMG8CFK",
+ "name": "Seiðr-seer — Seer's arcana",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 650,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

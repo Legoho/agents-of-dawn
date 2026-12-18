@@ -1,0 +1,16 @@
+{
+ "_id": "YdWRa46GcGFHBLZK",
+ "_key": "!folders!YdWRa46GcGFHBLZK",
+ "name": "Namespeaker — Great Names",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 250,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

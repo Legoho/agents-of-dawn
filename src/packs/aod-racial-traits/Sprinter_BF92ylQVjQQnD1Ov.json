@@ -1,0 +1,27 @@
+{
+ "_id": "BF92ylQVjQQnD1Ov",
+ "_key": "!items!BF92ylQVjQQnD1Ov",
+ "name": "Sprinter",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Ylfingar racial trait.</em></p><p>+10 ft. speed when charging, running or withdrawing</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "quo1floLUNhfAaPg",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "ylfingar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

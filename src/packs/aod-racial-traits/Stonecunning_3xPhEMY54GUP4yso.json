@@ -1,0 +1,27 @@
+{
+ "_id": "3xPhEMY54GUP4yso",
+ "_key": "!items!3xPhEMY54GUP4yso",
+ "name": "Stonecunning",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Dökkálfar racial trait.</em></p><p>+2 Perception vs stonework; automatic check within 10 ft.</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "zWMxk2XbEFGB1Zhe",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "dokkalfar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

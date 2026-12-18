@@ -6,9 +6,105 @@
  "img": "icons/environment/people/group.webp",
  "system": {
   "description": {
-   "value": "<p><em>9 race points.</em></p><p>Jötunborn carry the blood of the mountain and hill giants: big-framed, hard to move, and keepers of old lore. Giant blood runs through the gods themselves. Odin's mother Bestla and Thor's mother Jörð were giantesses, and Skaði and Gerðr married into Asgard. In Vafþrúdnismál, Odin wagers his head against a giant in a contest of wisdom, because the giants remember the first ages.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (giant)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Str, +2 Wis, –2 Dex</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Jötunmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Energy resistance</td>\n<td>Cold 5</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Stability</td>\n<td>+4 CMD vs bull rush and trip while standing on the ground</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Knowledge (history): lore of the first ages</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Intimidate</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Mighty frame <em>(adapted)</em></td>\n<td>Count as Large for CMB, CMD and carrying capacity; not for weapons or space</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Low-light vision</td>\n<td>See twice as far in dim light</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Skald. Alternate reward: +1/2 on Knowledge (history) checks per level.</p>"
+   "value": "<p><em>9 race points.</em></p><p><strong>Mighty frame:</strong> the +1 CMB and CMD are counting as Large; count as Large for carrying capacity too.</p><p>Jötunborn carry the blood of the mountain and hill giants: big-framed, hard to move, and keepers of old lore. Giant blood runs through the gods themselves. Odin's mother Bestla and Thor's mother Jörð were giantesses, and Skaði and Gerðr married into Asgard. In Vafþrúdnismál, Odin wagers his head against a giant in a contest of wisdom, because the giants remember the first ages.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (giant)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Str, +2 Wis, –2 Dex</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Jötunmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Energy resistance</td>\n<td>Cold 5</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Stability</td>\n<td>+4 CMD vs bull rush and trip while standing on the ground</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Knowledge (history): lore of the first ages</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Intimidate</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Mighty frame <em>(adapted)</em></td>\n<td>Count as Large for CMB, CMD and carrying capacity; not for weapons or space</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Low-light vision</td>\n<td>See twice as far in dim light</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Skald. Alternate reward: +1/2 on Knowledge (history) checks per level.</p>"
   },
-  "size": "med"
+  "creatureTypes": [
+   "humanoid"
+  ],
+  "creatureSubtypes": [
+   "giant"
+  ],
+  "size": "med",
+  "speeds": {
+   "land": 30
+  },
+  "changes": {
+   "s8dx4iqr": {
+    "_id": "s8dx4iqr",
+    "formula": "2",
+    "target": "str",
+    "type": "racial"
+   },
+   "bt6axcmr": {
+    "_id": "bt6axcmr",
+    "formula": "2",
+    "target": "wis",
+    "type": "racial"
+   },
+   "bbgktark": {
+    "_id": "bbgktark",
+    "formula": "-2",
+    "target": "dex",
+    "type": "racial"
+   },
+   "agcsneqq": {
+    "_id": "agcsneqq",
+    "formula": "2",
+    "target": "skill.loreSagas",
+    "type": "racial"
+   },
+   "vhwmte6u": {
+    "_id": "vhwmte6u",
+    "formula": "2",
+    "target": "skill.intimidate",
+    "type": "racial"
+   },
+   "yskajopl": {
+    "_id": "yskajopl",
+    "formula": "1",
+    "target": "cmb",
+    "type": "untyped"
+   },
+   "1papa5j2": {
+    "_id": "1papa5j2",
+    "formula": "1",
+    "target": "cmd",
+    "type": "untyped"
+   }
+  },
+  "changeFlags": [
+   "lowLightVision"
+  ],
+  "contextNotes": {
+   "TILCMzvvvveRsas0": {
+    "target": "cmd",
+    "text": "+[[4]] vs bull rush and trip while standing on the ground"
+   }
+  },
+  "languages": [
+   "Norse",
+   "Jötunmál"
+  ],
+  "links": {
+   "supplements": [
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.osoBDzqoNJO9D1bD"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.e7i6NckoikcDpV8Y"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.6BBYDR8eIrBDOCAK"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.kox4XhwH5DOKpZ0N"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.KJyuxrpUbUZoOWhw"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.x5US5FW9pTJFWYaC"
+    }
+   ]
+  },
+  "eres": [
+   {
+    "formula": "5",
+    "types": [
+     "cold"
+    ]
+   }
+  ]
  },
  "folder": null,
  "sort": 4000,

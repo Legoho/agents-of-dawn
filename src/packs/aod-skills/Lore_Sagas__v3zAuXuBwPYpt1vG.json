@@ -1,0 +1,28 @@
+{
+ "_id": "v3zAuXuBwPYpt1vG",
+ "_key": "!items!v3zAuXuBwPYpt1vG",
+ "name": "Lore (Sagas)",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "loreSagas",
+  "ability": "int",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Covers:</strong> History, genealogy, great houses, famous heroes and their weapons, Loki's disappearance and the long Ragnarök that has followed it.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 18000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

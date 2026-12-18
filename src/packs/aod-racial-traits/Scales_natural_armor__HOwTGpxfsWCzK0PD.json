@@ -1,0 +1,27 @@
+{
+ "_id": "HOwTGpxfsWCzK0PD",
+ "_key": "!items!HOwTGpxfsWCzK0PD",
+ "name": "Scales (natural armor)",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Aesterlar racial trait.</em></p><p>+1 natural armour bonus to AC</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "Iclqo77IIXanZHAs",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "aesterlar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

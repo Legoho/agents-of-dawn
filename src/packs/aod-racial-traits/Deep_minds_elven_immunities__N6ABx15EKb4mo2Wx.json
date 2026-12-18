@@ -1,0 +1,27 @@
+{
+ "_id": "N6ABx15EKb4mo2Wx",
+ "_key": "!items!N6ABx15EKb4mo2Wx",
+ "name": "Deep minds (elven immunities)",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Dökkálfar racial trait.</em></p><p>Immune to magical sleep; +2 saves vs enchantment</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "zWMxk2XbEFGB1Zhe",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "dokkalfar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "N9av4eMFDmfnWETX",
+ "_key": "!items!N9av4eMFDmfnWETX",
+ "name": "Wyrm",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker · Great Names</em></p><p><strong>1st:</strong> Wyrm-scale: +1 natural armour (+2 at 9th, +3 at 15th)</p><p><strong>3rd:</strong> Resist 5 to one affinity element (10 at 9th)</p><p><strong>9th:</strong> Wyrm-breath: 30-ft cone, 1d6 per level, Reflex half, once per day (twice at 17th), no Strain</p><p><strong>15th:</strong> Wings: fly 60 ft for 1 minute per level per day</p><p><strong>20th:</strong> Immune to your element; wyrms treat you as kin, not prey</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "YdWRa46GcGFHBLZK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "option": "Great Names"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

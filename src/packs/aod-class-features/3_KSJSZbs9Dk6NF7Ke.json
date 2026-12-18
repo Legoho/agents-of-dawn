@@ -1,0 +1,32 @@
+{
+ "_id": "KSJSZbs9Dk6NF7Ke",
+ "_key": "!items!KSJSZbs9Dk6NF7Ke",
+ "name": "3",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer · Paths</em></p><p><strong>Root-keeper (druid): beasts and growing things:</strong> Speak with animals and plants at will</p><p><strong>Well-seer (oracle): the Norns' threads:</strong> +2 initiative; you cannot be surprised</p><p><strong>Way-walker (guide): the roads of the Nine Worlds:</strong> Shortcut: once per day, find a hidden path that saves a day of travel</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "dZXQtaVjt6seJwpX",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "option": "Paths"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

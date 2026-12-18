@@ -1,0 +1,32 @@
+{
+ "_id": "sDS1jEbszIujaWTW",
+ "_key": "!items!sDS1jEbszIujaWTW",
+ "name": "Bonus combat feats",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Shield-Maiden / Huskarl class feature, 1st level.</em></p><p>One at 1st level and at every even level: any Combat feat you qualify for (see the Feats doc). The former techniques are all Combat feats now, and for you Tough as Oak and Iron Will count as Combat feats too.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Shield-Maiden / Huskarl"
+   ]
+  }
+ },
+ "folder": "bnzcTJxqm1gQGAHA",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "shieldMaiden",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

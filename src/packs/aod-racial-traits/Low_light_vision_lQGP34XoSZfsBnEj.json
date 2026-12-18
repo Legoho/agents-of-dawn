@@ -1,0 +1,27 @@
+{
+ "_id": "lQGP34XoSZfsBnEj",
+ "_key": "!items!lQGP34XoSZfsBnEj",
+ "name": "Low-light vision",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Marbendlar racial trait.</em></p><p>See twice as far in dim light</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "ZB17frcuRCO3jXmZ",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "marbendlar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

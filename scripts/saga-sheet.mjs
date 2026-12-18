@@ -6,6 +6,12 @@ import * as M from "./magic.mjs";
 
 const { HandlebarsApplicationMixin, ApplicationV2 } = foundry.applications.api;
 
+/** True when PF1e's skill setting uses this module's skill compendium: the PF1e sheet then shows the saga skills. */
+export function pf1UsesSagaSkills() {
+  try { return !!game.settings.get("pf1", "skills")?.packs?.includes(`${MODULE_ID}.aod-skills`); }
+  catch { return false; }
+}
+
 export class SagaSheet extends HandlebarsApplicationMixin(ApplicationV2) {
   static #instances = new Map();
 
@@ -143,7 +149,7 @@ export class SagaSheet extends HandlebarsApplicationMixin(ApplicationV2) {
       actor, data, isGM, level, classNames, trad, tab: this.tab,
       tabs: [
         { id: "saga", label: "Saga", icon: "fa-solid fa-crown" },
-        { id: "skills", label: "Skills", icon: "fa-solid fa-list-check" },
+        { id: "skills", label: "Skills", icon: "fa-solid fa-list-check", hide: pf1UsesSagaSkills() },
         { id: "runic", label: "Runes", icon: "fa-solid fa-staff-snake", hide: !trad.runic },
         { id: "name", label: "Names", icon: "fa-solid fa-wind", hide: !trad.name },
         { id: "divine", label: "Gods", icon: "fa-solid fa-hands-praying", hide: !trad.divine },

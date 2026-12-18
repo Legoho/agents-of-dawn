@@ -1,0 +1,16 @@
+{
+ "_id": "cP3GPiz0p75ygOB6",
+ "_key": "!folders!cP3GPiz0p75ygOB6",
+ "name": "Einherjar",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 11,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

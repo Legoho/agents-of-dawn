@@ -1,0 +1,32 @@
+{
+ "_id": "tELxbFzDrHn2LZ3l",
+ "_key": "!items!tELxbFzDrHn2LZ3l",
+ "name": "Wound-shrug",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker · Fury powers</em></p><p><strong>Min. level:</strong> 4</p><p><strong>Effect in the trance:</strong> Ignore the penalties of one Wound</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "17TUGawaP1vReirt",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "option": "Fury powers"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

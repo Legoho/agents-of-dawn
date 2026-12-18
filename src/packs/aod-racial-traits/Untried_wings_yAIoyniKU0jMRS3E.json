@@ -1,0 +1,27 @@
+{
+ "_id": "yAIoyniKU0jMRS3E",
+ "_key": "!items!yAIoyniKU0jMRS3E",
+ "name": "Untried wings",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Aesterlar racial trait.</em></p><p>Take no falling damage; glide 20 ft. forward for every 5 ft. down. True flight (30 ft., clumsy) comes once the body learns its wings</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "Iclqo77IIXanZHAs",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "aesterlar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

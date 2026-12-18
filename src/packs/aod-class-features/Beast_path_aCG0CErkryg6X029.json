@@ -1,0 +1,32 @@
+{
+ "_id": "aCG0CErkryg6X029",
+ "_key": "!items!aCG0CErkryg6X029",
+ "name": "Beast-path",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker class feature, 1st level.</em></p><p>Choose the bear-shirt (berserkr) or the wolf-coat (úlfhéðinn). Each grants a feature at 1st, 5th, 9th, 13th and 17th level (below).</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "R38nBXfsZouznk3H",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

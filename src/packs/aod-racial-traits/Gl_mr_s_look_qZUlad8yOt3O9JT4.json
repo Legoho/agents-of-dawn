@@ -1,0 +1,27 @@
+{
+ "_id": "qZUlad8yOt3O9JT4",
+ "_key": "!items!qZUlad8yOt3O9JT4",
+ "name": "Glámr's look",
+ "type": "feat",
+ "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Draugr racial trait · gift.</em></p><p>1/day: one creature within 30 ft. takes –2 on attacks and saves for 1 round per level (Will negates; tier 1)</p>"
+  },
+  "subType": "racial",
+  "abilityType": "su"
+ },
+ "folder": "skhiubgwMigJUEDS",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "draugr"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

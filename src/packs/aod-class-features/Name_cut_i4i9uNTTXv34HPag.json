@@ -1,0 +1,32 @@
+{
+ "_id": "i4i9uNTTXv34HPag",
+ "_key": "!items!i4i9uNTTXv34HPag",
+ "name": "Name-cut",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Seiðr-seer · Seer's arcana</em></p><p><strong>Min. level:</strong> 6</p><p><strong>Effect:</strong> A weapon hit gives the target −2 on its save against your next Form this round</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Seiðr-seer"
+   ]
+  }
+ },
+ "folder": "Bgx6J4wEuiMG8CFK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "seidrSeer",
+   "option": "Seer's arcana"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

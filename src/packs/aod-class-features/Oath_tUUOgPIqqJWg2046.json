@@ -1,0 +1,32 @@
+{
+ "_id": "tUUOgPIqqJWg2046",
+ "_key": "!items!tUUOgPIqqJWg2046",
+ "name": "Oath",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Oathsworn class feature, 1st level.</em></p><p>Swear to one god (see the gods table under Goði / Gyðja) or to Yggdrasil. The oath is your ordination: there are no unordained Oathsworn. You follow the god's tenets and carry the priesthood's enmities, parley rights and Favor costs. Acting against the tenets costs Favor as in the magic doc.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Oathsworn"
+   ]
+  }
+ },
+ "folder": "X8KV9BnGdv93yPEq",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "oathsworn",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

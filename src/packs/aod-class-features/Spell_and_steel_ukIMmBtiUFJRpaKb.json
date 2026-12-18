@@ -1,0 +1,32 @@
+{
+ "_id": "ukIMmBtiUFJRpaKb",
+ "_key": "!items!ukIMmBtiUFJRpaKb",
+ "name": "Spell and steel",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Seiðr-seer class feature, 1st level.</em></p><p>As a full-round action, make a full attack with a one-handed weapon and cast a Form, in either order. All attacks that round take −2. The −2 drops to −1 at 8th (Improved) and to 0 at 14th (Greater).</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Seiðr-seer"
+   ]
+  }
+ },
+ "folder": "xj9IgGTdFGxhJuNX",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "seidrSeer",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

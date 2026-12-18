@@ -1,0 +1,32 @@
+{
+ "_id": "8cVzSb94vsyuSoGn",
+ "_key": "!items!8cVzSb94vsyuSoGn",
+ "name": "11",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer · Paths</em></p><p><strong>Root-keeper (druid): beasts and growing things:</strong> Thornward: allies within 10 ft gain DR 2/—</p><p><strong>Well-seer (oracle): the Norns' threads:</strong> Thread-cut: once per day, turn a critical hit against an ally into a normal hit</p><p><strong>Way-walker (guide): the roads of the Nine Worlds:</strong> Root-road: once per week, lead your group to another of the Nine Worlds through Yggdrasil's roots (one day's journey)</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "dZXQtaVjt6seJwpX",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "option": "Paths"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

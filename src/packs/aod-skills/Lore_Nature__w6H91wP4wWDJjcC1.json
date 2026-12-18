@@ -1,0 +1,28 @@
+{
+ "_id": "w6H91wP4wWDJjcC1",
+ "_key": "!items!w6H91wP4wWDJjcC1",
+ "name": "Lore (Nature)",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "loreNature",
+  "ability": "int",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Covers:</strong> Plants, beasts, seasons, poisons, the land-spirits (landvættir); identify animals, plant creatures and fey-like folk.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 20000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

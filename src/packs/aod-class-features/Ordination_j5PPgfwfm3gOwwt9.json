@@ -1,0 +1,32 @@
+{
+ "_id": "j5PPgfwfm3gOwwt9",
+ "_key": "!items!j5PPgfwfm3gOwwt9",
+ "name": "Ordination",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja class feature, 1st level.</em></p><p>Choose a priesthood and one patron god from it. You have the priesthood's backing and its enmities: Hated foe against the other side, and the Favor costs of the combat doc.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "lgbtJZ257HM0YU0b",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

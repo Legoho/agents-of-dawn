@@ -1,0 +1,16 @@
+{
+ "_id": "17TUGawaP1vReirt",
+ "_key": "!folders!17TUGawaP1vReirt",
+ "name": "Berserker — Fury powers",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 50,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

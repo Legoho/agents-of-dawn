@@ -1,0 +1,32 @@
+{
+ "_id": "EuYw1Pqxcdy7FXEI",
+ "_key": "!items!EuYw1Pqxcdy7FXEI",
+ "name": "Great Name",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker class feature, 1st level.</em></p><p>Choose one Great Name (below). It gives you affinity Names, an affinity bonus, and Name powers at 1st, 3rd, 9th, 15th and 20th.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "9DwrhaItxVj5OQOG",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "tijguqyeIOJzqLEN",
+ "_key": "!items!tijguqyeIOJzqLEN",
+ "name": "Breath of Niflheimr",
+ "type": "feat",
+ "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rime-born racial trait · gift.</em></p><p>At will: a ray of frost (tier 0)</p>"
+  },
+  "subType": "racial",
+  "abilityType": "su"
+ },
+ "folder": "HusTX0Mf375emmUl",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "rime-born"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

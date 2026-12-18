@@ -3,7 +3,7 @@
  * Adds Glory, Strain, Favor, Wounds, temperament alignment, the saga skill list,
  * degrees of success and the three magic traditions on a separate "Saga sheet".
  */
-import { MODULE_ID, TECH_TIERS } from "./config.mjs";
+import { MODULE_ID, TECH_TIERS, PF1_LANGUAGES, PF1_SUBTYPES, SKILL_PACK } from "./config.mjs";
 import { SagaSheet } from "./saga-sheet.mjs";
 import { onPreCreateChatMessage, onRenderChatMessage } from "./chat.mjs";
 import { getData, setData, hp, woundEffects, strainStage } from "./actor-data.mjs";
@@ -42,6 +42,14 @@ Hooks.once("init", () => {
     editable: [{ key: "KeyG", modifiers: ["Shift"] }],
     onDown: () => { SagaSheet.open(selectedActor()); return true; },
   });
+
+  // PF1e: the saga skill list as a skill preset (PF1e settings → Skills), plus the races' languages and subtypes.
+  const cfg = globalThis.pf1?.config;
+  if (cfg) {
+    if (cfg.skillPresets) cfg.skillPresets.agentsOfDawn = { label: "Agents of Dawn (saga skills)", packs: [SKILL_PACK] };
+    if (cfg.languages) Object.assign(cfg.languages, PF1_LANGUAGES);
+    if (cfg.creatureSubtypes) Object.assign(cfg.creatureSubtypes, PF1_SUBTYPES);
+  }
 
   Handlebars.registerHelper("aodEq", (a, b) => a === b);
   Handlebars.registerHelper("aodOr", (...args) => args.slice(0, -1).some(Boolean));

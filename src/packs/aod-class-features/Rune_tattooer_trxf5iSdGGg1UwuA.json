@@ -1,0 +1,32 @@
+{
+ "_id": "trxf5iSdGGg1UwuA",
+ "_key": "!items!trxf5iSdGGg1UwuA",
+ "name": "Rune-tattooer",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior class feature, 3rd level.</em></p><p>You can tattoo a skin-rune you have learned onto another creature. It takes a day of work and 200 gp of inks and blood-silver per rune. A creature can bear one skin-rune per 4 character levels (minimum 1), and theirs are just as permanent as yours.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "Fr8Cc4PrqIVcODnG",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "level": 3
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

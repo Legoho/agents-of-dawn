@@ -1,0 +1,32 @@
+{
+ "_id": "TtuMqilJGAJVgmrA",
+ "_key": "!items!TtuMqilJGAJVgmrA",
+ "name": "Etchings and edge-runes",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior class feature, 1st level.</em></p><p>During the morning hour you spend etching points on edge-runes (table below), carved into weapons, armour or shields you will use that day. You have 2 points at 1st level, rising as shown in the table to 11. One item holds at most 1 + 1/4 level points. Etchings are not spells, never Bug and need no check. If an item is destroyed or a shield splinters, its etchings go dark.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "Fr8Cc4PrqIVcODnG",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

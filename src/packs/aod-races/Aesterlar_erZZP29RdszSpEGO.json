@@ -8,7 +8,60 @@
   "description": {
    "value": "<p><em>10 race points.</em></p><p>Aesterlar are elf-dragon hybrids: elf-like in face and frame, with scales, horns, taloned hands, a tail and great dragon wings. People who meet them call them half-dragons. They are the one race here invented for the book: the first two known are Lagiel and Kyleena, two of Dawn’s five founders, remade when they crossed from Earth. Norse myth offers a precedent but not a source: Fáfnir was a dwarf’s son who became a dragon.</p>\n<p>The two sisters show the range. Lagiel is 185 cm with long red hair, scales on her cheeks, neck and arms, two small curved horns and four extra spikes along her face. Kyleena is about 180 cm, with great swept-back horns and a wingspan of about 5 m. Both are strong enough to cut stone with their talons.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (dragon-blooded álfr)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Flexible: +2 Str, +2 Cha</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Claws</td>\n<td>Two claws, 1d4 each, primary natural attacks</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Scales (natural armor)</td>\n<td>+1 natural armour bonus to AC</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Low-light vision</td>\n<td>See twice as far in dim light</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Untried wings <em>(adapted gliding wings)</em></td>\n<td>Take no falling damage; glide 20 ft. forward for every 5 ft. down. True flight (30 ft., clumsy) comes once the body learns its wings</td>\n<td>3</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>10</strong></td>\n</tr>\n</tbody>\n</table>\n<p>The tail is cosmetic for now. The Dragon type costs 10 RP, the whole standard budget, so Aesterlar are humanoids with dragon traits.</p>\n<p><strong>Favored class:</strong> Rune Carver. Alternate reward: +1/2 on Runelore checks per level.</p>"
   },
-  "size": "med"
+  "creatureTypes": [
+   "humanoid"
+  ],
+  "creatureSubtypes": [
+   "dragon-blooded",
+   "álfr"
+  ],
+  "size": "med",
+  "speeds": {
+   "land": 30
+  },
+  "changes": {
+   "r3tnyiw9": {
+    "_id": "r3tnyiw9",
+    "formula": "2",
+    "target": "str",
+    "type": "racial"
+   },
+   "pyjvpiwa": {
+    "_id": "pyjvpiwa",
+    "formula": "2",
+    "target": "cha",
+    "type": "racial"
+   },
+   "eutxn4el": {
+    "_id": "eutxn4el",
+    "formula": "1",
+    "target": "nac",
+    "type": "base"
+   }
+  },
+  "changeFlags": [
+   "lowLightVision"
+  ],
+  "contextNotes": {},
+  "languages": [
+   "Norse"
+  ],
+  "links": {
+   "supplements": [
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.eyMG5rS9MVZn3DOD"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.HOwTGpxfsWCzK0PD"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.QmcRhUbZCq63QaSB"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.yAIoyniKU0jMRS3E"
+    }
+   ]
+  }
  },
  "folder": null,
  "sort": 18000,

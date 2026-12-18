@@ -1,0 +1,32 @@
+{
+ "_id": "W2Ej6QgoAUFTZmiD",
+ "_key": "!items!W2Ej6QgoAUFTZmiD",
+ "name": "Relic-hallowing",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja class feature, 3rd level.</em></p><p>You can hallow permanent divine relics: an object consecrated to your god by a blót, with half the item's price offered as sacrifice. A relic works only for a bearer the god tolerates. An ordained member of the enemy priesthood gets nothing from it, and a bearer who acts against the god's tenets finds it silent until they atone. If your own Favor falls to −3 or lower, your god may withdraw the power of every relic you made.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "lgbtJZ257HM0YU0b",
+ "sort": 60,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "level": 3
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

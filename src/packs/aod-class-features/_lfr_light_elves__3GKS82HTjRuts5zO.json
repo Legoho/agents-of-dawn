@@ -1,0 +1,32 @@
+{
+ "_id": "3GKS82HTjRuts5zO",
+ "_key": "!items!3GKS82HTjRuts5zO",
+ "name": "Álfr (light-elves)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker · Great Names</em></p><p><strong>Affinity Names:</strong> Light, Mind</p><p><strong>Speciality:</strong> Illusion and charm</p><p><strong>Affinity bonus:</strong> Effects that deceive, charm or blind have +1 save DC</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "YdWRa46GcGFHBLZK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "option": "Great Names"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

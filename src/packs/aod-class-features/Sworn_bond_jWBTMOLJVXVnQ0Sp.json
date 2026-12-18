@@ -1,0 +1,32 @@
+{
+ "_id": "jWBTMOLJVXVnQ0Sp",
+ "_key": "!items!jWBTMOLJVXVnQ0Sp",
+ "name": "Sworn bond",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Oathsworn class feature, 5th level.</em></p><p>Choose a sworn weapon or a sworn steed. A sworn weapon gains +1 to attack and damage once per day for 1 minute per level (+2 at 9th, +3 at 15th) and counts as rune-etched for DR. A sworn steed is a loyal horse (or, for Sleipnir, an eight-legged-blooded one) that improves at 9th and 15th like a Wanderer's companion.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Oathsworn"
+   ]
+  }
+ },
+ "folder": "X8KV9BnGdv93yPEq",
+ "sort": 80,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "oathsworn",
+   "level": 5
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

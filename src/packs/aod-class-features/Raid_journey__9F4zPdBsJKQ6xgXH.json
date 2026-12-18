@@ -1,0 +1,32 @@
+{
+ "_id": "9F4zPdBsJKQ6xgXH",
+ "_key": "!items!9F4zPdBsJKQ6xgXH",
+ "name": "Raidō (journey)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior · Edge-runes</em></p><p><strong>Item:</strong> Weapon</p><p><strong>Cost:</strong> 1</p><p><strong>Effect:</strong> A thrown weapon returns to your hand</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "rYtVS5C5hTewLGU4",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "option": "Edge-runes"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "HD2lXmPdaHENviYh",
+ "_key": "!items!HD2lXmPdaHENviYh",
+ "name": "Saga-tokens",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Skald class feature, 7th level.</em></p><p>You can carve one deed of one named hero into a token (a bone plaque, a rune-stick, an arm-ring), at 100 gp × your level. The token gives its hero +2 on rolls that repeat the deed it tells (the bear-slayer against bears, the bridge-holder when holding a narrow place), and once per session it stores 1 Glory the hero can spend. An ordained skald's token is a hymn and follows the divine item rules. An unordained skald's token is galdr and behaves like a Named thing: it gains 1 Strain per use and can Surge. A token works only for the hero named in it, and you can have as many out as your Cha mod (minimum 1).</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Skald"
+   ]
+  }
+ },
+ "folder": "eYvhbj51qLDoJnlw",
+ "sort": 60,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "skald",
+   "level": 7
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

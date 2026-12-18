@@ -1,0 +1,28 @@
+{
+ "_id": "INpo571R8V13oLJF",
+ "_key": "!items!INpo571R8V13oLJF",
+ "name": "Athletics",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "athletics",
+  "ability": "str",
+  "acp": true,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Str</p><p><strong>Flags:</strong> ACP</p><p><strong>Used for:</strong> Climb cliffs and masts, swim cold water, row for hours, wrestle (glíma) outside combat. Replaces Climb and Swim.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 2000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

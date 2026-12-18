@@ -9,8 +9,11 @@
    "value": "<p>The Rune Carver (vitki) is the full runic caster: it reaches tier 9 and carves its spells into three kinds of object. Stones are thrown like grenades, staves are broken to release their spell around the breaker, and rune-tablets keep a spell indefinitely for gold. It also makes permanent magic items, and it is the party's expert at finding and disarming traps.</p>\n<p><strong>Hit die</strong> d6. <strong>Skills</strong> 4 + Int per level (Appraise, Craft, Disable Device, Knowledge (arcana, engineering, history), Linguistics, Perception, Sleight of Hand, Spellcraft). <strong>Proficiency</strong> simple weapons, hand axe and seax, light armour. <strong>Casting</strong> runic, Intelligence, full caster (tier 9).</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>BAB</th>\n<th>Fort</th>\n<th>Ref</th>\n<th>Will</th>\n<th>Features</th>\n<th>Slots, tier 0 / 1 / 2 …</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>+0</td>\n<td>+0</td>\n<td>+2</td>\n<td>+2</td>\n<td>Runes and runebook, rune-stones, breaking-staves, rune-tablets, trapfinding</td>\n<td>3 / 1</td>\n</tr>\n<tr>\n<td>2</td>\n<td>+1</td>\n<td>+0</td>\n<td>+3</td>\n<td>+3</td>\n<td>Rune-secret</td>\n<td>4 / 2</td>\n</tr>\n<tr>\n<td>3</td>\n<td>+1</td>\n<td>+1</td>\n<td>+3</td>\n<td>+3</td>\n<td>Item-carving, trap-wise +1</td>\n<td>4 / 2 / 1</td>\n</tr>\n<tr>\n<td>4</td>\n<td>+2</td>\n<td>+1</td>\n<td>+4</td>\n<td>+4</td>\n<td>Rune-secret</td>\n<td>4 / 3 / 2</td>\n</tr>\n<tr>\n<td>5</td>\n<td>+2</td>\n<td>+1</td>\n<td>+4</td>\n<td>+4</td>\n<td>Sure carving</td>\n<td>4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>6</td>\n<td>+3</td>\n<td>+2</td>\n<td>+5</td>\n<td>+5</td>\n<td>Rune-secret, trap-wise +2</td>\n<td>4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>7</td>\n<td>+3</td>\n<td>+2</td>\n<td>+5</td>\n<td>+5</td>\n<td>—</td>\n<td>4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>8</td>\n<td>+4</td>\n<td>+2</td>\n<td>+6</td>\n<td>+6</td>\n<td>Rune-secret</td>\n<td>4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>9</td>\n<td>+4</td>\n<td>+3</td>\n<td>+6</td>\n<td>+6</td>\n<td>Quick carving, trap-wise +3</td>\n<td>4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>10</td>\n<td>+5</td>\n<td>+3</td>\n<td>+7</td>\n<td>+7</td>\n<td>Rune-secret, patch-master</td>\n<td>4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>11</td>\n<td>+5</td>\n<td>+3</td>\n<td>+7</td>\n<td>+7</td>\n<td>—</td>\n<td>4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>12</td>\n<td>+6/+1</td>\n<td>+4</td>\n<td>+8</td>\n<td>+8</td>\n<td>Rune-secret, trap-wise +4</td>\n<td>4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>13</td>\n<td>+6/+1</td>\n<td>+4</td>\n<td>+8</td>\n<td>+8</td>\n<td>—</td>\n<td>4 / 4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>14</td>\n<td>+7/+2</td>\n<td>+4</td>\n<td>+9</td>\n<td>+9</td>\n<td>Rune-secret</td>\n<td>4 / 4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>15</td>\n<td>+7/+2</td>\n<td>+5</td>\n<td>+9</td>\n<td>+9</td>\n<td>Trap-wise +5</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>16</td>\n<td>+8/+3</td>\n<td>+5</td>\n<td>+10</td>\n<td>+10</td>\n<td>Rune-secret</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>17</td>\n<td>+8/+3</td>\n<td>+5</td>\n<td>+10</td>\n<td>+10</td>\n<td>—</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 3 / 2 / 1</td>\n</tr>\n<tr>\n<td>18</td>\n<td>+9/+4</td>\n<td>+6</td>\n<td>+11</td>\n<td>+11</td>\n<td>Rune-secret, trap-wise +6</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 3 / 3 / 2</td>\n</tr>\n<tr>\n<td>19</td>\n<td>+9/+4</td>\n<td>+6</td>\n<td>+11</td>\n<td>+11</td>\n<td>—</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 4 / 3 / 3</td>\n</tr>\n<tr>\n<td>20</td>\n<td>+10/+5</td>\n<td>+6</td>\n<td>+12</td>\n<td>+12</td>\n<td>Rune-secret, master carver</td>\n<td>4 / 4 / 4 / 4 / 4 / 4 / 4 / 4 / 4 / 4</td>\n</tr>\n</tbody>\n</table>\n<h3>Class features</h3>\n<p><strong>Runes and runebook (1st).</strong> You know runes, keep a runebook of tested recipes and carve your slots during the morning hour, as in the magic doc. Each slot becomes either a rune-stone or a breaking-stave. Anyone you hand one to can use it, with your CL and DC.</p>\n<p><strong>Rune-stones (1st).</strong> Throwing a stone is a standard action: a ranged attack against AC 5 to hit a square, or against touch AC to hit a creature (20-ft range increment). The spell takes effect where it lands, centred on that square or creature. On a miss, the stone lands 1 square away per range increment, in a direction the GM rolls on a d8.</p>\n<p><strong>Breaking-staves (1st).</strong> Breaking a stave is a standard action. An area spell is centred on whoever breaks it; a single-target spell affects the breaker or a creature they touch. Use Triggers (When struck, When crossed) for staves that fire with no action.</p>\n<p><strong>Rune-tablets (1st).</strong> Outside your slots, you can carve a known recipe onto a tablet of bone or stone that never goes dark until used, like a scroll. It costs 25 gp × tier × CL in materials (12 gp for tier 0) and 1 hour per tier. Anyone who can read runes can fire a tablet once, as a standard action. Tablets do not count towards your limit of charged staves.</p>\n<p><strong>Trapfinding (1st).</strong> Add 1/2 level (minimum 1) to Perception checks to find traps and to Disable Device checks. You can disarm magical traps, and you read a runic trap's Trigger as soon as you find it.</p>\n<p><strong>Rune-secrets (2nd).</strong> One at 2nd level and every two levels after (list below).</p>\n<p><strong>Item-carving (3rd).</strong> You can make permanent runic items, and only runic ones: weapons, armour, rings and tools with a rune program carved into them, at 25% of the item's price instead of the usual 50%. Any magic item you take part in making, including a joint work with another tradition, costs 25% too. Like staves, your items do exactly what their runes say, work for anyone who holds them, and can be read and patched by other runecasters.</p>\n<p><strong>Trap-wise (3rd).</strong> Your bonus is added to Reflex saves and AC against traps, rising as the table shows.</p>\n<p><strong>Sure carving (5th).</strong> Carving a rune in the field no longer provokes attacks of opportunity.</p>\n<p><strong>Quick carving (9th).</strong> You carve two runes per full-round action in the field.</p>\n<p><strong>Patch-master (10th).</strong> Reading and patching items made by others takes minutes, not days, and a failed patch never Crashes.</p>\n<p><strong>Master carver (20th).</strong> Once per day, carve a stone or stave of tier 5 or lower in the field as a single full-round action, with no Inscription check.</p>\n<h3>Rune-secrets</h3>\n<table>\n<thead>\n<tr>\n<th>Secret</th>\n<th>Min. level</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Steady knife</td>\n<td>2</td>\n<td>Armour check penalties do not apply to your Inscription checks; +2 on them</td>\n</tr>\n<tr>\n<td>Long throw</td>\n<td>2</td>\n<td>Your stones have a 30-ft range increment, and a miss by 4 or less lands in the target square anyway</td>\n</tr>\n<tr>\n<td>Careful break</td>\n<td>2</td>\n<td>Allies you choose are not affected by your breaking-staves</td>\n</tr>\n<tr>\n<td>Stave-belt</td>\n<td>2</td>\n<td>You can hold 2 more charged staves and stones</td>\n</tr>\n<tr>\n<td>Bug-hunter</td>\n<td>4</td>\n<td>Once per day, choose the Bug from the table, or turn a Crash into a Bug</td>\n</tr>\n<tr>\n<td>Rune-eye</td>\n<td>4</td>\n<td>Read an enemy stave, stone or tablet within 30 ft as a free action</td>\n</tr>\n<tr>\n<td>Trap-wright</td>\n<td>4</td>\n<td>Build a runic trap from a stave in 10 minutes; its DC is +2</td>\n</tr>\n<tr>\n<td>Wide burst</td>\n<td>6</td>\n<td>Area spells from your stones and staves gain +5 ft of radius</td>\n</tr>\n<tr>\n<td>Cheap tablets</td>\n<td>6</td>\n<td>Rune-tablets cost half as much</td>\n</tr>\n<tr>\n<td>Ward-breaker</td>\n<td>8</td>\n<td>Thrown at a creature, a stone also darkens one stave it carries unless it wins a caster-level check (d20 + its CL vs 11 + your CL)</td>\n</tr>\n<tr>\n<td>Field forge</td>\n<td>8</td>\n<td>You craft items and tablets in half the time</td>\n</tr>\n<tr>\n<td>Twin firing</td>\n<td>12</td>\n<td>Once per day, a stone or stave you made takes effect twice</td>\n</tr>\n</tbody>\n</table>"
   },
   "subType": "base",
+  "tag": "runeCarver",
   "hd": 6,
+  "hp": 6,
   "bab": "low",
+  "level": 1,
   "skillsPerLevel": 4,
   "savingThrows": {
    "fort": {
@@ -23,14 +26,95 @@
     "value": "high"
    }
   },
-  "level": 1
+  "classSkills": [
+   "craft",
+   "linguistics",
+   "loreDead",
+   "loreGods",
+   "loreLaw",
+   "loreNature",
+   "loreRealms",
+   "loreSagas",
+   "perception",
+   "profession",
+   "runelore",
+   "thievery"
+  ],
+  "weaponProf": [
+   "simple",
+   "Hand axe",
+   "Seax"
+  ],
+  "armorProf": [
+   "lgt"
+  ],
+  "wealth": "2d6 * 10",
+  "links": {
+   "supplements": [
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.JYncFLviXWPWWyAK",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.lPAzLq54fYf7tg6R",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.cBdivYv7saEAHPnW",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.oHCy4eVJeERy23bk",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.BbyX4WrjA12oKci7",
+     "level": 1
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.vvZ7HL6s6BDdbhJN",
+     "level": 2
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.tiTyfYBeW2qpj3wo",
+     "level": 3
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.8ByJblJ1qxVLBwjl",
+     "level": 3
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.cFoPIZsdoSjKvpe7",
+     "level": 5
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.Cowa5VCMzLcf76D1",
+     "level": 9
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.DsjUU4iYMUfp9qaj",
+     "level": 10
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-class-features.Item.70xqe0uDnacfLcsX",
+     "level": 20
+    }
+   ]
+  },
+  "casting": {
+   "type": "prepared",
+   "progression": "high",
+   "ability": "int",
+   "spells": "psychic",
+   "cantrips": true
+  }
  },
  "folder": null,
  "sort": 4000,
  "effects": [],
  "flags": {
   "agents-of-dawn": {
-   "aodClass": "rune-carver"
+   "aodClass": "runeCarver"
   }
  },
  "_stats": {

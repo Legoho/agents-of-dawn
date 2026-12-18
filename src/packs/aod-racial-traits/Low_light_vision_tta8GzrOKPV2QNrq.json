@@ -1,0 +1,27 @@
+{
+ "_id": "tta8GzrOKPV2QNrq",
+ "_key": "!items!tta8GzrOKPV2QNrq",
+ "name": "Low-light vision",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rime-born racial trait.</em></p><p>See twice as far in dim light</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "HusTX0Mf375emmUl",
+ "sort": 50,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "rime-born"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

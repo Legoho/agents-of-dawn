@@ -1,0 +1,32 @@
+{
+ "_id": "O1uiVZGBM0pSpQkV",
+ "_key": "!items!O1uiVZGBM0pSpQkV",
+ "name": "Boons, the Tree's canon and petition",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer class feature, 1st level.</em></p><p>You receive Boons at sunrise and prepare liturgies from Yggdrasil's canon (growth, beasts, weather, healing, travel, balance). Petitions are read through the Tree's bias: it restores balance, not comfort.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "nbkuJ8dMLEoqrJ7M",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

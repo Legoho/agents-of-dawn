@@ -1,0 +1,32 @@
+{
+ "_id": "sQopIDu0ymDrsroS",
+ "_key": "!items!sQopIDu0ymDrsroS",
+ "name": "Unbroken wall",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Shield-Maiden / Huskarl class feature, 20th level.</em></p><p>Once per round, shield block with no action and no Glory. A shield you carry splinters only if it takes damage after reaching 0 HP twice in one fight.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Shield-Maiden / Huskarl"
+   ]
+  }
+ },
+ "folder": "bnzcTJxqm1gQGAHA",
+ "sort": 80,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "shieldMaiden",
+   "level": 20
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

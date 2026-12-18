@@ -1,0 +1,32 @@
+{
+ "_id": "ukBHSEn4HnLshGsF",
+ "_key": "!items!ukBHSEn4HnLshGsF",
+ "name": "7",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer · Paths</em></p><p><strong>Root-keeper (druid): beasts and growing things:</strong> Root-grip: Cha times per day, as a swift action, entangle one creature on natural ground within 30 ft (Reflex negates)</p><p><strong>Well-seer (oracle): the Norns' threads:</strong> Norns' thread: once per day, ask whether an action will bring weal or woe in the next hour</p><p><strong>Way-walker (guide): the roads of the Nine Worlds:</strong> Branch-step: once per day, step from one tree to another you can see within 60 ft per level</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "dZXQtaVjt6seJwpX",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "option": "Paths"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

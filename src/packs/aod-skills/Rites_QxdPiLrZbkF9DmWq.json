@@ -1,0 +1,28 @@
+{
+ "_id": "QxdPiLrZbkF9DmWq",
+ "_key": "!items!QxdPiLrZbkF9DmWq",
+ "name": "Rites",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "rites",
+  "ability": "cha",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Cha</p><p><strong>Tradition:</strong> Divine</p><p><strong>Used for:</strong> Lead a sacrifice (blót), funeral or hallowing; identify a liturgy or relic and its god; read omens of a god's Favor; recognise a priest's priesthood by sign and word.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 26000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

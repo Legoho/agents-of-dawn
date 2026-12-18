@@ -1,0 +1,28 @@
+{
+ "_id": "oTmNWnRHBwRaQC74",
+ "_key": "!items!oTmNWnRHBwRaQC74",
+ "name": "Perform",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "perform",
+  "ability": "cha",
+  "acp": false,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Cha</p><p><strong>Used for:</strong> Recite skaldic verse, play the harp or lur, dance, tell a saga that people remember.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 10000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

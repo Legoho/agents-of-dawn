@@ -1,0 +1,28 @@
+{
+ "_id": "aI1KCdFm9sW3KBSK",
+ "_key": "!items!aI1KCdFm9sW3KBSK",
+ "name": "Vehicles",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "vehicles",
+  "ability": "dex",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Dex</p><p><strong>Used for:</strong> Drive cars, trucks and bikes; fly a small aircraft (DC +10); run powered boats.</p><p><strong>Where it meets magic:</strong> A rune-engine or nafn-ship (a Name-driven vessel) uses Vehicles to steer, not Seafaring.</p><p><em>Modern skill: needs kit and power.</em></p>"
+  }
+ },
+ "folder": null,
+ "sort": 32000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

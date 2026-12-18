@@ -1,0 +1,32 @@
+{
+ "_id": "WEiVqFYjl2CjY60F",
+ "_key": "!items!WEiVqFYjl2CjY60F",
+ "name": "Fast hands",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer · Trade-talents</em></p><p><strong>Min. level:</strong> 2</p><p><strong>Effect:</strong> Draw or stow an item as a swift action; +2 on Sleight of Hand</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "IrCGMDPqRZ7dSH1S",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "option": "Trade-talents"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

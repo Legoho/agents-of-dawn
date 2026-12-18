@@ -1,0 +1,32 @@
+{
+ "_id": "B8D0KguU6PCPjWGA",
+ "_key": "!items!B8D0KguU6PCPjWGA",
+ "name": "18",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Shield-Maiden / Huskarl · Callings</em></p><p><strong>Shield-maiden (skjaldmær): roams and strikes:</strong> Chooser of the slain: a critical hit on a dangerous foe also earns +1 Glory and leaves the foe shaken</p><p><strong>Huskarl: sworn to guard one person:</strong> Last to fall: once per fight, when your ward would drop, you take the blow instead</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Shield-Maiden / Huskarl"
+   ]
+  }
+ },
+ "folder": "Mq9lXN2Fj0LiWQNS",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "shieldMaiden",
+   "option": "Callings"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

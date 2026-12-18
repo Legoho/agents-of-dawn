@@ -1,0 +1,27 @@
+{
+ "_id": "QmcRhUbZCq63QaSB",
+ "_key": "!items!QmcRhUbZCq63QaSB",
+ "name": "Low-light vision",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Aesterlar racial trait.</em></p><p>See twice as far in dim light</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "Iclqo77IIXanZHAs",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "aesterlar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

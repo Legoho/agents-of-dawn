@@ -1,0 +1,32 @@
+{
+ "_id": "icIQlcivPvdmLU62",
+ "_key": "!items!icIQlcivPvdmLU62",
+ "name": "Great-Name Forms",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker class feature, 3rd level.</em></p><p>At 3rd level and every odd level after, learn one extra Form from an affinity Name, of the highest tier you can cast (tier 1 at 3rd, up to tier 9 at 19th).</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "9DwrhaItxVj5OQOG",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "level": 3
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

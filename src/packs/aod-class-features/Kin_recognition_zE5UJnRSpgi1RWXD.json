@@ -1,0 +1,32 @@
+{
+ "_id": "zE5UJnRSpgi1RWXD",
+ "_key": "!items!zE5UJnRSpgi1RWXD",
+ "name": "Kin-recognition",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker class feature, 10th level.</em></p><p>Creatures of your Great Name recognise what you carry. You gain +4 on Diplomacy and Intimidate with them, and a Listener Surge from your Great Name's kind starts out curious, not hostile.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "9DwrhaItxVj5OQOG",
+ "sort": 60,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "level": 10
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

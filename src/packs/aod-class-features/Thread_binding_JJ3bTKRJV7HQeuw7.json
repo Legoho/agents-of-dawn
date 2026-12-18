@@ -1,0 +1,32 @@
+{
+ "_id": "JJ3bTKRJV7HQeuw7",
+ "_key": "!items!JJ3bTKRJV7HQeuw7",
+ "name": "Thread-binding",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Seiðr-seer · Seer's arcana</em></p><p><strong>Min. level:</strong> 9</p><p><strong>Effect:</strong> A creature you hit cannot teleport or use Shadow-road for 1 round</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Seiðr-seer"
+   ]
+  }
+ },
+ "folder": "Bgx6J4wEuiMG8CFK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "seidrSeer",
+   "option": "Seer's arcana"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

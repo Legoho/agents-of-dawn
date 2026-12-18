@@ -1,0 +1,27 @@
+{
+ "_id": "BWVWXFgnu066XGur",
+ "_key": "!items!BWVWXFgnu066XGur",
+ "name": "Unseen hands",
+ "type": "feat",
+ "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Nissar racial trait · gift.</em></p><p>At will: move one unattended object of up to 5 lb. within 30 ft. (tier 0)</p>"
+  },
+  "subType": "racial",
+  "abilityType": "su"
+ },
+ "folder": "CHxGLkAmIOsKskfK",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "nissar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

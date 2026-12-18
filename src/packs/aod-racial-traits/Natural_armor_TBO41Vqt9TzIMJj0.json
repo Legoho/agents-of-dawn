@@ -1,0 +1,27 @@
+{
+ "_id": "TBO41Vqt9TzIMJj0",
+ "_key": "!items!TBO41Vqt9TzIMJj0",
+ "name": "Natural armor",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Hálftröll racial trait.</em></p><p>+1 natural armour bonus to AC</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "EZ90UyRCDnb0v7q8",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "halftroll"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

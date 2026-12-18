@@ -1,0 +1,27 @@
+{
+ "_id": "rJh7cTE9DzJsFD4B",
+ "_key": "!items!rJh7cTE9DzJsFD4B",
+ "name": "Energy resistance",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Múspell-born racial trait.</em></p><p>Fire 5</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "Xyw6MeHUZcMbdmNQ",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "muspell-born"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

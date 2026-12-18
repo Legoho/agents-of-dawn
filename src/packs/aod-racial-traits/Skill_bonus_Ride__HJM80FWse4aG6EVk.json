@@ -1,0 +1,27 @@
+{
+ "_id": "HJM80FWse4aG6EVk",
+ "_key": "!items!HJM80FWse4aG6EVk",
+ "name": "Skill bonus (Ride)",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Múspell-born racial trait.</em></p><p>+2 Ride: Múspell's sons rode to the last battle</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "Xyw6MeHUZcMbdmNQ",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "muspell-born"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

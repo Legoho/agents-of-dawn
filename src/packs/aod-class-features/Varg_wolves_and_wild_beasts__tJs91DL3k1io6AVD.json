@@ -1,0 +1,32 @@
+{
+ "_id": "tJs91DL3k1io6AVD",
+ "_key": "!items!tJs91DL3k1io6AVD",
+ "name": "Varg (wolves and wild beasts)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker · Great Names</em></p><p><strong>Affinity Names:</strong> Beast, Growth</p><p><strong>Speciality:</strong> Calling and shaping beasts</p><p><strong>Affinity bonus:</strong> Creatures you summon last twice as long and gain +2 Str and Con</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "YdWRa46GcGFHBLZK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "option": "Great Names"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

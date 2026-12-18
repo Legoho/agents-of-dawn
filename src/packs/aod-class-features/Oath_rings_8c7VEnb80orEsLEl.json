@@ -1,0 +1,32 @@
+{
+ "_id": "8c7VEnb80orEsLEl",
+ "_key": "!items!8c7VEnb80orEsLEl",
+ "name": "Oath-rings",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Oathsworn class feature, 7th level.</em></p><p>You can swear an oath onto an arm-ring for one named ally or yourself, at 100 gp × your level. The ring grants one narrow benefit tied to that oath, chosen when it is made: +2 on attacks against one named foe, +2 AC while guarding one named person, or +4 on saves against one named kind of creature. It works only while its bearer keeps the oath. If they break it, the ring cracks and you both lose 1 Favor. You can have as many oath-rings sworn at once as your Cha mod (minimum 1).</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Oathsworn"
+   ]
+  }
+ },
+ "folder": "X8KV9BnGdv93yPEq",
+ "sort": 100,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "oathsworn",
+   "level": 7
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

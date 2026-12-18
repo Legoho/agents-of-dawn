@@ -1,0 +1,32 @@
+{
+ "_id": "OOYofRxlJsVXYbqo",
+ "_key": "!items!OOYofRxlJsVXYbqo",
+ "name": "Seiðr-pool",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Seiðr-seer class feature, 1st level.</em></p><p>A pool of 1/2 level (minimum 1) + Wis mod points, refilled by a night's rest. As a swift action, spend 1 to give your weapon +1 to attack and damage for 1 minute (+2 at 5th, +3 at 9th, +4 at 13th, +5 at 17th).</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Seiðr-seer"
+   ]
+  }
+ },
+ "folder": "xj9IgGTdFGxhJuNX",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "seidrSeer",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

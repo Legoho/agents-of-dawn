@@ -1,0 +1,27 @@
+{
+ "_id": "Jdrct0vg2byvUnBP",
+ "_key": "!items!Jdrct0vg2byvUnBP",
+ "name": "Darkvision",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Dökkálfar racial trait.</em></p><p>60 ft.</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "zWMxk2XbEFGB1Zhe",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "dokkalfar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

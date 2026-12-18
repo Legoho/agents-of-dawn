@@ -1,0 +1,27 @@
+{
+ "_id": "e7i6NckoikcDpV8Y",
+ "_key": "!items!e7i6NckoikcDpV8Y",
+ "name": "Stability",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Jötunborn racial trait.</em></p><p>+4 CMD vs bull rush and trip while standing on the ground</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "KOXVMs8HqWm68AuN",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "jotunborn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

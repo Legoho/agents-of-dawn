@@ -1,0 +1,27 @@
+{
+ "_id": "J0XYSBZDgkwFnbsH",
+ "_key": "!items!J0XYSBZDgkwFnbsH",
+ "name": "Light sensitivity",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Hálftröll racial trait.</em></p><p>Dazzled in bright sunlight</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "EZ90UyRCDnb0v7q8",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "halftroll"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

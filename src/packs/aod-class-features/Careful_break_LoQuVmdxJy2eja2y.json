@@ -1,0 +1,32 @@
+{
+ "_id": "LoQuVmdxJy2eja2y",
+ "_key": "!items!LoQuVmdxJy2eja2y",
+ "name": "Careful break",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune Carver · Rune-secrets</em></p><p><strong>Min. level:</strong> 2</p><p><strong>Effect:</strong> Allies you choose are not affected by your breaking-staves</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune Carver"
+   ]
+  }
+ },
+ "folder": "Sm7FimK7hIKgIgfy",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeCarver",
+   "option": "Rune-secrets"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

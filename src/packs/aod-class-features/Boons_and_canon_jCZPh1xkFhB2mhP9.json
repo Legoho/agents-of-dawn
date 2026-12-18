@@ -1,0 +1,32 @@
+{
+ "_id": "jCZPh1xkFhB2mhP9",
+ "_key": "!items!jCZPh1xkFhB2mhP9",
+ "name": "Boons and canon",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Oathsworn class feature, 4th level.</em></p><p>You receive Boons at sunrise and prepare liturgies from your god's canon. You may petition, but at −4.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Oathsworn"
+   ]
+  }
+ },
+ "folder": "X8KV9BnGdv93yPEq",
+ "sort": 70,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "oathsworn",
+   "level": 4
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

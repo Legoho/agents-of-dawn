@@ -1,0 +1,16 @@
+{
+ "_id": "9Jzf4BwCDFjTdnHQ",
+ "_key": "!folders!9Jzf4BwCDFjTdnHQ",
+ "name": "Rune Carver",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 4,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

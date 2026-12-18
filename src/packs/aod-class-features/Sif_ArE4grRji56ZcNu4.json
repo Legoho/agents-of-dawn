@@ -1,0 +1,32 @@
+{
+ "_id": "ArE4grRji56ZcNu4",
+ "_key": "!items!ArE4grRji56ZcNu4",
+ "name": "Sif",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja · The gods for Goðar and Oathsworn</em></p><p><strong>Tenets:</strong> Tend the land; share the harvest; honour work</p><p><strong>Weapon:</strong> Sickle</p><p><strong>Hallowing:</strong> Mend; the burst is difficult terrain for foes for 1 round</p><p><strong>Patron gift:</strong> Once per day, create food for 10 people</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "9TDj0SIXktuoExYQ",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "option": "The gods for Goðar and Oathsworn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

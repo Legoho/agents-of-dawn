@@ -1,0 +1,27 @@
+{
+ "_id": "dWZcOSwSsZoxpGrZ",
+ "_key": "!items!dWZcOSwSsZoxpGrZ",
+ "name": "Skill bonus (Perception)",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Ljósálfar racial trait.</em></p><p>+2 Perception</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "0EO7TxaZU7UqHrW8",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "ljosalfar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

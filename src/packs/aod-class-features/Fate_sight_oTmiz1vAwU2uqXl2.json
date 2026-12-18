@@ -1,0 +1,32 @@
+{
+ "_id": "oTmiz1vAwU2uqXl2",
+ "_key": "!items!oTmiz1vAwU2uqXl2",
+ "name": "Fate-sight",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Seiðr-seer class feature, 10th level.</em></p><p>Once per day, ask whether a plan will bring weal, woe, both or neither in the next hour; the GM answers truthfully.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Seiðr-seer"
+   ]
+  }
+ },
+ "folder": "xj9IgGTdFGxhJuNX",
+ "sort": 90,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "seidrSeer",
+   "level": 10
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "ulDHy1isSXY810Hq",
+ "_key": "!items!ulDHy1isSXY810Hq",
+ "name": "Weapon familiarity",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Einherjar racial trait.</em></p><p>Proficient with spears and axes</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "cP3GPiz0p75ygOB6",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "einherjar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

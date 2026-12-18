@@ -1,0 +1,32 @@
+{
+ "_id": "g0R1ogn4rGFMvskg",
+ "_key": "!items!g0R1ogn4rGFMvskg",
+ "name": "Frigg",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja · The gods for Goðar and Oathsworn</em></p><p><strong>Tenets:</strong> Guard the household; keep counsel; think ahead</p><p><strong>Weapon:</strong> Seax</p><p><strong>Hallowing:</strong> Mend; allies +1 AC until your next turn</p><p><strong>Patron gift:</strong> You always act in a surprise round</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "9TDj0SIXktuoExYQ",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "option": "The gods for Goðar and Oathsworn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

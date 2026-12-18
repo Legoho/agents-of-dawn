@@ -1,0 +1,32 @@
+{
+ "_id": "0mFqRwDqi2yuFepM",
+ "_key": "!items!0mFqRwDqi2yuFepM",
+ "name": "Othala (home)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior · Skin-runes</em></p><p><strong>Effect:</strong> +4 on saves against fear; adjacent allies gain +1</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "AAO1B96F0LWhmBkU",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "option": "Skin-runes"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

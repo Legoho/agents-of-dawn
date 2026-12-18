@@ -1,0 +1,27 @@
+{
+ "_id": "DJevPlOaagmAMiQl",
+ "_key": "!items!DJevPlOaagmAMiQl",
+ "name": "Hearth-watch",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Nissar racial trait.</em></p><p>+2 Perception inside a home or farm you have lived in for a week</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "CHxGLkAmIOsKskfK",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "nissar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

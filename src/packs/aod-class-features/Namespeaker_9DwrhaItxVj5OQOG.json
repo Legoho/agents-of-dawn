@@ -1,0 +1,16 @@
+{
+ "_id": "9DwrhaItxVj5OQOG",
+ "_key": "!folders!9DwrhaItxVj5OQOG",
+ "name": "Namespeaker",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 2,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

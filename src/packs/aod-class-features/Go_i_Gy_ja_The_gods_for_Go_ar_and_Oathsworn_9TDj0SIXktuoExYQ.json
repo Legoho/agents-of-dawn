@@ -1,0 +1,16 @@
+{
+ "_id": "9TDj0SIXktuoExYQ",
+ "_key": "!folders!9TDj0SIXktuoExYQ",
+ "name": "Goði / Gyðja — The gods for Goðar and Oathsworn",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 150,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

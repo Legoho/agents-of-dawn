@@ -8,7 +8,67 @@
   "description": {
    "value": "<p><em>15 race points, advanced.</em></p><p>Einherjar are Valhalla's chosen dead, returned to Midgard after they fought at Ragnarök. They are the one advanced race here and need GM approval. In Valhalla they fought each day, fell, and rose again to feast each evening; something of that still holds them. They earn Glory more easily than anyone, and the Asgardian Council claims them as its own.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Outsider (native); darkvision 60 ft. included</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Flexible: +2 Str, +2 Con</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Fall and rise (ferocity)</td>\n<td>Stay conscious and keep acting below 0 hp; staggered, and lose 1 hp each round you act</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Fearless</td>\n<td>+2 saves vs fear</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Weapon familiarity</td>\n<td>Proficient with spears and axes</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Hall-won <em>(adapted)</em></td>\n<td>Start each day with 1 Glory instead of 0</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>15</strong></td>\n</tr>\n</tbody>\n</table>\n<p>To use them as a standard race, drop Fall and rise and Hall-won (9 RP).</p>\n<p><strong>Favored class:</strong> Oathsworn. Alternate reward: +1/2 on Intimidate checks per level.</p>"
   },
-  "size": "med"
+  "creatureTypes": [
+   "outsider"
+  ],
+  "creatureSubtypes": [
+   "native"
+  ],
+  "size": "med",
+  "speeds": {
+   "land": 30
+  },
+  "changes": {
+   "63vkkiit": {
+    "_id": "63vkkiit",
+    "formula": "2",
+    "target": "str",
+    "type": "racial"
+   },
+   "acqewu41": {
+    "_id": "acqewu41",
+    "formula": "2",
+    "target": "con",
+    "type": "racial"
+   },
+   "wvvn6frw": {
+    "_id": "wvvn6frw",
+    "formula": "60",
+    "target": "sensedv",
+    "type": "untyped",
+    "operator": "set"
+   }
+  },
+  "changeFlags": [],
+  "contextNotes": {
+   "963n2tQIDHj3hmma": {
+    "target": "allSavingThrows",
+    "text": "+[[2]] Racial vs fear"
+   }
+  },
+  "languages": [
+   "Norse"
+  ],
+  "links": {
+   "supplements": [
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.2ntrZioeChimrP7P"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.E6apUS4wRZbDNcS7"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.ulDHy1isSXY810Hq"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.A6m6Y5CDQySJblSU"
+    }
+   ]
+  },
+  "weaponProf": [
+   "Spears",
+   "Axes"
+  ]
  },
  "folder": null,
  "sort": 11000,

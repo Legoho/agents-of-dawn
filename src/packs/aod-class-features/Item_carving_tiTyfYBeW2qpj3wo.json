@@ -1,0 +1,32 @@
+{
+ "_id": "tiTyfYBeW2qpj3wo",
+ "_key": "!items!tiTyfYBeW2qpj3wo",
+ "name": "Item-carving",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune Carver class feature, 3rd level.</em></p><p>You can make permanent runic items, and only runic ones: weapons, armour, rings and tools with a rune program carved into them, at 25% of the item's price instead of the usual 50%. Any magic item you take part in making, including a joint work with another tradition, costs 25% too. Like staves, your items do exactly what their runes say, work for anyone who holds them, and can be read and patched by other runecasters.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune Carver"
+   ]
+  }
+ },
+ "folder": "9Jzf4BwCDFjTdnHQ",
+ "sort": 60,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeCarver",
+   "level": 3
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

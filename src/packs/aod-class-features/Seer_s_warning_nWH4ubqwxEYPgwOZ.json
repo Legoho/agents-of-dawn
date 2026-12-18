@@ -1,0 +1,32 @@
+{
+ "_id": "nWH4ubqwxEYPgwOZ",
+ "_key": "!items!nWH4ubqwxEYPgwOZ",
+ "name": "Seer's warning",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Seiðr-seer · Seer's arcana</em></p><p><strong>Min. level:</strong> 3</p><p><strong>Effect:</strong> Allies within 30 ft cannot be surprised while you are conscious</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Seiðr-seer"
+   ]
+  }
+ },
+ "folder": "Bgx6J4wEuiMG8CFK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "seidrSeer",
+   "option": "Seer's arcana"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

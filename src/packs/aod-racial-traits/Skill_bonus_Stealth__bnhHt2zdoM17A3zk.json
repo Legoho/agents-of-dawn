@@ -1,0 +1,27 @@
+{
+ "_id": "bnhHt2zdoM17A3zk",
+ "_key": "!items!bnhHt2zdoM17A3zk",
+ "name": "Skill bonus (Stealth)",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Huldufólk racial trait.</em></p><p>+2 Stealth</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "dmsuRwhtHKQAGP5G",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "huldufolk"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

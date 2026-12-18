@@ -1,0 +1,32 @@
+{
+ "_id": "zyeLwxsGadTsDZ8p",
+ "_key": "!items!zyeLwxsGadTsDZ8p",
+ "name": "Jack of all trades",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Wanderer · Trade-talents</em></p><p><strong>Min. level:</strong> 10</p><p><strong>Effect:</strong> Take 10 on any skill check, even under pressure</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Wanderer"
+   ]
+  }
+ },
+ "folder": "IrCGMDPqRZ7dSH1S",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "wanderer",
+   "option": "Trade-talents"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

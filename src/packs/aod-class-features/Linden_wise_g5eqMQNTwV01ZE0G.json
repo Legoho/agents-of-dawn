@@ -1,0 +1,32 @@
+{
+ "_id": "g5eqMQNTwV01ZE0G",
+ "_key": "!items!g5eqMQNTwV01ZE0G",
+ "name": "Linden-wise",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Shield-Maiden / Huskarl class feature, 4th level.</em></p><p>Shields you carry gain +1 hardness and +1 Block per step (+1 at 4th up to +4 at 16th).</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Shield-Maiden / Huskarl"
+   ]
+  }
+ },
+ "folder": "bnzcTJxqm1gQGAHA",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "shieldMaiden",
+   "level": 4
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

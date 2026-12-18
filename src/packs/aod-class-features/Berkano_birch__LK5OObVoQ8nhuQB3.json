@@ -1,0 +1,32 @@
+{
+ "_id": "LK5OObVoQ8nhuQB3",
+ "_key": "!items!LK5OObVoQ8nhuQB3",
+ "name": "Berkano (birch)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune-Warrior · Edge-runes</em></p><p><strong>Item:</strong> Armour</p><p><strong>Cost:</strong> 1</p><p><strong>Effect:</strong> Once per fight, when you first drop below half HP, heal your level</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune-Warrior"
+   ]
+  }
+ },
+ "folder": "rYtVS5C5hTewLGU4",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeWarrior",
+   "option": "Edge-runes"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

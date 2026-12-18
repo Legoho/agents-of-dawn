@@ -1,0 +1,27 @@
+{
+ "_id": "k3a8mbyQoZQNLoy5",
+ "_key": "!items!k3a8mbyQoZQNLoy5",
+ "name": "Trollskap",
+ "type": "feat",
+ "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Hálftröll racial trait · gift.</em></p><p>1/day: one creature within 30 ft. is shaken for 1 round per level (Will negates; tier 1; needs a voice)</p>"
+  },
+  "subType": "racial",
+  "abilityType": "su"
+ },
+ "folder": "EZ90UyRCDnb0v7q8",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "halftroll"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

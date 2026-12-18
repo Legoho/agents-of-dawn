@@ -1,0 +1,32 @@
+{
+ "_id": "i5fmXTUra110djgY",
+ "_key": "!items!i5fmXTUra110djgY",
+ "name": "12",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Shield-Maiden / Huskarl · Callings</em></p><p><strong>Shield-maiden (skjaldmær): roams and strikes:</strong> Valkyrie's leap: once per round, step 10 ft to shield block for an ally within reach of that step</p><p><strong>Huskarl: sworn to guard one person:</strong> Hold the hall: you cannot be moved against your will while you stand beside your ward</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Shield-Maiden / Huskarl"
+   ]
+  }
+ },
+ "folder": "Mq9lXN2Fj0LiWQNS",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "shieldMaiden",
+   "option": "Callings"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

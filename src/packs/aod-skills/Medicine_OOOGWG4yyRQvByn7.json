@@ -1,0 +1,28 @@
+{
+ "_id": "OOOGWG4yyRQvByn7",
+ "_key": "!items!OOOGWG4yyRQvByn7",
+ "name": "Medicine",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "medicine",
+  "ability": "wis",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Wis</p><p><strong>Used for:</strong> Diagnose, operate, prescribe, treat infection and shock. Better than Healing with the right kit; worse without it.</p><p><strong>Where it meets magic:</strong> Can lower Strain fever like Healing and also treats a Wound in one day instead of a week. Cannot cure Strain.</p><p><em>Modern skill: needs kit and power.</em></p>"
+  }
+ },
+ "folder": null,
+ "sort": 31000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

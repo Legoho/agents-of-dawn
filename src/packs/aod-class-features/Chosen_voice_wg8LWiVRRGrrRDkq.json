@@ -1,0 +1,32 @@
+{
+ "_id": "wg8LWiVRRGrrRDkq",
+ "_key": "!items!wg8LWiVRRGrrRDkq",
+ "name": "Chosen voice",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja class feature, 20th level.</em></p><p>Your Favor can rise to +7. Once per day, a petition that would be Interpreted is Granted instead.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "lgbtJZ257HM0YU0b",
+ "sort": 130,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "level": 20
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

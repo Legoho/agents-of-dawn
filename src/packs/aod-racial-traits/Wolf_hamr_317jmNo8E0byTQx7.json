@@ -1,0 +1,27 @@
+{
+ "_id": "317jmNo8E0byTQx7",
+ "_key": "!items!317jmNo8E0byTQx7",
+ "name": "Wolf-hamr",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Ylfingar racial trait.</em></p><p>1/day, standard action, up to 1 minute per level: bite 1d6, +2 Survival to track by scent. You can't speak words, so no Name or divine casting</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "quo1floLUNhfAaPg",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "ylfingar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

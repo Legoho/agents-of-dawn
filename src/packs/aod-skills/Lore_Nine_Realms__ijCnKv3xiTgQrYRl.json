@@ -1,0 +1,28 @@
+{
+ "_id": "ijCnKv3xiTgQrYRl",
+ "_key": "!items!ijCnKv3xiTgQrYRl",
+ "name": "Lore (Nine Realms)",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "loreRealms",
+  "ability": "int",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Covers:</strong> Yggdrasil's roots and branches, the realms and the roads between them, Bifröst's ruin; identify outsiders, elementals and creatures of Muspelheim and Niflheim.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 17000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

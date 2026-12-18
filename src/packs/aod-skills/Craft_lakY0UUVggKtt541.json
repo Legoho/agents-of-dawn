@@ -1,0 +1,29 @@
+{
+ "_id": "lakY0UUVggKtt541",
+ "_key": "!items!lakY0UUVggKtt541",
+ "name": "Craft",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "craft",
+  "ability": "int",
+  "acp": false,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": ""
+  },
+  "subskills": true
+ },
+ "folder": null,
+ "sort": 22000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

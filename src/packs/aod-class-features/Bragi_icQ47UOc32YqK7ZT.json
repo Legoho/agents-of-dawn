@@ -1,0 +1,32 @@
+{
+ "_id": "icQ47UOc32YqK7ZT",
+ "_key": "!items!icQ47UOc32YqK7ZT",
+ "name": "Bragi",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja · The gods for Goðar and Oathsworn</em></p><p><strong>Tenets:</strong> Remember the deeds; speak well; honour the skalds</p><p><strong>Weapon:</strong> Sword</p><p><strong>Hallowing:</strong> Mend; one ally in the burst gains 1 Glory (once per fight)</p><p><strong>Patron gift:</strong> +2 on Perform and Diplomacy; boasts sworn by Bragi grant +1 extra Glory</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "9TDj0SIXktuoExYQ",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "option": "The gods for Goðar and Oathsworn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

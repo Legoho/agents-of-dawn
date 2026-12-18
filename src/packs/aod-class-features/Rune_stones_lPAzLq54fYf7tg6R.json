@@ -1,0 +1,32 @@
+{
+ "_id": "lPAzLq54fYf7tg6R",
+ "_key": "!items!lPAzLq54fYf7tg6R",
+ "name": "Rune-stones",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune Carver class feature, 1st level.</em></p><p>Throwing a stone is a standard action: a ranged attack against AC 5 to hit a square, or against touch AC to hit a creature (20-ft range increment). The spell takes effect where it lands, centred on that square or creature. On a miss, the stone lands 1 square away per range increment, in a direction the GM rolls on a d8.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune Carver"
+   ]
+  }
+ },
+ "folder": "9Jzf4BwCDFjTdnHQ",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeCarver",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

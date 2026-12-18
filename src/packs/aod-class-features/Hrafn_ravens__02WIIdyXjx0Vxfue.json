@@ -1,0 +1,32 @@
+{
+ "_id": "02WIIdyXjx0Vxfue",
+ "_key": "!items!02WIIdyXjx0Vxfue",
+ "name": "Hrafn (ravens)",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker · Great Names</em></p><p><strong>Affinity Names:</strong> Wind, Mind, Shadow</p><p><strong>Speciality:</strong> Sight, secrets and distance</p><p><strong>Affinity bonus:</strong> Effects that reveal, scry or carry words cost 1 less Strain (minimum 0)</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "YdWRa46GcGFHBLZK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "option": "Great Names"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

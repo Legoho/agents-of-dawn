@@ -1,0 +1,27 @@
+{
+ "_id": "llwnjWemyQMAIhJ2",
+ "_key": "!items!llwnjWemyQMAIhJ2",
+ "name": "Darkvision",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Hel-touched racial trait.</em></p><p>60 ft.</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "ajfQ2gQdgqgtdEJI",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "hel-touched"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "kPI61XPYlUhEYTed",
+ "_key": "!items!kPI61XPYlUhEYTed",
+ "name": "Hel",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja · The gods for Goðar and Oathsworn</em></p><p><strong>Tenets:</strong> All things end; honour the dishonoured dead; take no bribe from death</p><p><strong>Weapon:</strong> Seax</p><p><strong>Hallowing:</strong> Smite (Will half) the living, or heal undead; dying creatures in the burst make a Fort save or die</p><p><strong>Patron gift:</strong> Once per day, ask a corpse dead less than a day one question</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "9TDj0SIXktuoExYQ",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "option": "The gods for Goðar and Oathsworn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

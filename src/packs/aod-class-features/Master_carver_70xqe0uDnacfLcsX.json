@@ -1,0 +1,32 @@
+{
+ "_id": "70xqe0uDnacfLcsX",
+ "_key": "!items!70xqe0uDnacfLcsX",
+ "name": "Master carver",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rune Carver class feature, 20th level.</em></p><p>Once per day, carve a stone or stave of tier 5 or lower in the field as a single full-round action, with no Inscription check.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Rune Carver"
+   ]
+  }
+ },
+ "folder": "9Jzf4BwCDFjTdnHQ",
+ "sort": 110,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "runeCarver",
+   "level": 20
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

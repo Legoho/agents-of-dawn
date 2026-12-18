@@ -1,0 +1,16 @@
+{
+ "_id": "bnzcTJxqm1gQGAHA",
+ "_key": "!folders!bnzcTJxqm1gQGAHA",
+ "name": "Shield-Maiden / Huskarl",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 7,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

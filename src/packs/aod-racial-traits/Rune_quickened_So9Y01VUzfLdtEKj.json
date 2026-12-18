@@ -1,0 +1,27 @@
+{
+ "_id": "So9Y01VUzfLdtEKj",
+ "_key": "!items!So9Y01VUzfLdtEKj",
+ "name": "Rune-quickened",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Dwarf-wrought racial trait.</em></p><p>+2 saves vs runic spells; runic magic that mends objects also heals you</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "BXA2U4rKBusTBD8Q",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "dwarf-wrought"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

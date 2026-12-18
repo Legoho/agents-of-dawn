@@ -246,3 +246,15 @@ export const DEGREES = {
   check: ["Critical failure", "Failure", "Success", "Critical success"],
   attack: ["Bad miss", "Miss", "Hit", "Critical hit"],
 };
+
+/* ------------------------------------------------------------------ PF1e registrations */
+// Languages and creature subtypes used by the Agents of Dawn races, added to PF1e's lists at start-up.
+export const PF1_LANGUAGES = {
+  Norse: "Norse", "Dvergmál": "Dvergmál", "Álfamál": "Álfamál", "Jötunmál": "Jötunmál", "Vanamál": "Vanamál",
+  "Helmál": "Helmál", "Múspellsmál": "Múspellsmál", "Marmál": "Marmál", "Huldumál": "Huldumál",
+};
+export const PF1_SUBTYPES = {
+  "dvergr": "Dvergr", "álfr": "Álfr", "hel-touched": "Hel-touched", "draugr": "Draugr", "half-undead": "Half-undead",
+  "dwarf-wrought": "Dwarf-wrought", "half-construct": "Half-construct", "dragon-blooded": "Dragon-blooded",
+};
+export const SKILL_PACK = `${MODULE_ID}.aod-skills`;

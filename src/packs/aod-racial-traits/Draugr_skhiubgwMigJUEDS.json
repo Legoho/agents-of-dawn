@@ -1,0 +1,16 @@
+{
+ "_id": "skhiubgwMigJUEDS",
+ "_key": "!folders!skhiubgwMigJUEDS",
+ "name": "Draugr",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 15,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

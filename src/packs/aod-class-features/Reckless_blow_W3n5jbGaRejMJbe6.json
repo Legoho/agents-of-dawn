@@ -1,0 +1,32 @@
+{
+ "_id": "W3n5jbGaRejMJbe6",
+ "_key": "!items!W3n5jbGaRejMJbe6",
+ "name": "Reckless blow",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Berserker · Fury powers</em></p><p><strong>Min. level:</strong> 2</p><p><strong>Effect in the trance:</strong> Take −1 on an attack for +3 damage; −2 / +6 from 8th, −3 / +9 from 16th</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Berserker"
+   ]
+  }
+ },
+ "folder": "17TUGawaP1vReirt",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "berserker",
+   "option": "Fury powers"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

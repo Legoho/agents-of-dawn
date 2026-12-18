@@ -1,0 +1,27 @@
+{
+ "_id": "hyP6YRGxtaJ1EMRx",
+ "_key": "!items!hyP6YRGxtaJ1EMRx",
+ "name": "Light sensitivity",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Dökkálfar racial trait.</em></p><p>Dazzled in bright light</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "zWMxk2XbEFGB1Zhe",
+ "sort": 50,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "dokkalfar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

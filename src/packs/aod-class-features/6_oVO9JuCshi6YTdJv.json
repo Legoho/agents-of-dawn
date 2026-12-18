@@ -1,0 +1,32 @@
+{
+ "_id": "oVO9JuCshi6YTdJv",
+ "_key": "!items!oVO9JuCshi6YTdJv",
+ "name": "6",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Shield-Maiden / Huskarl · Callings</em></p><p><strong>Shield-maiden (skjaldmær): roams and strikes:</strong> Shield-dance: +2 AC against attacks of opportunity; move up to 10 ft and still raise your shield as a swift action</p><p><strong>Huskarl: sworn to guard one person:</strong> Hearth-guard: anyone who attacks your ward provokes an attack of opportunity from you</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Shield-Maiden / Huskarl"
+   ]
+  }
+ },
+ "folder": "Mq9lXN2Fj0LiWQNS",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "shieldMaiden",
+   "option": "Callings"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

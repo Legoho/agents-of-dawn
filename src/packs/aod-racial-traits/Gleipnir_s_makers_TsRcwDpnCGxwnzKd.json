@@ -1,0 +1,27 @@
+{
+ "_id": "TsRcwDpnCGxwnzKd",
+ "_key": "!items!TsRcwDpnCGxwnzKd",
+ "name": "Gleipnir's makers",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Dvergar racial trait.</em></p><p>+2 CMB to bind or tie a creature; DCs to escape your bonds +2</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "5lFMLTmypgGvluNi",
+ "sort": 60,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "dvergar"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

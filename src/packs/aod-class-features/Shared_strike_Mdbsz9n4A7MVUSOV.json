@@ -1,0 +1,32 @@
+{
+ "_id": "Mdbsz9n4A7MVUSOV",
+ "_key": "!items!Mdbsz9n4A7MVUSOV",
+ "name": "Shared strike",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Oathsworn class feature, 11th level.</em></p><p>When you use oath-strike, allies within 10 ft gain its attack bonus against that foe.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Oathsworn"
+   ]
+  }
+ },
+ "folder": "X8KV9BnGdv93yPEq",
+ "sort": 120,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "oathsworn",
+   "level": 11
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "Hkq7wKxlxxPIYVse",
+ "_key": "!items!Hkq7wKxlxxPIYVse",
+ "name": "Sworn boasts",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Oathsworn class feature, 1st level.</em></p><p>Fulfilling a boast sworn by your god always grants +2 Glory and +1 Favor; breaking one costs all Glory and 1 Favor. You may also spend Favor as if it were Glory, one for one.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Oathsworn"
+   ]
+  }
+ },
+ "folder": "X8KV9BnGdv93yPEq",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "oathsworn",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

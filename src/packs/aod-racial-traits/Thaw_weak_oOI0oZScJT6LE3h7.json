@@ -1,0 +1,27 @@
+{
+ "_id": "oOI0oZScJT6LE3h7",
+ "_key": "!items!oOI0oZScJT6LE3h7",
+ "name": "Thaw-weak",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Rime-born racial trait.</em></p><p>–2 saves vs fire effects</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "HusTX0Mf375emmUl",
+ "sort": 60,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "rime-born"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

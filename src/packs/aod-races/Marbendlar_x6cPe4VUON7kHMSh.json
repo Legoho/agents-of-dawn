@@ -8,7 +8,72 @@
   "description": {
    "value": "<p><em>8 race points.</em></p><p>Marbendlar are sea-folk who breathe air and water alike and are said to glimpse fate. In Landnámabók a fisherman hauls up a marbendill who foretells where his son should settle. In Hálfs saga a captured merman laughs three times at what he can foresee. Many call themselves kin of Rán and Ægir, whose nine daughters are the waves.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (aquatic)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Con, +2 Wis, –2 Cha</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Marmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Swim</td>\n<td>Swim speed 30 ft.</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Amphibious</td>\n<td>Breathe air and water</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Energy resistance</td>\n<td>Cold 5 (the deep sea)</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Marbendill's laugh <em>(gift, adapted)</em></td>\n<td>1/day: learn whether a course of action brings weal, woe, both or neither within the hour (tier 2)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Low-light vision</td>\n<td>See twice as far in dim light</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>8</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Seiðr-seer. Alternate reward: +1/2 on Survival checks at sea per level.</p>"
   },
-  "size": "med"
+  "creatureTypes": [
+   "humanoid"
+  ],
+  "creatureSubtypes": [
+   "aquatic"
+  ],
+  "size": "med",
+  "speeds": {
+   "land": 30,
+   "swim": 30
+  },
+  "changes": {
+   "ijb7moho": {
+    "_id": "ijb7moho",
+    "formula": "2",
+    "target": "con",
+    "type": "racial"
+   },
+   "yhezxarv": {
+    "_id": "yhezxarv",
+    "formula": "2",
+    "target": "wis",
+    "type": "racial"
+   },
+   "xijubqvn": {
+    "_id": "xijubqvn",
+    "formula": "-2",
+    "target": "cha",
+    "type": "racial"
+   }
+  },
+  "changeFlags": [
+   "lowLightVision"
+  ],
+  "contextNotes": {},
+  "languages": [
+   "Norse",
+   "Marmál"
+  ],
+  "links": {
+   "supplements": [
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.EtL13zaw5DQTTtKm"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.Yott8ajJg7XGDKwJ"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.tvKeYgXqMxqtFk13"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.BG7qTIIcrqm9blHe"
+    },
+    {
+     "uuid": "Compendium.agents-of-dawn.aod-racial-traits.Item.lQGP34XoSZfsBnEj"
+    }
+   ]
+  },
+  "eres": [
+   {
+    "formula": "5",
+    "types": [
+     "cold"
+    ]
+   }
+  ]
  },
  "folder": null,
  "sort": 10000,

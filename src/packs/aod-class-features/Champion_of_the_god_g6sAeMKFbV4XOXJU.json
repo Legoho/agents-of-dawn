@@ -1,0 +1,32 @@
+{
+ "_id": "g6sAeMKFbV4XOXJU",
+ "_key": "!items!g6sAeMKFbV4XOXJU",
+ "name": "Champion of the god",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Oathsworn class feature, 20th level.</em></p><p>Oath-strike becomes unlimited. Once per day, when you fall, your god answers at once: you Stand fast with no Glory and heal 50 HP.</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Oathsworn"
+   ]
+  }
+ },
+ "folder": "X8KV9BnGdv93yPEq",
+ "sort": 150,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "oathsworn",
+   "level": 20
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

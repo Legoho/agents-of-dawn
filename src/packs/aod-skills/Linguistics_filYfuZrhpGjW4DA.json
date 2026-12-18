@@ -1,0 +1,28 @@
+{
+ "_id": "filYfuZrhpGjW4DA",
+ "_key": "!items!filYfuZrhpGjW4DA",
+ "name": "Linguistics",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "linguistics",
+  "ability": "int",
+  "acp": false,
+  "rt": true,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Int</p><p><strong>Flags:</strong> T</p><p><strong>Used for:</strong> Learn languages, read and forge written runes (the script, not rune magic), decipher kennings and old inscriptions.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 8000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

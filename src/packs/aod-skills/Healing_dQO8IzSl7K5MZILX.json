@@ -1,0 +1,28 @@
+{
+ "_id": "dQO8IzSl7K5MZILX",
+ "_key": "!items!dQO8IzSl7K5MZILX",
+ "name": "Healing",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "healing",
+  "ability": "wis",
+  "acp": false,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Wis</p><p><strong>Used for:</strong> Bind wounds, set bones, brew herbal remedies; treat a Wound from the Wounds table; ease the symptoms of Strain sickness (lowers its fever by one step for a night, never removes Strain).</p>"
+  }
+ },
+ "folder": null,
+ "sort": 6000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

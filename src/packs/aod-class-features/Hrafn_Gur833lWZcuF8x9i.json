@@ -1,0 +1,32 @@
+{
+ "_id": "Gur833lWZcuF8x9i",
+ "_key": "!items!Gur833lWZcuF8x9i",
+ "name": "Hrafn",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Namespeaker · Great Names</em></p><p><strong>1st:</strong> +2 Perception; all Knowledge skills are class skills</p><p><strong>3rd:</strong> Once per day, ask the GM one question about something you can see</p><p><strong>9th:</strong> See through a raven's eyes within 1 mile, 10 minutes per level per day</p><p><strong>15th:</strong> Learn a fragment of the true name of a creature you have fought: it takes −2 on saves against you</p><p><strong>20th:</strong> You cannot be surprised; see through illusions and invisibility at will</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Namespeaker"
+   ]
+  }
+ },
+ "folder": "YdWRa46GcGFHBLZK",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "namespeaker",
+   "option": "Great Names"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

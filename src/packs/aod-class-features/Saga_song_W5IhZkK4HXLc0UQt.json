@@ -1,0 +1,32 @@
+{
+ "_id": "W5IhZkK4HXLc0UQt",
+ "_key": "!items!W5IhZkK4HXLc0UQt",
+ "name": "Saga-song",
+ "type": "feat",
+ "img": "icons/sundries/books/book-red-exclamation.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Skald class feature, 1st level.</em></p><p>You can sing for 4 + Cha mod rounds per day, +2 per level after 1st. Starting a song is a standard action (a move action from 7th, a swift action from 13th); keeping it going is free. Allies within 60 ft who hear it benefit. Save DCs are 10 + 1/2 level + Cha mod. Songs:</p>\n<table>\n<thead>\n<tr>\n<th>Song</th>\n<th>Level</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Battle-chant</td>\n<td>1</td>\n<td>Allies gain +1 attack, damage and Will saves (+2 at 8th, +3 at 16th). From 3rd, allies under the chant also count as having one teamwork feat you have (two at 9th, three at 15th); changing the choice is a move action</td>\n</tr>\n<tr>\n<td>Song of the march</td>\n<td>4</td>\n<td>Out of combat, 1 round per hour: the warband marches 50% farther and is not fatigued by it</td>\n</tr>\n<tr>\n<td>Glory-giver</td>\n<td>5</td>\n<td>Spend 3 rounds of song: one ally gains 1 Glory (once per ally per fight)</td>\n</tr>\n<tr>\n<td>Shield-song</td>\n<td>6</td>\n<td>Allies in a shield wall gain +1 more AC and can lock shields as a free action</td>\n</tr>\n<tr>\n<td>Níð</td>\n<td>9</td>\n<td>One foe makes a Will save or is shaken while you sing and loses 1 Glory; frightened instead from 17th</td>\n</tr>\n<tr>\n<td>Valkyrie's verse</td>\n<td>10</td>\n<td>Allies under battle-chant can Stand fast once per fight with no Glory</td>\n</tr>\n<tr>\n<td>Dirge of the End</td>\n<td>14</td>\n<td>Foes within 30 ft take −2 on attacks and saves</td>\n</tr>\n</tbody>\n</table>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Skald"
+   ]
+  }
+ },
+ "folder": "eYvhbj51qLDoJnlw",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "skald",
+   "level": 1
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

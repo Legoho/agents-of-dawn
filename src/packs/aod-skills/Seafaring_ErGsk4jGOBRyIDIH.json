@@ -1,0 +1,28 @@
+{
+ "_id": "ErGsk4jGOBRyIDIH",
+ "_key": "!items!ErGsk4jGOBRyIDIH",
+ "name": "Seafaring",
+ "type": "skill",
+ "img": "icons/svg/light.svg",
+ "system": {
+  "identifier": "seafaring",
+  "ability": "wis",
+  "acp": false,
+  "rt": false,
+  "sets": [
+   "adventure"
+  ],
+  "description": {
+   "value": "<p><strong>Ability:</strong> Wis</p><p><strong>Used for:</strong> Steer a longship, read wind, wave, sun-stone and stars; navigate open sea; predict storms on the water.</p>"
+  }
+ },
+ "folder": null,
+ "sort": 11000,
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

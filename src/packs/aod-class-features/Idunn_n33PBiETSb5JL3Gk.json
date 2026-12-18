@@ -1,0 +1,32 @@
+{
+ "_id": "n33PBiETSb5JL3Gk",
+ "_key": "!items!n33PBiETSb5JL3Gk",
+ "name": "Idunn",
+ "type": "feat",
+ "img": "icons/sundries/books/book-open-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Goði / Gyðja · The gods for Goðar and Oathsworn</em></p><p><strong>Tenets:</strong> Heal; renew; protect the young</p><p><strong>Weapon:</strong> Staff</p><p><strong>Hallowing:</strong> Mend with d8s instead of d6s; ends fatigue</p><p><strong>Patron gift:</strong> Your healing liturgies heal +1 per die</p>"
+  },
+  "subType": "classFeat",
+  "associations": {
+   "classes": [
+    "Goði / Gyðja"
+   ]
+  }
+ },
+ "folder": "9TDj0SIXktuoExYQ",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "class": "godi",
+   "option": "The gods for Goðar and Oathsworn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

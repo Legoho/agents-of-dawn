@@ -1,0 +1,27 @@
+{
+ "_id": "uvDLMLIf7a2HViEo",
+ "_key": "!items!uvDLMLIf7a2HViEo",
+ "name": "Weapon familiarity",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-bound-sealed-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Valkyrie-born racial trait.</em></p><p>Proficient with spears</p>"
+  },
+  "subType": "racial",
+  "abilityType": "ex"
+ },
+ "folder": "KfHhkQn4Wd1ZwPGp",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "race": "valkyrie-born"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}
