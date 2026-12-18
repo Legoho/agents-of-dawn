@@ -1,0 +1,39 @@
+{
+  "id": "agents-of-dawn",
+  "title": "Agents of Dawn",
+  "description": "The Agents of Dawn saga rules on top of Pathfinder 1e: Glory, Strain, Favor and Wounds, temperament alignment, the saga skill list, PF2e-style degrees of success, and the runic, Name and divine magic traditions. Includes compendiums of races, classes, feats, backgrounds, liturgies, equipment and the full rules.",
+  "version": "0.1.0",
+  "authors": [{ "name": "Almos" }],
+  "compatibility": { "minimum": "14", "verified": "14.371" },
+  "relationships": {
+    "systems": [
+      { "id": "pf1", "type": "system", "compatibility": { "minimum": "12.0" } }
+    ]
+  },
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles/aod.css"],
+  "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
+  "packs": [
+    { "name": "aod-rules", "label": "Agents of Dawn — Rules", "path": "packs/aod-rules", "type": "JournalEntry",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "aod-races", "label": "Agents of Dawn — Races", "path": "packs/aod-races", "type": "Item", "system": "pf1",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "aod-classes", "label": "Agents of Dawn — Classes", "path": "packs/aod-classes", "type": "Item", "system": "pf1",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "aod-feats", "label": "Agents of Dawn — Feats", "path": "packs/aod-feats", "type": "Item", "system": "pf1",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "aod-backgrounds", "label": "Agents of Dawn — Backgrounds", "path": "packs/aod-backgrounds", "type": "Item", "system": "pf1",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "aod-liturgies", "label": "Agents of Dawn — Liturgies", "path": "packs/aod-liturgies", "type": "Item", "system": "pf1",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "aod-equipment", "label": "Agents of Dawn — Equipment", "path": "packs/aod-equipment", "type": "Item", "system": "pf1",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "aod-macros", "label": "Agents of Dawn — Macros", "path": "packs/aod-macros", "type": "Macro",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } }
+  ],
+  "packFolders": [
+    { "name": "Agents of Dawn", "sorting": "m", "color": "#7a3b12",
+      "packs": ["aod-rules", "aod-races", "aod-classes", "aod-feats", "aod-backgrounds", "aod-liturgies", "aod-equipment", "aod-macros"] }
+  ],
+  "flags": {}
+}
