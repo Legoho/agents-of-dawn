@@ -1,0 +1,29 @@
+{
+ "_id": "shloTwLliAH0tQHE",
+ "_key": "!items!shloTwLliAH0tQHE",
+ "name": "Ship's tent (awning for a longship deck)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 30 gp</p><p><strong>Weight:</strong> 60 lb</p><p><strong>Notes:</strong> Sleeps 20</p>"
+  },
+  "price": 30.0,
+  "weight": {
+   "value": 60.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 95,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

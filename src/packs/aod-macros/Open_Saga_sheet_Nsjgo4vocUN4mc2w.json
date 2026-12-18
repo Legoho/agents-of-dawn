@@ -1,0 +1,21 @@
+{
+ "_id": "Nsjgo4vocUN4mc2w",
+ "_key": "!macros!Nsjgo4vocUN4mc2w",
+ "name": "Open Saga sheet",
+ "type": "script",
+ "img": "icons/sundries/books/book-worn-brown.webp",
+ "command": "// Opens the Agents of Dawn Saga sheet for the selected token or your character.\ngame.agentsOfDawn.openSaga();",
+ "scope": "global",
+ "folder": null,
+ "sort": 0,
+ "author": null,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "_id": "MTeR3PYEaM0J5wNq",
+ "_key": "!folders!MTeR3PYEaM0J5wNq",
+ "name": "Canon of Tyr",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 103,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

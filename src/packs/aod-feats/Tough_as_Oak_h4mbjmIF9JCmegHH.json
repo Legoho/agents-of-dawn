@@ -1,0 +1,27 @@
+{
+ "_id": "h4mbjmIF9JCmegHH",
+ "_key": "!items!h4mbjmIF9JCmegHH",
+ "name": "Tough as Oak",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Body and grit</em></p><p><strong>Benefit:</strong> +1 HP per level (minimum +3)</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Body and grit"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

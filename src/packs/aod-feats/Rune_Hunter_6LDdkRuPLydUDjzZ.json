@@ -1,0 +1,27 @@
+{
+ "_id": "6LDdkRuPLydUDjzZ",
+ "_key": "!items!6LDdkRuPLydUDjzZ",
+ "name": "Rune-Hunter",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Runic</em></p><p><strong>Prerequisites:</strong> Runic caster or Rune-Literate</p><p><strong>Benefit:</strong> +4 on checks to decipher rare runes. Learn one rare rune now (GM approves which)</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 310,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Runic"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

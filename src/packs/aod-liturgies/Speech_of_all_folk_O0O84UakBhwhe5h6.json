@@ -1,0 +1,29 @@
+{
+ "_id": "O0O84UakBhwhe5h6",
+ "_key": "!items!O0O84UakBhwhe5h6",
+ "name": "Speech of all folk",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Understand and speak any language, Earth tongues included, for 10 min / level [tongues]</p><p><strong>Lists:</strong> G · S2</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 2
+ },
+ "folder": "IL98nTKCnhekPSBl",
+ "sort": 37,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G · S2",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

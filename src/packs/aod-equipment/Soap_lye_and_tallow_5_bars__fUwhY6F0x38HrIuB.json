@@ -1,0 +1,31 @@
+{
+ "_id": "fUwhY6F0x38HrIuB",
+ "_key": "!items!fUwhY6F0x38HrIuB",
+ "name": "Soap (lye and tallow, 5 bars)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>5 sp. +2 Fort against disease in a camp that uses it. Tech: Tier 1 (Forge-dawn, basic chemistry) · Science DC 10 · fire</p>"
+  },
+  "price": 0.5,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "njiwSlA35fj6AuUf",
+ "sort": 221,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made medicine and chemistry",
+   "tech": "Tier 1 (Forge-dawn, basic chemistry) · Science DC 10 · fire",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

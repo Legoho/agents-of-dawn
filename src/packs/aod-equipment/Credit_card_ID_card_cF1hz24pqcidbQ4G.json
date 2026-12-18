@@ -1,0 +1,31 @@
+{
+ "_id": "cF1hz24pqcidbQ4G",
+ "_key": "!items!cF1hz24pqcidbQ4G",
+ "name": "Credit card, ID card",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>worthless in Midgard, except as proof of being Earthborn: +2 Diplomacy with Dawn officials and other hoppers. Copy: never</p>"
+  },
+  "price": 0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ojBd6gQfdrmq6pAs",
+ "sort": 323,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Pocket relics",
+   "tech": null,
+   "copy": "never"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

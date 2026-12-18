@@ -1,0 +1,29 @@
+{
+ "_id": "o6oIxAUISIunT341",
+ "_key": "!items!o6oIxAUISIunT341",
+ "name": "Fire from the sky",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> A 10-ft column deals 1d6 / CL (max 15d6), half fire and half divine (Reflex half) [flame strike]</p><p><strong>Lists:</strong> G W</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 5
+ },
+ "folder": "4aUvQKzL76HKV55W",
+ "sort": 78,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

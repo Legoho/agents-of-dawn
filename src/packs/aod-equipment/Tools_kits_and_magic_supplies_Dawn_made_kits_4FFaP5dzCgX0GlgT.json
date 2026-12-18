@@ -1,0 +1,16 @@
+{
+ "_id": "4FFaP5dzCgX0GlgT",
+ "_key": "!folders!4FFaP5dzCgX0GlgT",
+ "name": "Tools, kits and magic supplies — Dawn-made kits",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 191,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

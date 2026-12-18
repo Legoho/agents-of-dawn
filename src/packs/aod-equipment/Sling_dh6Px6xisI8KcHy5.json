@@ -1,0 +1,30 @@
+{
+ "_id": "dh6Px6xisI8KcHy5",
+ "_key": "!items!dh6Px6xisI8KcHy5",
+ "name": "Sling",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Damage:</strong> 1d4</p><p><strong>Crit:</strong> ×2</p><p><strong>Range:</strong> 50 ft</p><p><strong>Type:</strong> B</p><p><strong>Traits:</strong> Stones free, lead bullets 1 sp/10</p>"
+  },
+  "subType": "simple",
+  "price": 0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "XtIpcSyrodOyicaH",
+ "sort": 8,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Simple weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

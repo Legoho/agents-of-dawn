@@ -1,0 +1,29 @@
+{
+ "_id": "JfIYpkx0bem3p0uh",
+ "_key": "!items!JfIYpkx0bem3p0uh",
+ "name": "Willow-bark and meadowsweet draught (3 doses)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 3 gp</p><p><strong>Notes:</strong> Lowers the fever of Strain sickness one step for an hour; never removes Strain</p>"
+  },
+  "price": 3.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "F1S8XbGRpmkfvrAP",
+ "sort": 180,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Name magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

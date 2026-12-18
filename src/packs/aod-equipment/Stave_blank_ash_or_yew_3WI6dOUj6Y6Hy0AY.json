@@ -1,0 +1,29 @@
+{
+ "_id": "3WI6dOUj6Y6Hy0AY",
+ "_key": "!items!3WI6dOUj6Y6Hy0AY",
+ "name": "Stave blank, ash or yew",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 sp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> A Rune Carver's breaking-stave starts here</p>"
+  },
+  "price": 0.1,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "qLg3nELMCuC0xVG4",
+ "sort": 170,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Rune magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

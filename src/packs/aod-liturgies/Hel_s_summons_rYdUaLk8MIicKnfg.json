@@ -1,0 +1,29 @@
+{
+ "_id": "rYdUaLk8MIicKnfg",
+ "_key": "!items!rYdUaLk8MIicKnfg",
+ "name": "Hel's summons",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Touch kills a creature of up to 12 HD (Fort: 3d6 + CL instead) [slay living]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> Children</p>"
+  },
+  "level": 5
+ },
+ "folder": "4aUvQKzL76HKV55W",
+ "sort": 81,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "children",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

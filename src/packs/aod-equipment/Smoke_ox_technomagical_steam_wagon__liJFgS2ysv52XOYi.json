@@ -1,0 +1,31 @@
+{
+ "_id": "liJFgS2ysv52XOYi",
+ "_key": "!items!liJFgS2ysv52XOYi",
+ "name": "Smoke-ox (technomagical steam wagon)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>4,000 gp. As the steam wagon, but its boiler burns on a Named fire and needs no fuel. Buildable in a Tier 1 village; like all Named engines it builds Strain as heat and smoke. Tech: Tier 2 (Rune-engines, steam) · Engineering DC 22 + a Namespeaker's bridge (1,000 gp, CL 3) · Named fire</p>"
+  },
+  "price": 4000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "p4lRmlZtz95BtL65",
+ "sort": 295,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Land vehicles",
+   "tech": "Tier 2 (Rune-engines, steam) · Engineering DC 22 + a Namespeaker's bridge (1,000 gp, CL 3) · Named fire",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

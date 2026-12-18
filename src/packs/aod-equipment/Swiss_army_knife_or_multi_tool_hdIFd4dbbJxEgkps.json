@@ -1,0 +1,31 @@
+{
+ "_id": "hdIFd4dbbJxEgkps",
+ "_key": "!items!hdIFd4dbbJxEgkps",
+ "name": "Swiss army knife or multi-tool",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>150 gp. Improvised kit (−2) for Engineering and Thievery; counts as a knife. Copy: Tier 1 (Forge-dawn, precision gears)</p>"
+  },
+  "price": 150.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ojBd6gQfdrmq6pAs",
+ "sort": 317,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Pocket relics",
+   "tech": null,
+   "copy": "Tier 1 (Forge-dawn, precision gears)"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

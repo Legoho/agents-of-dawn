@@ -1,0 +1,28 @@
+{
+ "_id": "RT5Qn1tCSmAYMx5T",
+ "_key": "!items!RT5Qn1tCSmAYMx5T",
+ "name": "Gallows-wisdom",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Odin (the Hanged One).</em></p><p><strong>Effect:</strong> Learn the true answer to any one question; the caster drops to 0 HP and takes a Wound</p>"
+  },
+  "level": 8
+ },
+ "folder": "OYCyPAADD9a9XVWy",
+ "sort": 131,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "odin",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

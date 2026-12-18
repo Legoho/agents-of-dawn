@@ -1,0 +1,29 @@
+{
+ "_id": "cZUGcJkWPLHm4zO8",
+ "_key": "!items!cZUGcJkWPLHm4zO8",
+ "name": "Drinking horn",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 sp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> Required at a feast; a fine one is a status gift</p>"
+  },
+  "price": 0.5,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 110,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

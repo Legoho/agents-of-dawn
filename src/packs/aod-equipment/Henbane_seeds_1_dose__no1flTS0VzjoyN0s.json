@@ -1,0 +1,29 @@
+{
+ "_id": "no1flTS0VzjoyN0s",
+ "_key": "!items!no1flTS0VzjoyN0s",
+ "name": "Henbane seeds (1 dose)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 gp</p><p><strong>Notes:</strong> Poison, ingested: Fort DC 14, 1d2 Wis and confusion 1d4 rounds. Brewers once added it to ale</p>"
+  },
+  "price": 5.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "BIN7MmF4P8EZ6Vw6",
+ "sort": 207,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age remedies and substances"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

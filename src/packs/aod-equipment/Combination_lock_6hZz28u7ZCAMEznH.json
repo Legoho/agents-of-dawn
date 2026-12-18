@@ -1,0 +1,31 @@
+{
+ "_id": "6hZz28u7ZCAMEznH",
+ "_key": "!items!6hZz28u7ZCAMEznH",
+ "name": "Combination lock",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>100 gp. Thievery DC 30; can't be picked with tools, only listened to. Tech: Tier 1 (Forge-dawn, precision gears) · Engineering DC 20 · none</p>"
+  },
+  "price": 100.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 142,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 1 (Forge-dawn, precision gears) · Engineering DC 20 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

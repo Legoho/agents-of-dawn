@@ -1,0 +1,27 @@
+{
+ "_id": "qDLmqMHg0YcCIy3e",
+ "_key": "!items!qDLmqMHg0YcCIy3e",
+ "name": "Wall-Anchor",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Shields</em></p><p><strong>Prerequisites:</strong> Shield Focus, BAB +3</p><p><strong>Benefit:</strong> In a shield wall you cannot be moved against your will; adjacent wall members gain +2 CMD against bull rush, overrun and shield-pull</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 640,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Shields"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "cCCH7gF9bXN3MNuf",
+ "_key": "!items!cCCH7gF9bXN3MNuf",
+ "name": "Fluent Prayer",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Divine</em></p><p><strong>Prerequisites:</strong> Cha 13, Divine caster</p><p><strong>Benefit:</strong> +2 on Petition checks</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 390,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Divine"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

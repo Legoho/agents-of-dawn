@@ -1,0 +1,27 @@
+{
+ "_id": "8ENc9MNOnFHyEPAQ",
+ "_key": "!items!8ENc9MNOnFHyEPAQ",
+ "name": "Fleet",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Body and grit</em></p><p><strong>Prerequisites:</strong> Dex 13</p><p><strong>Benefit:</strong> +5 ft speed in light or no armour</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 80,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Body and grit"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

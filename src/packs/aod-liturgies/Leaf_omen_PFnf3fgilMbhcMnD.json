@@ -1,0 +1,29 @@
+{
+ "_id": "PFnf3fgilMbhcMnD",
+ "_key": "!items!PFnf3fgilMbhcMnD",
+ "name": "Leaf-omen",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Learn whether one action in the next minute bodes well or ill</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 0
+ },
+ "folder": "voGpCvK7NfUHbeyq",
+ "sort": 5,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

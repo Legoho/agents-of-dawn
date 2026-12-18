@@ -1,0 +1,29 @@
+{
+ "_id": "SZszC2l1Dxb9BjiB",
+ "_key": "!items!SZszC2l1Dxb9BjiB",
+ "name": "Ox cart",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 15 gp</p><p><strong>Speed:</strong> 20 ft</p><p><strong>Notes:</strong> 1,000 lb load</p>"
+  },
+  "price": 15.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "p4lRmlZtz95BtL65",
+ "sort": 289,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Land vehicles"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

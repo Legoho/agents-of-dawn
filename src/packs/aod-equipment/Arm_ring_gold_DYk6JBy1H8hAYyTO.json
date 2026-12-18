@@ -1,0 +1,29 @@
+{
+ "_id": "DYk6JBy1H8hAYyTO",
+ "_key": "!items!DYk6JBy1H8hAYyTO",
+ "name": "Arm-ring, gold",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 200 gp</p><p><strong>Notes:</strong> As silver; a ring-giver's mark</p>"
+  },
+  "price": 200.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "EoXplg54Kk9WWTUM",
+ "sort": 241,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

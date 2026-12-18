@@ -1,0 +1,29 @@
+{
+ "_id": "6XScAq5umSsaZNDo",
+ "_key": "!items!6XScAq5umSsaZNDo",
+ "name": "Ship's tent, oars and gear",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 200 gp</p>"
+  },
+  "price": 200.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 307,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

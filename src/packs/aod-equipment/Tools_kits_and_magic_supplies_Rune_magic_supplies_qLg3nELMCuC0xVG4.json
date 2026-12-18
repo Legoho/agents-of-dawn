@@ -1,0 +1,16 @@
+{
+ "_id": "qLg3nELMCuC0xVG4",
+ "_key": "!folders!qLg3nELMCuC0xVG4",
+ "name": "Tools, kits and magic supplies — Rune magic supplies",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 169,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

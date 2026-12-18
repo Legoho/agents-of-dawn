@@ -1,0 +1,27 @@
+{
+ "_id": "CA5GCm3XFVETqwHF",
+ "_key": "!items!CA5GCm3XFVETqwHF",
+ "name": "True-Name Seeker",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Name</em></p><p><strong>Prerequisites:</strong> Wis 13, Name caster</p><p><strong>Benefit:</strong> +4 on checks to learn true names; you know a true-name fragment when you hear or read one</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 370,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Name"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

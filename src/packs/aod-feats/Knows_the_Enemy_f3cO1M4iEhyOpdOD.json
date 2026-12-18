@@ -1,0 +1,27 @@
+{
+ "_id": "f3cO1M4iEhyOpdOD",
+ "_key": "!items!f3cO1M4iEhyOpdOD",
+ "name": "Knows the Enemy",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Skills and lore</em></p><p><strong>Prerequisites:</strong> Wis 13</p><p><strong>Benefit:</strong> +4 on Perception and Knowledge (religion) to recognise members of the priesthoods; +2 on Sense Motive against them</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 180,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Skills and lore"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

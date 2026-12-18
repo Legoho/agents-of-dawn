@@ -1,0 +1,4 @@
+# Built in the release workflow from src/packs
+/packs/
+node_modules/
+*.zip

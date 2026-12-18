@@ -1,0 +1,31 @@
+{
+ "_id": "anygTeLJXanOjxW0",
+ "_key": "!items!anygTeLJXanOjxW0",
+ "name": "Ether (anaesthetic, 3 doses)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>40 gp. Surgery without the patient's Fort save; +2 Medicine on surgery. Tech: Tier 2 (Rune-engines) · Science DC 20 · fire</p>"
+  },
+  "price": 40.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "njiwSlA35fj6AuUf",
+ "sort": 223,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made medicine and chemistry",
+   "tech": "Tier 2 (Rune-engines) · Science DC 20 · fire",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

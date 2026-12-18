@@ -1,0 +1,29 @@
+{
+ "_id": "hJi79tVL9QG32HIR",
+ "_key": "!items!hJi79tVL9QG32HIR",
+ "name": "Beast-speech",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Speak with animals for 1 min / level [speak with animals]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 1
+ },
+ "folder": "wJjADTJM5jPsSMPW",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

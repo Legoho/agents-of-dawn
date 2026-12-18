@@ -1,0 +1,16 @@
+{
+ "_id": "uLdgjMCDMZ9c1s7k",
+ "_key": "!folders!uLdgjMCDMZ9c1s7k",
+ "name": "Mounts, vehicles and ships — Mounts and animals",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 275,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "1ReLI5r3rnr7jRFa",
+ "_key": "!items!1ReLI5r3rnr7jRFa",
+ "name": "Múspell's breath",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Fire fills two 10-ft cubes / level for 1d6 / CL (max 20d6) [fire storm]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 8
+ },
+ "folder": "iCtmItSs7TxBAG9I",
+ "sort": 114,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

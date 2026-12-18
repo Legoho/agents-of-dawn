@@ -1,0 +1,31 @@
+{
+ "_id": "nHeWYXxeAUVAanFM",
+ "_key": "!items!nHeWYXxeAUVAanFM",
+ "name": "Half-plate cuirass",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>600 gp; Heavy; +8 AC; Max Dex +1; ACP −6; DR 3; 20 ft; 50 lb. Tech: Tier 1 (Forge-dawn, crucible steel) · Engineering DC 20 · none</p>"
+  },
+  "price": 600.0,
+  "weight": {
+   "value": 50.0
+  }
+ },
+ "folder": "sOr8YFjHwSbXZB96",
+ "sort": 72,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made armour",
+   "tech": "Tier 1 (Forge-dawn, crucible steel) · Engineering DC 20 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

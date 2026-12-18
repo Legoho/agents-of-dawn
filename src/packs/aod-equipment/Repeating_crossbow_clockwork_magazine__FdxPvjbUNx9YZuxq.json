@@ -1,0 +1,32 @@
+{
+ "_id": "FdxPvjbUNx9YZuxq",
+ "_key": "!items!FdxPvjbUNx9YZuxq",
+ "name": "Repeating crossbow (clockwork magazine)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>400 gp; 1d8; 19–20/×2; range 80 ft; 12 lb; P. Ten-bolt magazine, reload as a free action until empty; a jam on a natural 1 takes a full-round action to clear. Tech: Tier 1 (Forge-dawn, clockwork) · Engineering DC 20 · springs</p><p><em>Built and sold normally where the local tier is at least the listed tier; elsewhere see the tier gate.</em></p>"
+  },
+  "price": 400.0,
+  "weight": {
+   "value": 12.0
+  },
+  "subType": "exotic"
+ },
+ "folder": "GYSkNfBQuKb7jtz3",
+ "sort": 32,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made weapons",
+   "tech": "Tier 1 (Forge-dawn, clockwork) · Engineering DC 20 · springs",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

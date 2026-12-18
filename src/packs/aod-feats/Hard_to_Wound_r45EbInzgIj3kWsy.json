@@ -1,0 +1,27 @@
+{
+ "_id": "r45EbInzgIj3kWsy",
+ "_key": "!items!r45EbInzgIj3kWsy",
+ "name": "Hard to Wound",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Body and grit</em></p><p><strong>Prerequisites:</strong> Con 13</p><p><strong>Benefit:</strong> Once per day, when you take a Wound, roll the d8 twice and take the result you prefer</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 90,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Body and grit"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

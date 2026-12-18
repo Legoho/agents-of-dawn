@@ -1,0 +1,31 @@
+{
+ "_id": "DMMIWOjZGZiGaku9",
+ "_key": "!items!DMMIWOjZGZiGaku9",
+ "name": "Paddle steamer",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>25,000 gp. Crew 15; 80 tons; 8 mph in any wind; burns 1 ton of coal a day. Tech: Tier 2 (Rune-engines, steam) · Engineering DC 25 · steam</p>"
+  },
+  "price": 25000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 310,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats",
+   "tech": "Tier 2 (Rune-engines, steam) · Engineering DC 25 · steam",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

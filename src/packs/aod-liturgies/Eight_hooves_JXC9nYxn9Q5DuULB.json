@@ -1,0 +1,28 @@
+{
+ "_id": "JXC9nYxn9Q5DuULB",
+ "_key": "!items!JXC9nYxn9Q5DuULB",
+ "name": "Eight hooves",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Sleipnir (the Eight-Legged).</em></p><p><strong>Effect:</strong> +30 ft speed for 1 min</p>"
+  },
+  "level": 1
+ },
+ "folder": "gxfVzdg2gGIjZuj0",
+ "sort": 191,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "sleipnir",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

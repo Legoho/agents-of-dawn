@@ -1,0 +1,31 @@
+{
+ "_id": "NpSWR7C2MXFIoFkm",
+ "_key": "!items!NpSWR7C2MXFIoFkm",
+ "name": "Full-rigged schooner",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>12,000 gp. Crew 10; 60 tons; 9 mph sail; sails close to the wind. Tech: Tier 2 (Rune-engines, machine tools) · Craft (shipwright) DC 25 with Engineering · wind</p>"
+  },
+  "price": 12000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 309,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats",
+   "tech": "Tier 2 (Rune-engines, machine tools) · Craft (shipwright) DC 25 with Engineering · wind",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "3M9A0cUlbEUnrXyc",
+ "_key": "!items!3M9A0cUlbEUnrXyc",
+ "name": "Renowned",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Glory and fame</em></p><p><strong>Prerequisites:</strong> Level 9, Famed</p><p><strong>Benefit:</strong> Your Glory maximum is 6</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 250,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Glory and fame"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

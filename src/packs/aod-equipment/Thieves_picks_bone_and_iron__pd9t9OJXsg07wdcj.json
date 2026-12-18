@@ -1,0 +1,29 @@
+{
+ "_id": "pd9t9OJXsg07wdcj",
+ "_key": "!items!pd9t9OJXsg07wdcj",
+ "name": "Thieves' picks (bone and iron)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 30 gp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> Proper kit for Thievery; without them −2</p>"
+  },
+  "price": 30.0,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "ofdCsJnXwjxomwo2",
+ "sort": 164,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Craft and trade tools"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

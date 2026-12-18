@@ -1,0 +1,27 @@
+{
+ "_id": "rTLtx2xeP7GWHIvz",
+ "_key": "!items!rTLtx2xeP7GWHIvz",
+ "name": "Diehard",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Body and grit</em></p><p><strong>Prerequisites:</strong> Endurance</p><p><strong>Benefit:</strong> Below 0 HP you stabilise automatically and act as if disabled. This does not stop Stand fast from working</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 50,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Body and grit"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

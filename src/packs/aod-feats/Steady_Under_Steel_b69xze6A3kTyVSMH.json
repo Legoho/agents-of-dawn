@@ -1,0 +1,27 @@
+{
+ "_id": "b69xze6A3kTyVSMH",
+ "_key": "!items!b69xze6A3kTyVSMH",
+ "name": "Steady Under Steel",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Any caster</em></p><p><strong>Prerequisites:</strong> Any caster</p><p><strong>Benefit:</strong> +4 on Concentration checks when damaged or grappled</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 480,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Any caster"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

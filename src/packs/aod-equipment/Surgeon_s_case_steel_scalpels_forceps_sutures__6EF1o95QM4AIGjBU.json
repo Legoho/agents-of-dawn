@@ -1,0 +1,31 @@
+{
+ "_id": "6EF1o95QM4AIGjBU",
+ "_key": "!items!6EF1o95QM4AIGjBU",
+ "name": "Surgeon's case (steel scalpels, forceps, sutures)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>120 gp; 4 lb. Proper kit for Medicine; 10 uses. Tech: Tier 1 (Forge-dawn, crucible steel) · Engineering DC 18 · none</p>"
+  },
+  "price": 120.0,
+  "weight": {
+   "value": 4.0
+  }
+ },
+ "folder": "4FFaP5dzCgX0GlgT",
+ "sort": 192,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made kits",
+   "tech": "Tier 1 (Forge-dawn, crucible steel) · Engineering DC 18 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

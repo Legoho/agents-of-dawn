@@ -1,0 +1,41 @@
+{
+ "_id": "y6cHcReXZePuH3aB",
+ "_key": "!items!y6cHcReXZePuH3aB",
+ "name": "Shield-Maiden / Huskarl",
+ "type": "class",
+ "img": "icons/sundries/books/book-embossed-blue.webp",
+ "system": {
+  "description": {
+   "value": "<p>The Shield-Maiden or Huskarl is the trained warrior of the North, the fighter of this system, built around the round shield and the shield wall. It earns Glory by taking blows meant for others and spends it to hold the line. One class serves both names: a player chooses a calling at 1st level, the free-roaming shield-maiden or the sworn huskarl who guards one person.</p>\n<p><strong>Hit die</strong> d10. <strong>Skills</strong> 2 + Int per level (Climb, Craft, Handle Animal, Intimidate, Perception, Ride, Survival, Swim). <strong>Proficiency</strong> simple and martial weapons, all armour, all shields.</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>BAB</th>\n<th>Fort</th>\n<th>Ref</th>\n<th>Will</th>\n<th>Features</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>+1</td>\n<td>+2</td>\n<td>+0</td>\n<td>+0</td>\n<td>Calling, shieldwork, bonus feat</td>\n</tr>\n<tr>\n<td>2</td>\n<td>+2</td>\n<td>+3</td>\n<td>+0</td>\n<td>+0</td>\n<td>Bonus feat</td>\n</tr>\n<tr>\n<td>3</td>\n<td>+3</td>\n<td>+3</td>\n<td>+1</td>\n<td>+1</td>\n<td>Armour training 1, wall-lock</td>\n</tr>\n<tr>\n<td>4</td>\n<td>+4</td>\n<td>+4</td>\n<td>+1</td>\n<td>+1</td>\n<td>Bonus feat, linden-wise +1</td>\n</tr>\n<tr>\n<td>5</td>\n<td>+5</td>\n<td>+4</td>\n<td>+1</td>\n<td>+1</td>\n<td>Weapon training 1</td>\n</tr>\n<tr>\n<td>6</td>\n<td>+6/+1</td>\n<td>+5</td>\n<td>+2</td>\n<td>+2</td>\n<td>Bonus feat, calling feature</td>\n</tr>\n<tr>\n<td>7</td>\n<td>+7/+2</td>\n<td>+5</td>\n<td>+2</td>\n<td>+2</td>\n<td>Armour training 2</td>\n</tr>\n<tr>\n<td>8</td>\n<td>+8/+3</td>\n<td>+6</td>\n<td>+2</td>\n<td>+2</td>\n<td>Bonus feat, linden-wise +2</td>\n</tr>\n<tr>\n<td>9</td>\n<td>+9/+4</td>\n<td>+6</td>\n<td>+3</td>\n<td>+3</td>\n<td>Weapon training 2</td>\n</tr>\n<tr>\n<td>10</td>\n<td>+10/+5</td>\n<td>+7</td>\n<td>+3</td>\n<td>+3</td>\n<td>Bonus feat</td>\n</tr>\n<tr>\n<td>11</td>\n<td>+11/+6/+1</td>\n<td>+7</td>\n<td>+3</td>\n<td>+3</td>\n<td>Armour training 3</td>\n</tr>\n<tr>\n<td>12</td>\n<td>+12/+7/+2</td>\n<td>+8</td>\n<td>+4</td>\n<td>+4</td>\n<td>Bonus feat, calling feature, linden-wise +3</td>\n</tr>\n<tr>\n<td>13</td>\n<td>+13/+8/+3</td>\n<td>+8</td>\n<td>+4</td>\n<td>+4</td>\n<td>Weapon training 3</td>\n</tr>\n<tr>\n<td>14</td>\n<td>+14/+9/+4</td>\n<td>+9</td>\n<td>+4</td>\n<td>+4</td>\n<td>Bonus feat</td>\n</tr>\n<tr>\n<td>15</td>\n<td>+15/+10/+5</td>\n<td>+9</td>\n<td>+5</td>\n<td>+5</td>\n<td>Armour training 4</td>\n</tr>\n<tr>\n<td>16</td>\n<td>+16/+11/+6/+1</td>\n<td>+10</td>\n<td>+5</td>\n<td>+5</td>\n<td>Bonus feat, linden-wise +4</td>\n</tr>\n<tr>\n<td>17</td>\n<td>+17/+12/+7/+2</td>\n<td>+10</td>\n<td>+5</td>\n<td>+5</td>\n<td>Weapon training 4</td>\n</tr>\n<tr>\n<td>18</td>\n<td>+18/+13/+8/+3</td>\n<td>+11</td>\n<td>+6</td>\n<td>+6</td>\n<td>Bonus feat, calling feature</td>\n</tr>\n<tr>\n<td>19</td>\n<td>+19/+14/+9/+4</td>\n<td>+11</td>\n<td>+6</td>\n<td>+6</td>\n<td>Armour mastery</td>\n</tr>\n<tr>\n<td>20</td>\n<td>+20/+15/+10/+5</td>\n<td>+12</td>\n<td>+6</td>\n<td>+6</td>\n<td>Bonus feat, unbroken wall</td>\n</tr>\n</tbody>\n</table>\n<h3>Class features</h3>\n<p><strong>Calling (1st).</strong> Choose shield-maiden or huskarl (table below). The calling grants features at 1st, 6th, 12th and 18th.</p>\n<p><strong>Shieldwork (1st).</strong> You can shield block for an adjacent ally who is hit. Each block you make on an ally's behalf earns 1 Glory, not just the first one each fight.</p>\n<p><strong>Bonus combat feats (1st).</strong> One at 1st level and at every even level: any Combat feat you qualify for (see the Feats doc). The former techniques are all Combat feats now, and for you Tough as Oak and Iron Will count as Combat feats too.</p>\n<p><strong>Wall-lock (3rd).</strong> Spend 1 Glory to lock shields with no action, or to let an ally join your wall with no action.</p>\n<p><strong>Linden-wise (4th).</strong> Shields you carry gain +1 hardness and +1 Block per step (+1 at 4th up to +4 at 16th).</p>\n<p><strong>Armour training (3rd).</strong> Each step lowers armour check penalty by 1 and raises max Dex by 1. From step 2 you move at full speed in medium armour, from step 3 in heavy.</p>\n<p><strong>Weapon training (5th).</strong> Choose a group: axes, spears, swords and seaxes, bows, or shields. You gain +1 attack and damage with it. Each later step adds a new group at +1 and raises earlier groups by 1.</p>\n<p><strong>Armour mastery (19th).</strong> DR 5/— while wearing armour or carrying a shield.</p>\n<p><strong>Unbroken wall (20th).</strong> Once per round, shield block with no action and no Glory. A shield you carry splinters only if it takes damage after reaching 0 HP twice in one fight.</p>\n<h3>Callings</h3>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>Shield-maiden (skjaldmær): roams and strikes</th>\n<th>Huskarl: sworn to guard one person</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Shield-rush: bull rush with your shield as part of a charge, without provoking, at +2</td>\n<td>Sworn ward: each morning name one ally as your ward. While adjacent to you, the ward gains +2 AC and counts as having every teamwork feat you have</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Shield-dance: +2 AC against attacks of opportunity; move up to 10 ft and still raise your shield as a swift action</td>\n<td>Hearth-guard: anyone who attacks your ward provokes an attack of opportunity from you</td>\n</tr>\n<tr>\n<td>12</td>\n<td>Valkyrie's leap: once per round, step 10 ft to shield block for an ally within reach of that step</td>\n<td>Hold the hall: you cannot be moved against your will while you stand beside your ward</td>\n</tr>\n<tr>\n<td>18</td>\n<td>Chooser of the slain: a critical hit on a dangerous foe also earns +1 Glory and leaves the foe shaken</td>\n<td>Last to fall: once per fight, when your ward would drop, you take the blow instead</td>\n</tr>\n</tbody>\n</table>"
+  },
+  "subType": "base",
+  "hd": 10,
+  "bab": "high",
+  "skillsPerLevel": 2,
+  "savingThrows": {
+   "fort": {
+    "value": "high"
+   },
+   "ref": {
+    "value": "low"
+   },
+   "will": {
+    "value": "low"
+   }
+  },
+  "level": 1
+ },
+ "folder": null,
+ "sort": 7000,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "aodClass": "shield-maiden-huskarl"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

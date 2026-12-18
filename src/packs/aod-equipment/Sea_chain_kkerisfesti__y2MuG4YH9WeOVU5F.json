@@ -1,0 +1,30 @@
+{
+ "_id": "y2MuG4YH9WeOVU5F",
+ "_key": "!items!y2MuG4YH9WeOVU5F",
+ "name": "Sea-chain (ákkerisfesti)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 20 gp</p><p><strong>Damage:</strong> 2d4</p><p><strong>Crit:</strong> ×2</p><p><strong>Weight:</strong> 10 lb</p><p><strong>Type:</strong> B</p><p><strong>Traits:</strong> Reach, Hooking; trip, disarm</p>"
+  },
+  "subType": "exotic",
+  "price": 20.0,
+  "weight": {
+   "value": 10.0
+  }
+ },
+ "folder": "BuSsUBhE77LFfwM2",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Exotic weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "c5eCIQPxpJ08lhUD",
+ "_key": "!items!c5eCIQPxpJ08lhUD",
+ "name": "The bright hall",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Balder (the Shining).</em></p><p><strong>Effect:</strong> For a day, no undead or servant of Hel can enter one hall, and no lie can be told in it</p>"
+  },
+  "level": 9
+ },
+ "folder": "Ja3Ms90CHtVBrNdK",
+ "sort": 174,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "balder",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "OE4FUCppwSNlF5wL",
+ "_key": "!items!OE4FUCppwSNlF5wL",
+ "name": "Electric lamp and cells",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>300 gp; 2 lb. Bright light 60 ft for 8 hours per charge. Tech: Tier 3 (Lightning-age, electric light and cells) · Electronics DC 20 · battery or rune-cell</p>"
+  },
+  "price": 300.0,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 148,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 3 (Lightning-age, electric light and cells) · Electronics DC 20 · battery or rune-cell",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "F7yd5wMkEQdB0jOb",
+ "_key": "!items!F7yd5wMkEQdB0jOb",
+ "name": "Dawn surgeon (Medicine 10+, field hospital)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 10 gp per visit</p><p><strong>Notes:</strong> Tech: Tier 3 (Lightning-age)</p>"
+  },
+  "price": 10.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 273,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

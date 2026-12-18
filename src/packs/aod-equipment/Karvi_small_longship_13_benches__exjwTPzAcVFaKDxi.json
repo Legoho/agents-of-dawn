@@ -1,0 +1,29 @@
+{
+ "_id": "exjwTPzAcVFaKDxi",
+ "_key": "!items!exjwTPzAcVFaKDxi",
+ "name": "Karvi (small longship, 13 benches)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1,500 gp</p><p><strong>Crew:</strong> 26</p><p><strong>Passengers:</strong> 10</p><p><strong>Speed:</strong> 4 mph oar, 6 mph sail</p><p><strong>Notes:</strong> Coastal travel, a chieftain's boat</p>"
+  },
+  "price": 1500.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 301,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

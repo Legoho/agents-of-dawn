@@ -1,0 +1,27 @@
+{
+ "_id": "t5QisqXGs2pABO5x",
+ "_key": "!items!t5QisqXGs2pABO5x",
+ "name": "Deadly Aim",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Ranged and thrown</em></p><p><strong>Prerequisites:</strong> Dex 13, BAB +1</p><p><strong>Benefit:</strong> Take −1 on ranged attacks for +2 damage; scales like Hard Blow</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 950,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Ranged and thrown"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

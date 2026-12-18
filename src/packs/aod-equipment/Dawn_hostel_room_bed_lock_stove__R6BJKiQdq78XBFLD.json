@@ -1,0 +1,29 @@
+{
+ "_id": "R6BJKiQdq78XBFLD",
+ "_key": "!items!R6BJKiQdq78XBFLD",
+ "name": "Dawn hostel room (bed, lock, stove)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost per night:</strong> 5 sp</p><p><strong>Notes:</strong> Tech: Tier 1 (Forge-dawn)</p>"
+  },
+  "price": 0.5,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "DNjbKDvN16pglgIB",
+ "sort": 257,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Lodging"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

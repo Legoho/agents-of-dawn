@@ -1,0 +1,26 @@
+{
+ "_id": "u1OE1NsP7W9kcOG7",
+ "_key": "!items!u1OE1NsP7W9kcOG7",
+ "name": "Rime-born",
+ "type": "race",
+ "img": "icons/environment/people/group.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>7 race points.</em></p><p>Rime-born carry the blood of the hrímþursar, the rime-giants descended from Ymir: patient, cold and long-memoried. Ymir took shape from rime where Niflheimr's ice met Múspell's heat, so Rime-born and Múspell-born are old opposites. The rime-giants' tie to the first ages makes them strong in Int, not just in brawn.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (giant)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Con, +2 Int, –2 Cha</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Jötunmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Rime-flesh (energy resistance)</td>\n<td>Cold 5</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Terrain stride</td>\n<td>Ice and snow: no movement penalty from snow, ice or cold difficult terrain</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Survival</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Breath of Niflheimr <em>(gift)</em></td>\n<td>At will: a ray of frost (tier 0)</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Darkvision</td>\n<td>60 ft. (Niflheimr's mists)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Low-light vision</td>\n<td>See twice as far in dim light</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Thaw-weak <em>(adapted)</em></td>\n<td>–2 saves vs fire effects</td>\n<td>–1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>7</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Rune-Warrior. Alternate reward: +1/2 cold resistance per level.</p>"
+  },
+  "size": "med"
+ },
+ "folder": null,
+ "sort": 8000,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "rp": 7
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

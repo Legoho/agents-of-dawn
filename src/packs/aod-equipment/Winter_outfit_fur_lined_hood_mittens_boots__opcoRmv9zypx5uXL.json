@@ -1,0 +1,29 @@
+{
+ "_id": "opcoRmv9zypx5uXL",
+ "_key": "!items!opcoRmv9zypx5uXL",
+ "name": "Winter outfit (fur-lined hood, mittens, boots)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 8 gp</p><p><strong>Weight:</strong> 7 lb</p><p><strong>Notes:</strong> +5 Fort against cold weather</p>"
+  },
+  "price": 8.0,
+  "weight": {
+   "value": 7.0
+  }
+ },
+ "folder": "EoXplg54Kk9WWTUM",
+ "sort": 236,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

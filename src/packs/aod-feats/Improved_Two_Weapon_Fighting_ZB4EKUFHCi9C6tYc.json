@@ -1,0 +1,27 @@
+{
+ "_id": "ZB4EKUFHCi9C6tYc",
+ "_key": "!items!ZB4EKUFHCi9C6tYc",
+ "name": "Improved Two-Weapon Fighting",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Weapons and style</em></p><p><strong>Prerequisites:</strong> Two-Weapon Fighting, Dex 17, BAB +6</p><p><strong>Benefit:</strong> A second off-hand attack at −5</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 770,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Weapons and style"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

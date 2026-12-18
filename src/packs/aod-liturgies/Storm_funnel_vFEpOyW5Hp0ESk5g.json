@@ -1,0 +1,29 @@
+{
+ "_id": "vFEpOyW5Hp0ESk5g",
+ "_key": "!items!vFEpOyW5Hp0ESk5g",
+ "name": "Storm-funnel",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> A whirlwind lifts and batters creatures for 1 round / level [whirlwind]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 8
+ },
+ "folder": "iCtmItSs7TxBAG9I",
+ "sort": 116,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

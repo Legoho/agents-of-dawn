@@ -1,0 +1,16 @@
+{
+ "_id": "a2lB7RRSgClswxwP",
+ "_key": "!folders!a2lB7RRSgClswxwP",
+ "name": "Hopper relics — Clothing and gear relics",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 342,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

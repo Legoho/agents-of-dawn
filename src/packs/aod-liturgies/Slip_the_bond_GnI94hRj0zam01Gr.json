@@ -1,0 +1,28 @@
+{
+ "_id": "GnI94hRj0zam01Gr",
+ "_key": "!items!GnI94hRj0zam01Gr",
+ "name": "Slip the bond",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Fenrir (the Bound Wolf).</em></p><p><strong>Effect:</strong> End one grapple, binding or lock on the caster</p>"
+  },
+  "level": 1
+ },
+ "folder": "FLoXK8Jo2P79YBB9",
+ "sort": 176,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "fenrir",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

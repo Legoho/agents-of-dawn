@@ -1,0 +1,29 @@
+{
+ "_id": "E3pn6RWcqDyv1Qaj",
+ "_key": "!items!E3pn6RWcqDyv1Qaj",
+ "name": "Wanderer's seed pouch (ash, rowan, yew seeds)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 sp</p><p><strong>Notes:</strong> Planting one at a parley is a Wanderer's peace sign</p>"
+  },
+  "price": 0.5,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "x4CCfm9dLm4SJHOx",
+ "sort": 190,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Divine magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

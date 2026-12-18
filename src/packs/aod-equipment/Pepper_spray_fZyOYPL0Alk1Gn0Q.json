@@ -1,0 +1,32 @@
+{
+ "_id": "fZyOYPL0Alk1Gn0Q",
+ "_key": "!items!fZyOYPL0Alk1Gn0Q",
+ "name": "Pepper spray",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>200 gp. Range 10 ft; Fort DC 15 or blinded 1d4 rounds; 5 uses. Copy: Tier 2 (chemistry lab)</p><p><em>Few hoppers were armed when they were taken. These are rare, and their ammunition is finite until the copy tier.</em></p>"
+  },
+  "price": 200.0,
+  "weight": {
+   "value": 0
+  },
+  "subType": "exotic"
+ },
+ "folder": "9BN3R0muf9Xg3DO7",
+ "sort": 350,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Weapon relics",
+   "tech": null,
+   "copy": "Tier 2 (chemistry lab)"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

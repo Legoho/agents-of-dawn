@@ -1,0 +1,27 @@
+{
+ "_id": "TIPcu2DoNWAdSJhB",
+ "_key": "!items!TIPcu2DoNWAdSJhB",
+ "name": "Rapid Shot",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Ranged and thrown</em></p><p><strong>Prerequisites:</strong> Dex 13, Point-Blank Shot</p><p><strong>Benefit:</strong> One extra ranged attack in a full attack; all attacks take −2</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 940,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Ranged and thrown"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

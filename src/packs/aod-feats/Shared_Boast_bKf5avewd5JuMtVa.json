@@ -1,0 +1,27 @@
+{
+ "_id": "bKf5avewd5JuMtVa",
+ "_key": "!items!bKf5avewd5JuMtVa",
+ "name": "Shared Boast",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Warband</em></p><p><strong>Prerequisites:</strong> Cha 13</p><p><strong>Benefit:</strong> Partners can swear one boast together. Fulfilled: each gains +2 Glory. Broken: each loses half their Glory (rounded up), not all</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1430,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Warband"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

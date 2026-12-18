@@ -1,0 +1,34 @@
+{
+ "_id": "IThipePqdZUCZknF",
+ "_key": "!items!IThipePqdZUCZknF",
+ "name": "Hide-faced shield",
+ "type": "equipment",
+ "img": "icons/equipment/chest/breastplate-scale-grey.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> +3 gp</p><p><strong>AC:</strong> as base</p><p><strong>Hardness:</strong> +1</p><p><strong>Shield HP:</strong> +5</p><p><strong>Block:</strong> as base</p><p><strong>ACP:</strong> as base</p><p><strong>Weight:</strong> +2 lb</p>"
+  },
+  "subType": "shield",
+  "armor": {
+   "value": 0,
+   "acp": 0
+  },
+  "price": 3.0,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "3f3Xj6ED5x1HLchj",
+ "sort": 83,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Shields"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

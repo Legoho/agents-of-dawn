@@ -1,0 +1,31 @@
+{
+ "_id": "RiBtcDmLCf0MvB39",
+ "_key": "!items!RiBtcDmLCf0MvB39",
+ "name": "Pavise with firing slot",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>60 gp; +4 AC (cover when planted); hardness 8; 40 shield HP; can't be used in a shield wall while planted. Tech: Tier 1 (Forge-dawn) · Engineering DC 15 · none</p>"
+  },
+  "price": 60.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "3f3Xj6ED5x1HLchj",
+ "sort": 86,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Shields",
+   "tech": "Tier 1 (Forge-dawn) · Engineering DC 15 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

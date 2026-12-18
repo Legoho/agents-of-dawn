@@ -1,0 +1,27 @@
+{
+ "_id": "F8QywMLLt3IDQFHq",
+ "_key": "!items!F8QywMLLt3IDQFHq",
+ "name": "Bound Staves",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Runic</em></p><p><strong>Prerequisites:</strong> Runic caster, CL 3</p><p><strong>Benefit:</strong> Staves and stones you carve fire only for you and for allies you name while carving. A thief who breaks one gets nothing; Bearer still means whoever holds it</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 300,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Runic"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

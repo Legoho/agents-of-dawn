@@ -1,0 +1,27 @@
+{
+ "_id": "OqmEd8TsxitXWhJN",
+ "_key": "!items!OqmEd8TsxitXWhJN",
+ "name": "Hooking Expert",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Maneuvers</em></p><p><strong>Prerequisites:</strong> Proficiency with a Hooking weapon</p><p><strong>Benefit:</strong> Trip, disarm and shield-pull without provoking; +2 more with Hooking weapons</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 900,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Maneuvers"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

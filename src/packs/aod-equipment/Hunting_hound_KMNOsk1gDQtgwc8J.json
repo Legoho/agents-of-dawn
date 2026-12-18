@@ -1,0 +1,29 @@
+{
+ "_id": "KMNOsk1gDQtgwc8J",
+ "_key": "!items!KMNOsk1gDQtgwc8J",
+ "name": "Hunting hound",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 25 gp</p><p><strong>Speed:</strong> 40 ft</p><p><strong>Notes:</strong> +2 Survival to track by scent</p>"
+  },
+  "price": 25.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "uLdgjMCDMZ9c1s7k",
+ "sort": 280,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Mounts and animals"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

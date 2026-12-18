@@ -1,0 +1,27 @@
+{
+ "_id": "Sg3nTHbK51YIpEmM",
+ "_key": "!items!Sg3nTHbK51YIpEmM",
+ "name": "Svínfylking",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Warband</em></p><p><strong>Prerequisites:</strong> BAB +3</p><p><strong>Benefit:</strong> When you charge alongside partners in a wedge (each adjacent to another charger), each gains +1 on the charge attack per partner, up to +3, and takes no AC penalty for charging</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1370,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Warband"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

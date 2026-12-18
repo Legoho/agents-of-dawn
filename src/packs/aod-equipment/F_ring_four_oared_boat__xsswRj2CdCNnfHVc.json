@@ -1,0 +1,29 @@
+{
+ "_id": "xsswRj2CdCNnfHVc",
+ "_key": "!items!xsswRj2CdCNnfHVc",
+ "name": "Færing (four-oared boat)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 50 gp</p><p><strong>Crew:</strong> 2</p><p><strong>Passengers:</strong> 4</p><p><strong>Speed:</strong> 2 mph</p><p><strong>Notes:</strong> Fishing and ferrying</p>"
+  },
+  "price": 50.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 299,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

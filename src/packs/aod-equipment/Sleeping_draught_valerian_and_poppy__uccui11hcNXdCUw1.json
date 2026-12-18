@@ -1,0 +1,29 @@
+{
+ "_id": "uccui11hcNXdCUw1",
+ "_key": "!items!uccui11hcNXdCUw1",
+ "name": "Sleeping draught (valerian and poppy)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 8 gp</p><p><strong>Notes:</strong> Fort DC 14 or sleep 1d4 hours</p>"
+  },
+  "price": 8.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "BIN7MmF4P8EZ6Vw6",
+ "sort": 212,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age remedies and substances"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "P13tB2plS2uyU8kB",
+ "_key": "!items!P13tB2plS2uyU8kB",
+ "name": "Rally",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Glory, Wounds and Hated foe</em></p><p><strong>Prerequisites:</strong> BAB +8</p><p><strong>Benefit:</strong> Swift action, 1 Glory: allies within 30 ft end shaken and gain +2 on their next save</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 1100,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Glory, Wounds and Hated foe"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

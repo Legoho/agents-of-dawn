@@ -1,0 +1,29 @@
+{
+ "_id": "g9VOfV8abEcQbOw8",
+ "_key": "!items!g9VOfV8abEcQbOw8",
+ "name": "Iron pot",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 8 sp</p><p><strong>Weight:</strong> 4 lb</p>"
+  },
+  "price": 0.8,
+  "weight": {
+   "value": 4.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 111,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

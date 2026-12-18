@@ -1,0 +1,28 @@
+{
+ "_id": "6PjJ6gC4kkqe4tPV",
+ "_key": "!items!6PjJ6gC4kkqe4tPV",
+ "name": "Wolf-scent",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Fenrir (the Bound Wolf).</em></p><p><strong>Effect:</strong> +4 Survival to track by scent for 1 hour</p>"
+  },
+  "level": 0
+ },
+ "folder": "FLoXK8Jo2P79YBB9",
+ "sort": 175,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "fenrir",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

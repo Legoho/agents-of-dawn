@@ -1,0 +1,29 @@
+{
+ "_id": "osseCwWEaOZC8837",
+ "_key": "!items!osseCwWEaOZC8837",
+ "name": "Splinted greaves",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 15 gp</p><p><strong>Weight:</strong> 4 lb</p><p><strong>Effect:</strong> +1 AC against Hooking trips</p>"
+  },
+  "price": 15.0,
+  "weight": {
+   "value": 4.0
+  }
+ },
+ "folder": "ZFzzIcRMgt1vC6sm",
+ "sort": 69,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Armour"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

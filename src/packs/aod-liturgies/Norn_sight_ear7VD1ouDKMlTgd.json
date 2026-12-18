@@ -1,0 +1,29 @@
+{
+ "_id": "ear7VD1ouDKMlTgd",
+ "_key": "!items!ear7VD1ouDKMlTgd",
+ "name": "Norn-sight",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> The caster cannot be caught off guard and gains +2 AC and Reflex for 10 min / level [foresight]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 9
+ },
+ "folder": "3rFBx1BXClErYQgM",
+ "sort": 123,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

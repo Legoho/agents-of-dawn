@@ -1,0 +1,16 @@
+{
+ "_id": "EoXplg54Kk9WWTUM",
+ "_key": "!folders!EoXplg54Kk9WWTUM",
+ "name": "Clothing, food, lodging and services — Clothing",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 231,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

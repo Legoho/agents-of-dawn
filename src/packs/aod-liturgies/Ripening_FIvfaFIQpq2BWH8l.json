@@ -1,0 +1,28 @@
+{
+ "_id": "FIvfaFIQpq2BWH8l",
+ "_key": "!items!FIvfaFIQpq2BWH8l",
+ "name": "Ripening",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Sif (the Golden-Haired).</em></p><p><strong>Effect:</strong> One field ripens a month early</p>"
+  },
+  "level": 2
+ },
+ "folder": "MLGNFX1ZwYMQuxdL",
+ "sort": 154,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "sif",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

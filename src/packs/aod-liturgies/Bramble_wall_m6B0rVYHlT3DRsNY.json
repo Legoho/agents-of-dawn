@@ -1,0 +1,29 @@
+{
+ "_id": "m6B0rVYHlT3DRsNY",
+ "_key": "!items!m6B0rVYHlT3DRsNY",
+ "name": "Bramble-wall",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> A wall of thorns blocks movement and deals 1d4 + CL per 5 ft moved [wall of thorns]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 5
+ },
+ "folder": "4aUvQKzL76HKV55W",
+ "sort": 75,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

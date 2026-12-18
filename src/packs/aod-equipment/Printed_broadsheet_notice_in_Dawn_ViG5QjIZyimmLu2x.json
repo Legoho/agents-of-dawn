@@ -1,0 +1,29 @@
+{
+ "_id": "ViG5QjIZyimmLu2x",
+ "_key": "!items!ViG5QjIZyimmLu2x",
+ "name": "Printed broadsheet notice in Dawn",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 gp</p><p><strong>Notes:</strong> Tech: Tier 2 (Rune-engines, printing press)</p>"
+  },
+  "price": 1.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 270,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

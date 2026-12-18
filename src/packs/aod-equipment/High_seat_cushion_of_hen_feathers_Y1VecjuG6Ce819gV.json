@@ -1,0 +1,29 @@
+{
+ "_id": "Y1VecjuG6Ce819gV",
+ "_key": "!items!Y1VecjuG6Ce819gV",
+ "name": "High seat cushion of hen feathers",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp</p><p><strong>Weight:</strong> 3 lb</p><p><strong>Notes:</strong> Saga tradition for prophecy; +1 Namesight while seated on it</p>"
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 3.0
+  }
+ },
+ "folder": "F1S8XbGRpmkfvrAP",
+ "sort": 178,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Name magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

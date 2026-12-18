@@ -1,0 +1,31 @@
+{
+ "_id": "iFjBS0PtN06XVBrz",
+ "_key": "!items!iFjBS0PtN06XVBrz",
+ "name": "Steel-faced round shield",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>40 gp; +2 AC; hardness 10; 30 shield HP; Block 8; ACP −1; 15 lb. Tech: Tier 1 (Forge-dawn, crucible steel) · Engineering DC 15 · none</p>"
+  },
+  "price": 40.0,
+  "weight": {
+   "value": 15.0
+  }
+ },
+ "folder": "3f3Xj6ED5x1HLchj",
+ "sort": 85,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Shields",
+   "tech": "Tier 1 (Forge-dawn, crucible steel) · Engineering DC 15 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

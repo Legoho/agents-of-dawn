@@ -1,0 +1,28 @@
+{
+ "_id": "yBmxCukW8ivkY27P",
+ "_key": "!items!yBmxCukW8ivkY27P",
+ "name": "Rainbow road",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Heimdall (the Watchman).</em></p><p><strong>Effect:</strong> A bridge of light, 100 ft / level, across water or a chasm for 1 hour</p>"
+  },
+  "level": 5
+ },
+ "folder": "jG5yVGRXruo3KmG5",
+ "sort": 150,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "heimdall",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "a5GW2DrSXAD8DQkg",
+ "_key": "!items!a5GW2DrSXAD8DQkg",
+ "name": "Chain (10 ft)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 30 gp</p><p><strong>Weight:</strong> 2 lb</p><p><strong>Notes:</strong> Hardness 10, 5 hp</p>"
+  },
+  "price": 30.0,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 120,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

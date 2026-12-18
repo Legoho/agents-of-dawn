@@ -1,0 +1,31 @@
+{
+ "_id": "Ew72X1QSgaV0juZM",
+ "_key": "!items!Ew72X1QSgaV0juZM",
+ "name": "Seaplane (single-engine)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>40,000 gp. Fly 150 mph; carries 2; Vehicles at DC +10 to fly. Tech: Tier 3 (Lightning-age) · Engineering DC 30 with Electronics · engine fuel or rune-cells at half range</p>"
+  },
+  "price": 40000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 314,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats",
+   "tech": "Tier 3 (Lightning-age) · Engineering DC 30 with Electronics · engine fuel or rune-cells at half range",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

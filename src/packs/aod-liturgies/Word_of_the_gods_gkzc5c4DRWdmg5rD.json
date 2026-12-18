@@ -1,0 +1,29 @@
+{
+ "_id": "gkzc5c4DRWdmg5rD",
+ "_key": "!items!gkzc5c4DRWdmg5rD",
+ "name": "Word of the gods",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Foes of the enemy priesthood in 40 ft are deafened, blinded, paralysed or killed, by HD below CL [holy word / blasphemy]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> Council, Children</p>"
+  },
+  "level": 7
+ },
+ "folder": "Et2VX0Ro1g8Du3O2",
+ "sort": 108,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "council, children",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

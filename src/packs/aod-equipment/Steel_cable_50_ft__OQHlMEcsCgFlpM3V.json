@@ -1,0 +1,31 @@
+{
+ "_id": "OQHlMEcsCgFlpM3V",
+ "_key": "!items!OQHlMEcsCgFlpM3V",
+ "name": "Steel cable (50 ft)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>30 gp; 15 lb. Hardness 10, 20 hp. Tech: Tier 2 (Rune-engines, machine tools or steam mill) · Engineering DC 18 · steam at the mill</p>"
+  },
+  "price": 30.0,
+  "weight": {
+   "value": 15.0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 146,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 2 (Rune-engines, machine tools or steam mill) · Engineering DC 18 · steam at the mill",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

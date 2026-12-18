@@ -1,0 +1,29 @@
+{
+ "_id": "Emlnnvige4OEx1jz",
+ "_key": "!items!Emlnnvige4OEx1jz",
+ "name": "Hemlock (1 dose)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 30 gp</p><p><strong>Notes:</strong> Poison, ingested: Fort DC 15, 1d3 Dex per round for 6 rounds</p>"
+  },
+  "price": 30.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "BIN7MmF4P8EZ6Vw6",
+ "sort": 211,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age remedies and substances"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

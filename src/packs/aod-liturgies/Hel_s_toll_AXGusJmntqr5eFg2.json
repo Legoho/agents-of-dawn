@@ -1,0 +1,28 @@
+{
+ "_id": "AXGusJmntqr5eFg2",
+ "_key": "!items!AXGusJmntqr5eFg2",
+ "name": "Hel's toll",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Hel (Queen of the Dishonoured Dead).</em></p><p><strong>Effect:</strong> Every foe below a third of their HP dies</p>"
+  },
+  "level": 7
+ },
+ "folder": "hbPlBOFbub0vb00a",
+ "sort": 188,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "hel",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

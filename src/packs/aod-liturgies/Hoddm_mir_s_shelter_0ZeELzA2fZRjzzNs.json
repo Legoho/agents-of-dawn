@@ -1,0 +1,28 @@
+{
+ "_id": "0ZeELzA2fZRjzzNs",
+ "_key": "!items!0ZeELzA2fZRjzzNs",
+ "name": "Hoddmímir's shelter",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Yggdrasil (the World Ash).</em></p><p><strong>Effect:</strong> Shelter up to 100 creatures inside a great ash; nothing outside can harm them for nine days</p>"
+  },
+  "level": 9
+ },
+ "folder": "hryc2bdQz3cEiSED",
+ "sort": 210,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "yggdrasil",
+   "priesthood": "tree"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

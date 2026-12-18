@@ -1,0 +1,29 @@
+{
+ "_id": "NRanyjRGWSEXR2kK",
+ "_key": "!items!NRanyjRGWSEXR2kK",
+ "name": "Bone flute or lur",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> Proper kit for Perform (wind)</p>"
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "ofdCsJnXwjxomwo2",
+ "sort": 168,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Craft and trade tools"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

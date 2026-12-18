@@ -1,0 +1,29 @@
+{
+ "_id": "zV1wdIGc3lNJt89E",
+ "_key": "!items!zV1wdIGc3lNJt89E",
+ "name": "Angelica root",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 sp</p><p><strong>Notes:</strong> +2 Fort against disease for a day; a sailor's staple</p>"
+  },
+  "price": 0.5,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "BIN7MmF4P8EZ6Vw6",
+ "sort": 202,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age remedies and substances"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "T1kA1lmW0ybIynAe",
+ "_key": "!items!T1kA1lmW0ybIynAe",
+ "name": "Send home",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> One creature from another of the Nine Worlds returns there (Will negates) [dismissal]</p><p><strong>Lists:</strong> G · S4</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 4
+ },
+ "folder": "xStahmmUOz97HkNW",
+ "sort": 66,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G · S4",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

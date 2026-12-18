@@ -1,0 +1,27 @@
+{
+ "_id": "XJy7lJxIHX6GJbZu",
+ "_key": "!items!XJy7lJxIHX6GJbZu",
+ "name": "Zealot",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Divine</em></p><p><strong>Prerequisites:</strong> Ordained (Asgardian Council or Children of the End)</p><p><strong>Benefit:</strong> Your Hated foe bonus is +2. You are a zealot: parley never works on you, and Wanderers know it on sight</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 430,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Divine"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

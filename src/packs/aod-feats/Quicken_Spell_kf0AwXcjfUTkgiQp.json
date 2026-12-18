@@ -1,0 +1,27 @@
+{
+ "_id": "kf0AwXcjfUTkgiQp",
+ "_key": "!items!kf0AwXcjfUTkgiQp",
+ "name": "Quicken Spell",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Metamagic feat</em></p><p><strong>Increase:</strong> +4</p><p><strong>Effect:</strong> Cast, or fire the stave, as a swift action; once per round</p><p><strong>Tradition:</strong> All</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "y5KaBvKbskHhDFXH",
+ "sort": 1290,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "metamagic",
+   "group": ""
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

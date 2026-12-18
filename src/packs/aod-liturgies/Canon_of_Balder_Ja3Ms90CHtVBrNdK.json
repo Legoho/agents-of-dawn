@@ -1,0 +1,16 @@
+{
+ "_id": "Ja3Ms90CHtVBrNdK",
+ "_key": "!folders!Ja3Ms90CHtVBrNdK",
+ "name": "Canon of Balder",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 108,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

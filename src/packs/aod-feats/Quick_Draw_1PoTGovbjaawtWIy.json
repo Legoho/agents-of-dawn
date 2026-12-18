@@ -1,0 +1,27 @@
+{
+ "_id": "1PoTGovbjaawtWIy",
+ "_key": "!items!1PoTGovbjaawtWIy",
+ "name": "Quick Draw",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Ranged and thrown</em></p><p><strong>Prerequisites:</strong> BAB +1</p><p><strong>Benefit:</strong> Draw a weapon as a free action; throw weapons at your full attack rate</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 970,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Ranged and thrown"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

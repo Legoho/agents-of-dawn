@@ -1,0 +1,29 @@
+{
+ "_id": "LGP2fTc0LOR0VXZS",
+ "_key": "!items!LGP2fTc0LOR0VXZS",
+ "name": "Skin-rune needles and soot-ink",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 10 gp</p><p><strong>Notes:</strong> Rune-Warrior's tattooing kit; 10 uses</p>"
+  },
+  "price": 10.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "qLg3nELMCuC0xVG4",
+ "sort": 176,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Rune magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

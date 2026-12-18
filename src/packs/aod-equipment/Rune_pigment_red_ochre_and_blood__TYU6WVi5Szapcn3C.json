@@ -1,0 +1,29 @@
+{
+ "_id": "TYU6WVi5Szapcn3C",
+ "_key": "!items!TYU6WVi5Szapcn3C",
+ "name": "Rune pigment (red ochre and blood)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 sp/use</p><p><strong>Notes:</strong> Colours a finished carving; tradition holds that unreddened runes are weak</p>"
+  },
+  "price": 0.1,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "qLg3nELMCuC0xVG4",
+ "sort": 172,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Rune magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

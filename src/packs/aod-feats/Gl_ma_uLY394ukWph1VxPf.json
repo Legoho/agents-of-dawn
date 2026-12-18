@@ -1,0 +1,27 @@
+{
+ "_id": "uLY394ukWph1VxPf",
+ "_key": "!items!uLY394ukWph1VxPf",
+ "name": "Glíma",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Weapons and style</em></p><p><strong>Prerequisites:</strong> Dex 13 or Str 13</p><p><strong>Benefit:</strong> Unarmed strikes do not provoke and deal lethal damage (1d4 for Medium); +2 on grapple and trip while unarmed</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 800,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Weapons and style"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

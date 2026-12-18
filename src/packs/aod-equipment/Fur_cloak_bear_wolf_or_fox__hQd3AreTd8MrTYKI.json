@@ -1,0 +1,29 @@
+{
+ "_id": "hQd3AreTd8MrTYKI",
+ "_key": "!items!hQd3AreTd8MrTYKI",
+ "name": "Fur cloak (bear, wolf or fox)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 15 gp</p><p><strong>Weight:</strong> 6 lb</p><p><strong>Notes:</strong> +2 Fort against cold</p>"
+  },
+  "price": 15.0,
+  "weight": {
+   "value": 6.0
+  }
+ },
+ "folder": "EoXplg54Kk9WWTUM",
+ "sort": 235,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

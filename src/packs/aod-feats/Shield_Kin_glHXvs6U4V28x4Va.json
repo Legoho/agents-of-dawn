@@ -1,0 +1,27 @@
+{
+ "_id": "glHXvs6U4V28x4Va",
+ "_key": "!items!glHXvs6U4V28x4Va",
+ "name": "Shield-Kin",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Shield wall and the line</em></p><p><strong>Prerequisites:</strong> Shield proficiency</p><p><strong>Benefit:</strong> In a shield wall beside a partner, the wall's AC bonus can reach +3 instead of +2, and you lock shields with each other as a free action</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1310,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Shield wall and the line"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

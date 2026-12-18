@@ -1,0 +1,27 @@
+{
+ "_id": "9SFqyren4ZiRxJBl",
+ "_key": "!items!9SFqyren4ZiRxJBl",
+ "name": "Guarded Name",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Skills and lore</em></p><p><strong>Prerequisites:</strong> Wis 13</p><p><strong>Benefit:</strong> A creature using your true name, or a fragment of it, gets only half its usual bonus against you; +4 on saves against being dazed by your spoken name</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 200,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Skills and lore"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

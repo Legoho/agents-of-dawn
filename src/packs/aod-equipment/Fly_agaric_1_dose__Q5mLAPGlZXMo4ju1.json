@@ -1,0 +1,29 @@
+{
+ "_id": "Q5mLAPGlZXMo4ju1",
+ "_key": "!items!Q5mLAPGlZXMo4ju1",
+ "name": "Fly agaric (1 dose)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 10 gp</p><p><strong>Notes:</strong> Poison, ingested: Fort DC 13, nausea 1 hour. Legend links it to berserkers; it gives no rage</p>"
+  },
+  "price": 10.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "BIN7MmF4P8EZ6Vw6",
+ "sort": 209,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age remedies and substances"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

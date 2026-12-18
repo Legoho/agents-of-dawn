@@ -1,0 +1,29 @@
+{
+ "_id": "BbHhaL5YqxD1dd8M",
+ "_key": "!items!BbHhaL5YqxD1dd8M",
+ "name": "Backpack (leather or wicker)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp</p><p><strong>Weight:</strong> 2 lb</p>"
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 88,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

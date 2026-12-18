@@ -1,0 +1,32 @@
+{
+ "_id": "3SI9NKomePLWIe1s",
+ "_key": "!items!3SI9NKomePLWIe1s",
+ "name": "Fire-pot (distilled spirit and pitch)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>20 gp; 2d6 fire in a 5-ft burst; Reflex DC 13 half; thrown 10 ft. Tech: Tier 1 (Forge-dawn, distillation) · Science DC 15 · none</p><p><em>Built and sold normally where the local tier is at least the listed tier; elsewhere see the tier gate.</em></p>"
+  },
+  "price": 20.0,
+  "weight": {
+   "value": 0
+  },
+  "subType": "exotic"
+ },
+ "folder": "GYSkNfBQuKb7jtz3",
+ "sort": 35,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made weapons",
+   "tech": "Tier 1 (Forge-dawn, distillation) · Science DC 15 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

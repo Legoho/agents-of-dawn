@@ -1,0 +1,29 @@
+{
+ "_id": "L5G346AGOnX7jub0",
+ "_key": "!items!L5G346AGOnX7jub0",
+ "name": "Ground-shatter",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> A 80-ft area quakes: buildings fall, creatures are knocked prone [earthquake]</p><p><strong>Lists:</strong> G W</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 8
+ },
+ "folder": "iCtmItSs7TxBAG9I",
+ "sort": 111,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

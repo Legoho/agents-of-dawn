@@ -1,0 +1,31 @@
+{
+ "_id": "6fXrTFSd7Kr3q4MB",
+ "_key": "!items!6fXrTFSd7Kr3q4MB",
+ "name": "Digital camera",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>600 gp. +2 Investigation on a photographed scene; 300 photos per charge. Copy: Tier 3 for a glass-plate camera; Tier 4 for a digital one</p><p><em>Electronics run until their battery is empty. After that they need power: a hopper's charger with a Tier 3 generator, a rune-cell wired in with Electronics (DC 15, improvised −2), or a solar charger if someone carried one.</em></p>"
+  },
+  "price": 600.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "9XOeMtIDnaw7saMF",
+ "sort": 333,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Electronic relics",
+   "tech": null,
+   "copy": "Tier 3 for a glass-plate camera; Tier 4 for a digital one"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

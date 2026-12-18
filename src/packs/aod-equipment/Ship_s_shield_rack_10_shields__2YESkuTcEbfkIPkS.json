@@ -1,0 +1,34 @@
+{
+ "_id": "2YESkuTcEbfkIPkS",
+ "_key": "!items!2YESkuTcEbfkIPkS",
+ "name": "Ship's shield-rack (10 shields)",
+ "type": "equipment",
+ "img": "icons/equipment/chest/breastplate-scale-grey.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp</p><p><strong>Weight:</strong> 20 lb</p>"
+  },
+  "subType": "shield",
+  "armor": {
+   "value": 0,
+   "acp": 0
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 20.0
+  }
+ },
+ "folder": "3f3Xj6ED5x1HLchj",
+ "sort": 84,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Shields"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

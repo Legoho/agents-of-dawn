@@ -1,0 +1,27 @@
+{
+ "_id": "UgqoKGIzdqdvWr6M",
+ "_key": "!items!UgqoKGIzdqdvWr6M",
+ "name": "Overlapping Rims",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Shield wall and the line</em></p><p><strong>Prerequisites:</strong> Shield Focus</p><p><strong>Benefit:</strong> You can shield block for an adjacent partner who is hit. Shield-Maidens can already do this; for them, the block costs no immediate action once per round</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1320,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Shield wall and the line"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

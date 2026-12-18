@@ -1,0 +1,29 @@
+{
+ "_id": "sXqJR3EsVpb42uGx",
+ "_key": "!items!sXqJR3EsVpb42uGx",
+ "name": "Fire arrows (5)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> 1d4 fire extra; need a flame to light</p>"
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "vLugInkU5rgIcZLw",
+ "sort": 48,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ammunition"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

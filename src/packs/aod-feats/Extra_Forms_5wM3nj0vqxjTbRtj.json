@@ -1,0 +1,27 @@
+{
+ "_id": "5wM3nj0vqxjTbRtj",
+ "_key": "!items!5wM3nj0vqxjTbRtj",
+ "name": "Extra Forms",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Name</em></p><p><strong>Prerequisites:</strong> Name caster</p><p><strong>Benefit:</strong> Learn two more Forms of tiers you can cast. You can take this feat more than once</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 340,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Name"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

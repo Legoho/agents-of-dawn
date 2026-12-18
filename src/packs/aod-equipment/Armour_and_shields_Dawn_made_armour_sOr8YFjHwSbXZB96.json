@@ -1,0 +1,16 @@
+{
+ "_id": "sOr8YFjHwSbXZB96",
+ "_key": "!folders!sOr8YFjHwSbXZB96",
+ "name": "Armour and shields — Dawn-made armour",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 70,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

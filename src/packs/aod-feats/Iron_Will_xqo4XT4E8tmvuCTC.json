@@ -1,0 +1,27 @@
+{
+ "_id": "xqo4XT4E8tmvuCTC",
+ "_key": "!items!xqo4XT4E8tmvuCTC",
+ "name": "Iron Will",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Body and grit</em></p><p><strong>Benefit:</strong> +2 on Will saves</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 10,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Body and grit"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

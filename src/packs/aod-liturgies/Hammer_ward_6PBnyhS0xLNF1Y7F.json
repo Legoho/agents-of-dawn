@@ -1,0 +1,28 @@
+{
+ "_id": "6PBnyhS0xLNF1Y7F",
+ "_key": "!items!6PBnyhS0xLNF1Y7F",
+ "name": "Hammer-ward",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Thor (Midgard's Warder).</em></p><p><strong>Effect:</strong> Allies gain resistance to lightning and +2 to hit</p>"
+  },
+  "level": 3
+ },
+ "folder": "cbAukGaBobAF3YPR",
+ "sort": 134,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "thor",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

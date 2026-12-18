@@ -1,0 +1,30 @@
+{
+ "_id": "bQ8NlBrMW9QGdwH0",
+ "_key": "!items!bQ8NlBrMW9QGdwH0",
+ "name": "Bolas (ice-hunter's)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 gp</p><p><strong>Damage:</strong> 1d4</p><p><strong>Crit:</strong> ×2</p><p><strong>Range:</strong> 10 ft</p><p><strong>Weight:</strong> 2 lb</p><p><strong>Type:</strong> B</p><p><strong>Traits:</strong> Thrown trip attempt</p>"
+  },
+  "subType": "exotic",
+  "price": 5.0,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "BuSsUBhE77LFfwM2",
+ "sort": 28,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Exotic weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

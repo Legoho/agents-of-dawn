@@ -1,0 +1,29 @@
+{
+ "_id": "gdf8w1onMxPc4qqP",
+ "_key": "!items!gdf8w1onMxPc4qqP",
+ "name": "Fish oil (1 pint)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 sp</p><p><strong>Weight:</strong> 1 lb</p>"
+  },
+  "price": 0.1,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 98,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

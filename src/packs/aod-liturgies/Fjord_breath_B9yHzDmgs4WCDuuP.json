@@ -1,0 +1,29 @@
+{
+ "_id": "B9yHzDmgs4WCDuuP",
+ "_key": "!items!B9yHzDmgs4WCDuuP",
+ "name": "Fjord-breath",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Up to one creature / level breathe water for 2 hours / level [water breathing]</p><p><strong>Lists:</strong> G W</p><p><strong>Priesthood:</strong> Children, Tree</p>"
+  },
+  "level": 3
+ },
+ "folder": "iG0B9rJo8uAVtY5s",
+ "sort": 48,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W",
+   "priesthood": "children, tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

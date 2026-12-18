@@ -1,0 +1,28 @@
+{
+ "_id": "AXYAT7JUOj7yDAb8",
+ "_key": "!items!AXYAT7JUOj7yDAb8",
+ "name": "Tree-road",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Yggdrasil (the World Ash).</em></p><p><strong>Effect:</strong> Step into one tree and out of another within 100 miles / level</p>"
+  },
+  "level": 7
+ },
+ "folder": "hryc2bdQz3cEiSED",
+ "sort": 209,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "yggdrasil",
+   "priesthood": "tree"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

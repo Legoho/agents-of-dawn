@@ -1,0 +1,27 @@
+{
+ "_id": "hGOfCRE7bhSGUHNw",
+ "_key": "!items!hGOfCRE7bhSGUHNw",
+ "name": "Pack Hunters",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Warband</em></p><p><strong>Prerequisites:</strong> BAB +4</p><p><strong>Benefit:</strong> When you flank a foe with a partner, your first hit each round deals +1d6 damage</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1380,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Warband"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

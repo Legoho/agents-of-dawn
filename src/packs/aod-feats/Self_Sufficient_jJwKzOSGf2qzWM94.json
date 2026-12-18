@@ -1,0 +1,27 @@
+{
+ "_id": "jJwKzOSGf2qzWM94",
+ "_key": "!items!jJwKzOSGf2qzWM94",
+ "name": "Self-Sufficient",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Skills and lore</em></p><p><strong>Benefit:</strong> +2 on Heal and Survival</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 150,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Skills and lore"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

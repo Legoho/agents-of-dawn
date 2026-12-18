@@ -1,0 +1,29 @@
+{
+ "_id": "wz06ephNao0WGvpb",
+ "_key": "!items!wz06ephNao0WGvpb",
+ "name": "Signal horn (lur)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 3 gp</p><p><strong>Weight:</strong> 2 lb</p><p><strong>Notes:</strong> Heard 2 miles in calm weather</p>"
+  },
+  "price": 3.0,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 124,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

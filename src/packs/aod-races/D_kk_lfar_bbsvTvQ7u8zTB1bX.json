@@ -1,0 +1,26 @@
+{
+ "_id": "bbsvTvQ7u8zTB1bX",
+ "_key": "!items!bbsvTvQ7u8zTB1bX",
+ "name": "Dökkálfar",
+ "type": "race",
+ "img": "icons/environment/people/group.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>8 race points.</em></p><p>Dökkálfar are the dark elves who dwell down in the earth: stealthy, watchful, uneasy in daylight. Snorri sets them against the light elves and calls them blacker than pitch, unlike them in nature. The sources say little more, which leaves room for the book to define them.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (álfr)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Dex, +2 Wis, –2 Cha</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Álfamál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Deep minds (elven immunities)</td>\n<td>Immune to magical sleep; +2 saves vs enchantment</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Stealth</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Stonecunning</td>\n<td>+2 Perception vs stonework; automatic check within 10 ft.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Pitch-black <em>(gift)</em></td>\n<td>1/day: darkness (tier 2)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Darkvision</td>\n<td>60 ft.</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Light sensitivity</td>\n<td>Dazzled in bright light</td>\n<td>–1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>8</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Namespeaker. Alternate reward: +1/2 on Stealth checks per level.</p>"
+  },
+  "size": "med"
+ },
+ "folder": null,
+ "sort": 3000,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "rp": 8
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

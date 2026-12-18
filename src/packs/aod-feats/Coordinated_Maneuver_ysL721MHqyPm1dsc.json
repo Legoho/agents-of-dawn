@@ -1,0 +1,27 @@
+{
+ "_id": "ysL721MHqyPm1dsc",
+ "_key": "!items!ysL721MHqyPm1dsc",
+ "name": "Coordinated Maneuver",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Warband</em></p><p><strong>Benefit:</strong> +2 on a maneuver against a foe a partner tried the same maneuver on this round</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1410,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Warband"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

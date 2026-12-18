@@ -1,0 +1,31 @@
+{
+ "_id": "fZ93Fy0eDeyHeiNo",
+ "_key": "!items!fZ93Fy0eDeyHeiNo",
+ "name": "Ballpoint pen",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>10 gp. Writes about 3 miles of text. Copy: Tier 2 (Rune-engines, machine tools)</p>"
+  },
+  "price": 10.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ojBd6gQfdrmq6pAs",
+ "sort": 319,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Pocket relics",
+   "tech": null,
+   "copy": "Tier 2 (Rune-engines, machine tools)"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

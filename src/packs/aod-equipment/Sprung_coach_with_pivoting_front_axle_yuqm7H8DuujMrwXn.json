@@ -1,0 +1,31 @@
+{
+ "_id": "yuqm7H8DuujMrwXn",
+ "_key": "!items!yuqm7H8DuujMrwXn",
+ "name": "Sprung coach with pivoting front axle",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>300 gp. 40 ft; carries 6; no Fort save against fatigue on long trips. Tech: Tier 1 (Forge-dawn, crucible steel) · Engineering DC 18 · horses</p>"
+  },
+  "price": 300.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "p4lRmlZtz95BtL65",
+ "sort": 292,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Land vehicles",
+   "tech": "Tier 1 (Forge-dawn, crucible steel) · Engineering DC 18 · horses",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "m6HeK7GB7aXIhW6o",
+ "_key": "!items!m6HeK7GB7aXIhW6o",
+ "name": "Oath-ring (temple ring)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 50 gp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> Oaths sworn on it are binding at the Thing; not an Oathsworn's personal oath-ring</p>"
+  },
+  "price": 50.0,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "x4CCfm9dLm4SJHOx",
+ "sort": 185,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Divine magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

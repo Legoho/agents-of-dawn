@@ -1,0 +1,28 @@
+{
+ "_id": "i7Sy2aH23Q6VO7sV",
+ "_key": "!items!i7Sy2aH23Q6VO7sV",
+ "name": "Pack-hunger",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Fenrir (the Bound Wolf).</em></p><p><strong>Effect:</strong> Allies in 30 ft gain +2 damage and count as flanking any foe two of them threaten</p>"
+  },
+  "level": 3
+ },
+ "folder": "FLoXK8Jo2P79YBB9",
+ "sort": 177,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "fenrir",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

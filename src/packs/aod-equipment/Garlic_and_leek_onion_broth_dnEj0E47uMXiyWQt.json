@@ -1,0 +1,29 @@
+{
+ "_id": "dnEj0E47uMXiyWQt",
+ "_key": "!items!dnEj0E47uMXiyWQt",
+ "name": "Garlic and leek-onion broth",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 sp</p><p><strong>Notes:</strong> The old wound test: smelling it from a belly wound means the gut is cut; +2 Healing to judge a Wound</p>"
+  },
+  "price": 0.1,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "BIN7MmF4P8EZ6Vw6",
+ "sort": 203,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age remedies and substances"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

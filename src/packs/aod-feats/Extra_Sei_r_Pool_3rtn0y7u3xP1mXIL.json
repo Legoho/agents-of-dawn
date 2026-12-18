@@ -1,0 +1,27 @@
+{
+ "_id": "3rtn0y7u3xP1mXIL",
+ "_key": "!items!3rtn0y7u3xP1mXIL",
+ "name": "Extra Seiðr-Pool",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Class support</em></p><p><strong>Prerequisites:</strong> Seiðr-pool</p><p><strong>Benefit:</strong> +2 points in your seiðr-pool</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 560,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Class support"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

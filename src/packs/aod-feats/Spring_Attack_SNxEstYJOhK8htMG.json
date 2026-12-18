@@ -1,0 +1,27 @@
+{
+ "_id": "SNxEstYJOhK8htMG",
+ "_key": "!items!SNxEstYJOhK8htMG",
+ "name": "Spring Attack",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Mobility and reflexes</em></p><p><strong>Prerequisites:</strong> Mobility, BAB +4</p><p><strong>Benefit:</strong> Move, attack once and keep moving; the target cannot take an AoO on you</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 1010,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Mobility and reflexes"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

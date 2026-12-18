@@ -1,0 +1,31 @@
+{
+ "_id": "nJ6CJMrx44Cb3yFI",
+ "_key": "!items!nJ6CJMrx44Cb3yFI",
+ "name": "Iron-hulled screw steamer with radio",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>60,000 gp. Crew 25; 300 tons; 12 mph; Hardness 10 hull. Tech: Tier 3 (Lightning-age, radio) · Engineering DC 28 · steam and generator</p>"
+  },
+  "price": 60000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 313,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats",
+   "tech": "Tier 3 (Lightning-age, radio) · Engineering DC 28 · steam and generator",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

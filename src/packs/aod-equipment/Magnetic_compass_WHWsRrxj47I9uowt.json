@@ -1,0 +1,31 @@
+{
+ "_id": "WHWsRrxj47I9uowt",
+ "_key": "!items!WHWsRrxj47I9uowt",
+ "name": "Magnetic compass",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>25 gp. +2 Survival and Seafaring to keep direction; useless near rune-iron. Tech: Tier 1 (Forge-dawn) · Science DC 15 · none</p>"
+  },
+  "price": 25.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 137,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 1 (Forge-dawn) · Science DC 15 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

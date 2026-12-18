@@ -1,0 +1,27 @@
+{
+ "_id": "eeBJJzpM29krvTUT",
+ "_key": "!items!eeBJJzpM29krvTUT",
+ "name": "Shield Focus",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Shields</em></p><p><strong>Prerequisites:</strong> Shield proficiency</p><p><strong>Benefit:</strong> +1 to your shield's AC bonus (doubled with the rest when you raise it)</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 600,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Shields"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

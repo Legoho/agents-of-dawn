@@ -1,0 +1,26 @@
+{
+ "_id": "4JcDK0HNGp3lkQ8y",
+ "_key": "!items!4JcDK0HNGp3lkQ8y",
+ "name": "Vanirborn",
+ "type": "race",
+ "img": "icons/environment/people/group.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>9 race points.</em></p><p>Vanirborn descend from the Vanir, gods of harvest, sea and seiðr, and are natural Namespeakers and seers. Ynglinga saga says Freyja first taught seiðr to the Æsir. At Ragnarök Freyr fell to Surtr, and Vafþrúdnismál says Njörðr would go home to the Vanir at the end of the age. Their children were left behind in Midgard.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Outsider (native); darkvision 60 ft. included</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Flexible: +2 Wis, +2 Cha</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Vanamál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Seiðr-gift <em>(adapted)</em></td>\n<td>1/day, when you cast a Name spell, gain 1 less Strain (minimum 0)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Fate-sight (skill bonus)</td>\n<td>+2 Sense Motive</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p>Seiðr-gift is priced like a 2-RP lesser magical trait. Playtest it against Namespeaker Strain.</p>\n<p><strong>Favored class:</strong> Seiðr-seer. Alternate reward: +1/2 on Sense Motive checks per level.</p>"
+  },
+  "size": "med"
+ },
+ "folder": null,
+ "sort": 5000,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "rp": 9
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

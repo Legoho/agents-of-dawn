@@ -1,0 +1,29 @@
+{
+ "_id": "CC5WraKJzJv5dSx3",
+ "_key": "!items!CC5WraKJzJv5dSx3",
+ "name": "Skis and pole",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 3 gp</p><p><strong>Weight:</strong> 10 lb</p><p><strong>Notes:</strong> Double overland speed on snow</p>"
+  },
+  "price": 3.0,
+  "weight": {
+   "value": 10.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 106,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

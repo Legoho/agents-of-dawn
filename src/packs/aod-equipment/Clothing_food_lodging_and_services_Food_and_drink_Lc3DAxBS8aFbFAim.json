@@ -1,0 +1,16 @@
+{
+ "_id": "Lc3DAxBS8aFbFAim",
+ "_key": "!folders!Lc3DAxBS8aFbFAim",
+ "name": "Clothing, food, lodging and services — Food and drink",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 244,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

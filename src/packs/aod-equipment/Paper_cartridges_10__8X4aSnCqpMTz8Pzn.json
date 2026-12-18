@@ -1,0 +1,29 @@
+{
+ "_id": "8X4aSnCqpMTz8Pzn",
+ "_key": "!items!8X4aSnCqpMTz8Pzn",
+ "name": "Paper cartridges (10)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 15 gp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> Faster reload (one step); Tech: Tier 2 (gunpowder) · Science DC 15</p>"
+  },
+  "price": 15.0,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "vLugInkU5rgIcZLw",
+ "sort": 53,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ammunition"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

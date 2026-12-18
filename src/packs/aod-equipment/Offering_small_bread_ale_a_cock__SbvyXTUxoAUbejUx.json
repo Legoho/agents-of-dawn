@@ -1,0 +1,29 @@
+{
+ "_id": "SbvyXTUxoAUbejUx",
+ "_key": "!items!SbvyXTUxoAUbejUx",
+ "name": "Offering, small (bread, ale, a cock)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 sp</p><p><strong>Notes:</strong> A petition's courtesy</p>"
+  },
+  "price": 0.5,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "x4CCfm9dLm4SJHOx",
+ "sort": 186,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Divine magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

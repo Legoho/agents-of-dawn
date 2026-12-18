@@ -1,0 +1,29 @@
+{
+ "_id": "Etm6hKaKiTP3EjAD",
+ "_key": "!items!Etm6hKaKiTP3EjAD",
+ "name": "Hallowed edge",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> One weapon gains +1 to hit and damage for 1 min / level [magic weapon]</p><p><strong>Lists:</strong> G · O1 · S1</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 1
+ },
+ "folder": "wJjADTJM5jPsSMPW",
+ "sort": 16,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G · O1 · S1",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

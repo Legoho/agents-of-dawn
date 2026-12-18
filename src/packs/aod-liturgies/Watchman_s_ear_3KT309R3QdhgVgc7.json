@@ -1,0 +1,28 @@
+{
+ "_id": "3KT309R3QdhgVgc7",
+ "_key": "!items!3KT309R3QdhgVgc7",
+ "name": "Watchman's ear",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Heimdall (the Watchman).</em></p><p><strong>Effect:</strong> Hear as if 10 times closer for 1 min</p>"
+  },
+  "level": 0
+ },
+ "folder": "jG5yVGRXruo3KmG5",
+ "sort": 148,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "heimdall",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

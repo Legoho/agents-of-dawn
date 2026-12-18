@@ -1,0 +1,29 @@
+{
+ "_id": "elJzQnRchMKresrU",
+ "_key": "!items!elJzQnRchMKresrU",
+ "name": "Feast clothes (blue-dyed wool, silver brooch)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 25 gp</p><p><strong>Weight:</strong> 5 lb</p><p><strong>Notes:</strong> Blue is the colour of wealth — and of a man going to kill</p>"
+  },
+  "price": 25.0,
+  "weight": {
+   "value": 5.0
+  }
+ },
+ "folder": "EoXplg54Kk9WWTUM",
+ "sort": 239,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

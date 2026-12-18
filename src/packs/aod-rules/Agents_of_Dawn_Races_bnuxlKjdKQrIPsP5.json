@@ -1,0 +1,477 @@
+{
+ "_id": "bnuxlKjdKQrIPsP5",
+ "_key": "!journal!bnuxlKjdKQrIPsP5",
+ "name": "Agents of Dawn — Races",
+ "pages": [
+  {
+   "_id": "day0CLu4eUkEY9Rf",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.day0CLu4eUkEY9Rf",
+   "name": "How races are built",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Agents of Dawn has 19 playable races, each built with the PF1e Advanced Race Guide race-point (RP) system. Eighteen are standard races (7–10 RP); the Einherjar are the one advanced race (15 RP).</p>\n<p><strong>Budget.</strong> Standard races cost 1–10 RP and take at most 3 traits per category. Advanced races cost 11–20 RP and take at most 4. The PF1e core races sit at 9–11 RP, so 7–10 keeps these in the same band.</p>\n<p><strong>Ability scores.</strong> Physical = Str, Dex, Con. Mental = Int, Wis, Cha. Standard modifiers (+2 physical, +2 mental, –2 any) cost 0 RP; Flexible (+2 to any two) costs 2 RP; Human heritage (+2 to one, humans only) costs 0 RP.</p>\n<p><strong>Sources.</strong> Every race comes from the Poetic Edda, Snorri's Prose Edda or the sagas. The two Small races, Nissar and Huldufólk, come from later Scandinavian folklore, because the myths have no small folk. Regenerating trolls are still left out. Aesterlar are the one race invented for the book.</p>\n<p><strong>Racial gifts.</strong> PF1e spell-like abilities become <em>gifts</em>. A gift works like a spell of the stated tier but needs no Strain, no carving and no Favor. It needs no voice unless it says so. Save DC = 10 + tier + Cha modifier; caster level = character level.</p>\n<p><strong>Adapted traits.</strong> Traits marked <em>(adapted)</em> are ARG traits reworded for Agents of Dawn rules (Strain, Inscription, Glory, voice) and priced against the nearest ARG trait.</p>\n<p><strong>Favored class.</strong> Each race has one favored class. A level in it gives the PF1e reward (+1 hp or +1 skill rank) or the race's alternate reward. Humans may pick any class as favored.</p>"
+   },
+   "sort": 200000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "Ev7Lqq6zqrrzwPcN",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.Ev7Lqq6zqrrzwPcN",
+   "name": "Races at a glance",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Race</th>\n<th>RP</th>\n<th>Size</th>\n<th>Type</th>\n<th>Ability modifiers</th>\n<th>Favored class</th>\n<th>Mythic source</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Humans of Midgard</td>\n<td>9</td>\n<td>Medium</td>\n<td>Humanoid (human)</td>\n<td>+2 any one</td>\n<td>Any</td>\n<td>Askr and Embla; Líf and Lífþrasir</td>\n</tr>\n<tr>\n<td>Dvergar</td>\n<td>9</td>\n<td>Medium</td>\n<td>Humanoid (dvergr)</td>\n<td>+2 Con, +2 Int, –2 Cha</td>\n<td>Rune Carver</td>\n<td>Völuspá, Alvíssmál, Gylfaginning</td>\n</tr>\n<tr>\n<td>Ljósálfar</td>\n<td>8</td>\n<td>Medium</td>\n<td>Humanoid (álfr)</td>\n<td>+2 Dex, +2 Cha, –2 Con</td>\n<td>Wanderer</td>\n<td>Gylfaginning, Grímnismál</td>\n</tr>\n<tr>\n<td>Dökkálfar</td>\n<td>8</td>\n<td>Medium</td>\n<td>Humanoid (álfr)</td>\n<td>+2 Dex, +2 Wis, –2 Cha</td>\n<td>Namespeaker</td>\n<td>Gylfaginning</td>\n</tr>\n<tr>\n<td>Jötunborn</td>\n<td>9</td>\n<td>Medium</td>\n<td>Humanoid (giant)</td>\n<td>+2 Str, +2 Wis, –2 Dex</td>\n<td>Skald</td>\n<td>Vafþrúðnismál; giant mothers of the gods</td>\n</tr>\n<tr>\n<td>Vanirborn</td>\n<td>9</td>\n<td>Medium</td>\n<td>Outsider (native)</td>\n<td>+2 Wis, +2 Cha</td>\n<td>Seiðr-seer</td>\n<td>Ynglinga saga, Vafþrúðnismál</td>\n</tr>\n<tr>\n<td>Hel-touched</td>\n<td>8</td>\n<td>Medium</td>\n<td>Humanoid (hel-touched)</td>\n<td>+2 Con, +2 Wis, –2 Cha</td>\n<td>Goði / Gyðja</td>\n<td>Gylfaginning, Baldrs draumar</td>\n</tr>\n<tr>\n<td>Múspell-born</td>\n<td>8</td>\n<td>Medium</td>\n<td>Outsider (native)</td>\n<td>+2 Con, +2 Cha, –2 Wis</td>\n<td>Berserker</td>\n<td>Völuspá, Gylfaginning</td>\n</tr>\n<tr>\n<td>Rime-born</td>\n<td>7</td>\n<td>Medium</td>\n<td>Humanoid (giant)</td>\n<td>+2 Con, +2 Int, –2 Cha</td>\n<td>Rune-Warrior</td>\n<td>Gylfaginning, Vafþrúðnismál</td>\n</tr>\n<tr>\n<td>Ylfingar</td>\n<td>9</td>\n<td>Medium</td>\n<td>Humanoid (human, shapechanger)</td>\n<td>+2 Str, +2 Wis, –2 Cha</td>\n<td>Berserker</td>\n<td>Völsunga saga, Helgakviða</td>\n</tr>\n<tr>\n<td>Marbendlar</td>\n<td>8</td>\n<td>Medium</td>\n<td>Humanoid (aquatic)</td>\n<td>+2 Con, +2 Wis, –2 Cha</td>\n<td>Seiðr-seer</td>\n<td>Landnámabók, Hálfs saga</td>\n</tr>\n<tr>\n<td>Hálftröll</td>\n<td>9</td>\n<td>Medium</td>\n<td>Humanoid (giant)</td>\n<td>+2 Str, +2 Con</td>\n<td>Shield-Maiden / Huskarl</td>\n<td>Egils saga, Ketils saga hængs</td>\n</tr>\n<tr>\n<td>Nissar</td>\n<td>7</td>\n<td>Small</td>\n<td>Fey</td>\n<td>+2 Dex, +2 Wis, –2 Str</td>\n<td>Wanderer</td>\n<td>Scandinavian folklore (nisse, tomte)</td>\n</tr>\n<tr>\n<td>Huldufólk</td>\n<td>7</td>\n<td>Small</td>\n<td>Fey</td>\n<td>+2 Dex, +2 Cha, –2 Con</td>\n<td>Namespeaker</td>\n<td>Icelandic folklore</td>\n</tr>\n<tr>\n<td>Draugr</td>\n<td>9</td>\n<td>Medium</td>\n<td>Humanoid (draugr, half-undead)</td>\n<td>+2 Str, +2 Cha, –2 Dex</td>\n<td>Goði / Gyðja</td>\n<td>Grettis saga, Eyrbyggja saga</td>\n</tr>\n<tr>\n<td>Valkyrie-born</td>\n<td>9</td>\n<td>Medium</td>\n<td>Outsider (native)</td>\n<td>+2 Dex, +2 Cha, –2 Con</td>\n<td>Shield-Maiden / Huskarl</td>\n<td>Helgi poems, Völsunga saga, Völundarkviða</td>\n</tr>\n<tr>\n<td>Dwarf-wrought</td>\n<td>10</td>\n<td>Medium</td>\n<td>Humanoid (dwarf-wrought, half-construct)</td>\n<td>+2 Str, +2 Int, –2 Cha</td>\n<td>Rune-Warrior</td>\n<td>Skáldskaparmál</td>\n</tr>\n<tr>\n<td>Aesterlar</td>\n<td>10</td>\n<td>Medium</td>\n<td>Humanoid (dragon-blooded álfr)</td>\n<td>+2 Str, +2 Cha</td>\n<td>Rune Carver</td>\n<td>Invented for the book (Founding of Dawn)</td>\n</tr>\n<tr>\n<td>Einherjar (advanced)</td>\n<td>15</td>\n<td>Medium</td>\n<td>Outsider (native)</td>\n<td>+2 Str, +2 Con</td>\n<td>Oathsworn</td>\n<td>Gylfaginning, Vafþrúðnismál</td>\n</tr>\n</tbody>\n</table>\n<p>Every race speaks Norse, plus its own tongue where one exists.</p>"
+   },
+   "sort": 300000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "riaEZ0x6wJLVxLM6",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.riaEZ0x6wJLVxLM6",
+   "name": "Humans of Midgard (9 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Humans are the adaptable baseline race, built exactly as PF1e humans. In the myths, Odin and his brothers shaped the first pair, Askr and Embla, from two trees on the shore. Two humans, Líf and Lífþrasir, hid in Hoddmímir's wood through Ragnarök and repopulated the world. Midgard's people can trace their line to that pair.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (human)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Human heritage: +2 to any one</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Linguist: Norse + any one; bonus languages: any</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Flexible bonus feat</td>\n<td>One extra feat at 1st level</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Skilled</td>\n<td>+1 skill rank per level</td>\n<td>4</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> any one, chosen at 1st level. Humans take only the standard reward.</p>"
+   },
+   "sort": 400000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "3Ziz2tNl6tTM1Gv6",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.3Ziz2tNl6tTM1Gv6",
+   "name": "Dvergar (9 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Dvergar are stone-born smiths and the natural rune carvers. Snorri says they quickened like maggots in Ymir's flesh; Völuspá says Mótsognir and Durinn shaped them from the giant's blood and bones. They forged Mjölnir, Draupnir, Skíðblaðnir and Gleipnir, the fetter that held Fenrir. In Alvíssmál, Thor keeps the dwarf Alvíss talking until the dawn catches him, and the sun is still their bane.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (dvergr)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / slow (20 ft., never reduced by armour or load)</td>\n<td>–1</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Con, +2 Int, –2 Cha</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Dvergmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Hardy</td>\n<td>+2 saves vs poison, spells and gifts</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Stability</td>\n<td>+4 CMD vs bull rush and trip while standing on the ground</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Craftsman</td>\n<td>+2 Craft and Profession checks for metal or stone</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Greed</td>\n<td>+2 Appraise on gold, gems and treasure</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Stonecunning</td>\n<td>+2 Perception vs stonework; automatic check within 10 ft.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Rune-wise <em>(adapted)</em></td>\n<td>+2 on Inscription checks and on identifying runic work</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Gleipnir's makers <em>(adapted)</em></td>\n<td>+2 CMB to bind or tie a creature; DCs to escape your bonds +2</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Darkvision</td>\n<td>60 ft.</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Sun-caught (light sensitivity)</td>\n<td>Dazzled in bright sunlight</td>\n<td>–1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p>Rune-wise replaces the ARG Arcane focus. Gleipnir's makers is priced as a narrow combat-manoeuvre bonus.</p>\n<p><strong>Favored class:</strong> Rune Carver. Alternate reward: +1/2 on Inscription checks per level.</p>"
+   },
+   "sort": 500000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "V5j4jUSBNPNt3rMg",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.V5j4jUSBNPNt3rMg",
+   "name": "Ljósálfar (8 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Ljósálfar are the light elves of Álfheimr, graceful and persuasive. Snorri calls them fairer than the sun to look upon. Grímnismál says the gods gave Álfheimr to Freyr as a tooth-gift, so the light elves are tied to the Vanir. With Freyr slain by Surtr at Ragnarök, they have lost their lord.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (álfr)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Dex, +2 Cha, –2 Con</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Álfamál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Bright minds (elven immunities)</td>\n<td>Immune to magical sleep; +2 saves vs enchantment</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Diplomacy</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Perception</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Sun-fair <em>(gift)</em></td>\n<td>At will: shed light as a torch (tier 0)</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Low-light vision</td>\n<td>See twice as far in dim light</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>8</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Wanderer. Alternate reward: +1/2 on Diplomacy checks per level.</p>"
+   },
+   "sort": 600000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "zbSmK96tR3wWxeZk",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.zbSmK96tR3wWxeZk",
+   "name": "Dökkálfar (8 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Dökkálfar are the dark elves who dwell down in the earth: stealthy, watchful, uneasy in daylight. Snorri sets them against the light elves and calls them blacker than pitch, unlike them in nature. The sources say little more, which leaves room for the book to define them.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (álfr)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Dex, +2 Wis, –2 Cha</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Álfamál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Deep minds (elven immunities)</td>\n<td>Immune to magical sleep; +2 saves vs enchantment</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Stealth</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Stonecunning</td>\n<td>+2 Perception vs stonework; automatic check within 10 ft.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Pitch-black <em>(gift)</em></td>\n<td>1/day: darkness (tier 2)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Darkvision</td>\n<td>60 ft.</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Light sensitivity</td>\n<td>Dazzled in bright light</td>\n<td>–1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>8</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Namespeaker. Alternate reward: +1/2 on Stealth checks per level.</p>"
+   },
+   "sort": 700000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "u96mtW0wAAVNXzzZ",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.u96mtW0wAAVNXzzZ",
+   "name": "Jötunborn (9 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Jötunborn carry the blood of the mountain and hill giants: big-framed, hard to move, and keepers of old lore. Giant blood runs through the gods themselves. Odin's mother Bestla and Thor's mother Jörð were giantesses, and Skaði and Gerðr married into Asgard. In Vafþrúdnismál, Odin wagers his head against a giant in a contest of wisdom, because the giants remember the first ages.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (giant)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Str, +2 Wis, –2 Dex</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Jötunmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Energy resistance</td>\n<td>Cold 5</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Stability</td>\n<td>+4 CMD vs bull rush and trip while standing on the ground</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Knowledge (history): lore of the first ages</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Intimidate</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Mighty frame <em>(adapted)</em></td>\n<td>Count as Large for CMB, CMD and carrying capacity; not for weapons or space</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Low-light vision</td>\n<td>See twice as far in dim light</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Skald. Alternate reward: +1/2 on Knowledge (history) checks per level.</p>"
+   },
+   "sort": 800000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "KnjmWwkvKl6OWoZO",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.KnjmWwkvKl6OWoZO",
+   "name": "Vanirborn (9 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Vanirborn descend from the Vanir, gods of harvest, sea and seiðr, and are natural Namespeakers and seers. Ynglinga saga says Freyja first taught seiðr to the Æsir. At Ragnarök Freyr fell to Surtr, and Vafþrúdnismál says Njörðr would go home to the Vanir at the end of the age. Their children were left behind in Midgard.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Outsider (native); darkvision 60 ft. included</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Flexible: +2 Wis, +2 Cha</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Vanamál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Seiðr-gift <em>(adapted)</em></td>\n<td>1/day, when you cast a Name spell, gain 1 less Strain (minimum 0)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Fate-sight (skill bonus)</td>\n<td>+2 Sense Motive</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p>Seiðr-gift is priced like a 2-RP lesser magical trait. Playtest it against Namespeaker Strain.</p>\n<p><strong>Favored class:</strong> Seiðr-seer. Alternate reward: +1/2 on Sense Motive checks per level.</p>"
+   },
+   "sort": 900000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "r7P8n41FVYvYlhk9",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.r7P8n41FVYvYlhk9",
+   "name": "Hel-touched (8 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Hel-touched are mortals marked by Helheim, born to those who walked the Hel-road or touched by Hel herself. Snorri describes Hel as half blue-black and half flesh-coloured. Many Hel-touched carry a smaller version of that split, one side of the body corpse-pale. Hermóðr rode the Hel-road and came back, and in Baldrs draumar Odin wakes a dead seeress to question her. Hel-touched share that speech with the dead. Many follow the Children of the End, though nothing obliges them to.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (hel-touched)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Con, +2 Wis, –2 Cha</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Helmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Resist level drain</td>\n<td>No penalties from the first negative level each day; +2 saves vs level drain</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Undead resistance</td>\n<td>+2 saves vs disease and mind-affecting effects from undead</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Knowledge (religion): the roads and halls of the dead</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Corpse-speech <em>(gift, adapted)</em></td>\n<td>1/day: ask a corpse one question it could have answered in life (tier 2; needs a voice)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Darkvision</td>\n<td>60 ft.</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Low-light vision</td>\n<td>See twice as far in dim light</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Negative energy affinity</td>\n<td>Healed by negative energy, harmed by positive</td>\n<td>–1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>8</strong></td>\n</tr>\n</tbody>\n</table>\n<p>If Agents of Dawn has no positive and negative energy, swap that weakness for <em>Hel's chill</em>: healing magic restores half as much to you (also –1 RP).</p>\n<p><strong>Favored class:</strong> Goði / Gyðja. Alternate reward: +1/2 on Knowledge (religion) checks per level.</p>"
+   },
+   "sort": 1000000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "HBAgkQxfjHo4FUvv",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.HBAgkQxfjHo4FUvv",
+   "name": "Múspell-born (8 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Múspell-born are fire-touched folk who carry the heat of Múspellsheimr: hot-blooded, loud and hard to ignore. Before the world existed, Múspell's heat met Niflheimr's ice in Ginnungagap. At Ragnarök Múspell's sons rode out behind Surtr and broke Bifröst beneath them, and Surtr's fire burned the world. Múspell-born were born where that fire passed.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Outsider (native); darkvision 60 ft. included</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Con, +2 Cha, –2 Wis</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Múspellsmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Energy resistance</td>\n<td>Fire 5</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Fire-tongued <em>(elemental affinity, adapted)</em></td>\n<td>+1 save DC on fire spells of any tradition</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Surtr's spark <em>(gift)</em></td>\n<td>1/day: a cone of flame (tier 1)</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Ride: Múspell's sons rode to the last battle</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>8</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Berserker. Alternate reward: +1/2 fire resistance per level.</p>"
+   },
+   "sort": 1100000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "bFALJ5YtrsnVdKAt",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.bFALJ5YtrsnVdKAt",
+   "name": "Rime-born (7 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Rime-born carry the blood of the hrímþursar, the rime-giants descended from Ymir: patient, cold and long-memoried. Ymir took shape from rime where Niflheimr's ice met Múspell's heat, so Rime-born and Múspell-born are old opposites. The rime-giants' tie to the first ages makes them strong in Int, not just in brawn.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (giant)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Con, +2 Int, –2 Cha</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Jötunmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Rime-flesh (energy resistance)</td>\n<td>Cold 5</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Terrain stride</td>\n<td>Ice and snow: no movement penalty from snow, ice or cold difficult terrain</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Survival</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Breath of Niflheimr <em>(gift)</em></td>\n<td>At will: a ray of frost (tier 0)</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Darkvision</td>\n<td>60 ft. (Niflheimr's mists)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Low-light vision</td>\n<td>See twice as far in dim light</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Thaw-weak <em>(adapted)</em></td>\n<td>–2 saves vs fire effects</td>\n<td>–1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>7</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Rune-Warrior. Alternate reward: +1/2 cold resistance per level.</p>"
+   },
+   "sort": 1200000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "0n4a4VH8gXZwKL3I",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.0n4a4VH8gXZwKL3I",
+   "name": "Ylfingar (9 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Ylfingar are the wolf-blooded, a human line that can take on a wolf's shape (hamr) for a short time. The Ylfingar were the dynasty of Helgi Hundingsbane. In Völsunga saga, Sigmund and Sinfjötli put on wolf-skins and could not take them off until the spell ran out. The wolf-coat Berserker fits them naturally, and Fenrir's priests court them.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (human, shapechanger)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Str, +2 Wis, –2 Cha</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Wolf-hamr <em>(adapted change shape)</em></td>\n<td>1/day, standard action, up to 1 minute per level: bite 1d6, +2 Survival to track by scent. You can't speak words, so no Name or divine casting</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Ferocity (1/day)</td>\n<td>Once per day, keep acting for 1 round after dropping below 0 hp</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Survival</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Sprinter</td>\n<td>+10 ft. speed when charging, running or withdrawing</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Low-light vision</td>\n<td>See twice as far in dim light</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p>Wolf-hamr is priced against the ARG skinwalker's limited change shape, not the full 6-RP Change shape.</p>\n<p><strong>Favored class:</strong> Berserker. Alternate reward: +1/2 on Survival checks per level.</p>"
+   },
+   "sort": 1300000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "9SbGXPlG9Cx5QOSa",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.9SbGXPlG9Cx5QOSa",
+   "name": "Marbendlar (8 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Marbendlar are sea-folk who breathe air and water alike and are said to glimpse fate. In Landnámabók a fisherman hauls up a marbendill who foretells where his son should settle. In Hálfs saga a captured merman laughs three times at what he can foresee. Many call themselves kin of Rán and Ægir, whose nine daughters are the waves.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (aquatic)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Con, +2 Wis, –2 Cha</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Marmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Swim</td>\n<td>Swim speed 30 ft.</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Amphibious</td>\n<td>Breathe air and water</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Energy resistance</td>\n<td>Cold 5 (the deep sea)</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Marbendill's laugh <em>(gift, adapted)</em></td>\n<td>1/day: learn whether a course of action brings weal, woe, both or neither within the hour (tier 2)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Low-light vision</td>\n<td>See twice as far in dim light</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>8</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Seiðr-seer. Alternate reward: +1/2 on Survival checks at sea per level.</p>"
+   },
+   "sort": 1400000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "FapJUnG9HOaF3RPR",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.FapJUnG9HOaF3RPR",
+   "name": "Einherjar (15 RP, advanced)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Einherjar are Valhalla's chosen dead, returned to Midgard after they fought at Ragnarök. They are the one advanced race here and need GM approval. In Valhalla they fought each day, fell, and rose again to feast each evening; something of that still holds them. They earn Glory more easily than anyone, and the Asgardian Council claims them as its own.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Outsider (native); darkvision 60 ft. included</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Flexible: +2 Str, +2 Con</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Fall and rise (ferocity)</td>\n<td>Stay conscious and keep acting below 0 hp; staggered, and lose 1 hp each round you act</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Fearless</td>\n<td>+2 saves vs fear</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Weapon familiarity</td>\n<td>Proficient with spears and axes</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Hall-won <em>(adapted)</em></td>\n<td>Start each day with 1 Glory instead of 0</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>15</strong></td>\n</tr>\n</tbody>\n</table>\n<p>To use them as a standard race, drop Fall and rise and Hall-won (9 RP).</p>\n<p><strong>Favored class:</strong> Oathsworn. Alternate reward: +1/2 on Intimidate checks per level.</p>"
+   },
+   "sort": 1500000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "FNowTMFYzZ600cnI",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.FNowTMFYzZ600cnI",
+   "name": "Hálftröll (9 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Hálftröll are half-trolls: huge, thick-hided and steeped in trollskap, the Old Norse word for sorcery. In the sagas, tröll covers giants, witches and uncanny things alike. Hallbjörn hálftröll of Hrafnista is named as an ancestor in Egils saga and Ketils saga hængs. Regeneration comes from later games, not the sources, so it is left out.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (giant)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Flexible: +2 Str, +2 Con</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Jötunmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Natural armor</td>\n<td>+1 natural armour bonus to AC</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Intimidate</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Trollskap <em>(gift)</em></td>\n<td>1/day: one creature within 30 ft. is shaken for 1 round per level (Will negates; tier 1; needs a voice)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Darkvision</td>\n<td>60 ft.</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Light sensitivity</td>\n<td>Dazzled in bright sunlight</td>\n<td>–1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Shield-Maiden / Huskarl. Alternate reward: +1/2 to CMD vs bull rush and trip per level.</p>"
+   },
+   "sort": 1600000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "49J70OL58kJY1VH5",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.49J70OL58kJY1VH5",
+   "name": "Nissar (7 RP, Small)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Nissar are small farm-wardens: quick-tempered, handy with animals and fiercely loyal to the household they adopt. They come from later Scandinavian folklore, where the nisse or tomte guards a farm and its horses and expects his porridge on Yule Eve. Some folklorists trace him back to the founding ancestor buried in the farm's mound, which ties nissar to the Draugr.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Fey; low-light vision included</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Small / slow (20 ft.)</td>\n<td>–1</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Dex, +2 Wis, –2 Str</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Handle Animal</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Hearth-watch <em>(adapted skill bonus)</em></td>\n<td>+2 Perception inside a home or farm you have lived in for a week</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Unseen hands <em>(gift)</em></td>\n<td>At will: move one unattended object of up to 5 lb. within 30 ft. (tier 0)</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Grudge-keeper <em>(adapted hatred)</em></td>\n<td>+1 on attack rolls against a creature that has harmed your household</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>7</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Wanderer. Alternate reward: +1/2 on Handle Animal checks per level.</p>"
+   },
+   "sort": 1700000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "FOq8w6GcxQdzP9FF",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.FOq8w6GcxQdzP9FF",
+   "name": "Huldufólk (7 RP, Small)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Huldufólk are the hidden folk who live inside rocks and hills and are seen only when they choose to be. They come from Icelandic folklore rather than the Eddas. In most of those tales they are human-sized; here they are Small, so the game has a second Small race.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Fey; low-light vision included</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Small / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Dex, +2 Cha, –2 Con</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Huldumál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Stealth</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Stonecunning</td>\n<td>+2 Perception vs stonework; automatic check within 10 ft.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Unseen <em>(gift)</em></td>\n<td>1/day: become invisible for 1 round per level (tier 2)</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>7</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Namespeaker. Alternate reward: +1/2 on Bluff checks per level.</p>"
+   },
+   "sort": 1800000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "rMnGSsKi8tMxC3r5",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.rMnGSsKi8tMxC3r5",
+   "name": "Draugr (9 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Draugar are the walking dead of the sagas: the dead who never went to Hel and stayed in their burial mounds. They are heavy, strong, and guard their treasure. In Grettis saga, the draugr Glámr curses Grettir with a single look in the moonlight. In Eyrbyggja saga, Þórólfr's corpse grows so heavy that oxen can barely drag it. A playable draugr is still half-alive, returned to finish something.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (draugr, half-undead); darkvision 60 ft., +2 saves vs disease and mind-affecting effects, harmed by positive and healed by negative energy</td>\n<td>5</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / slow (20 ft., never reduced by armour or load)</td>\n<td>–1</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Str, +2 Cha, –2 Dex</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Grave-heavy <em>(stability)</em></td>\n<td>+4 CMD vs bull rush and trip while standing on the ground</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Intimidate</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Mound-hoard <em>(greed)</em></td>\n<td>+2 Appraise on gold, gems and grave-goods</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Glámr's look <em>(gift)</em></td>\n<td>1/day: one creature within 30 ft. takes –2 on attacks and saves for 1 round per level (Will negates; tier 1)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Light sensitivity</td>\n<td>Dazzled in bright light</td>\n<td>–1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Goði / Gyðja. Alternate reward: +1/2 on Intimidate checks per level.</p>"
+   },
+   "sort": 1900000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "WdOkZJIMMqKcKVgf",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.WdOkZJIMMqKcKVgf",
+   "name": "Valkyrie-born (9 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Valkyrie-born descend from the valkyries, the choosers of the slain, and can still sense who is close to death. In the Helgi poems and Völsunga saga, valkyries such as Sigrún and Brynhildr love and marry mortal men. In Völundarkviða, swan-maidens take off their swan-shirts by a lake. Valhalla takes no more of the dead since Ragnarök, so the gift of choosing has gone quiet in their blood.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Outsider (native); darkvision 60 ft. included</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Dex, +2 Cha, –2 Con</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Chooser's sight <em>(gift)</em></td>\n<td>At will: see how close to death each creature within 30 ft. is (tier 0)</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Swan-shirt <em>(gliding wings)</em></td>\n<td>Take no falling damage; while falling, glide 5 ft. sideways for every 5 ft. down</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Weapon familiarity</td>\n<td>Proficient with spears</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Shield-Maiden / Huskarl. Alternate reward: +1/2 on Ride checks per level.</p>"
+   },
+   "sort": 2000000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "uR0vDltJnK3i7ITP",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.uR0vDltJnK3i7ITP",
+   "name": "Dwarf-wrought (10 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>The dwarf-wrought are thinking beings forged and rune-quickened in dwarven smithies. In Skáldskaparmál, Brokkr and Eitri forge the golden boar Gullinbursti, and the sons of Ívaldi make hair for Sif that grows like her own. In the same tale the giants build Mökkurkálfi, a clay giant with a mare's heart, to fight Thor. The dwarf-wrought are what that craft makes when it aims at a person.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (dwarf-wrought, half-construct); +2 saves vs disease, mind-affecting effects, poison, fatigue and exhaustion; no need to breathe, eat or sleep; can't be raised or resurrected</td>\n<td>7</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Str, +2 Int, –2 Cha</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Dvergmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Natural armor</td>\n<td>+1 natural armour bonus to AC</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Rune-quickened <em>(adapted)</em></td>\n<td>+2 saves vs runic spells; runic magic that mends objects also heals you</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>10</strong></td>\n</tr>\n</tbody>\n</table>\n<p>Half-construct is the Advanced Race Guide's option for a construct-flavoured standard race. The full construct type costs 20 RP and would make this a monstrous race.</p>\n<p><strong>Favored class:</strong> Rune-Warrior. Alternate reward: +1/2 on Craft (armor) or Craft (weapons) checks per level.</p>"
+   },
+   "sort": 2100000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "ACB6DXFhbiKv68Px",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.ACB6DXFhbiKv68Px",
+   "name": "Aesterlar (10 RP)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Aesterlar are elf-dragon hybrids: elf-like in face and frame, with scales, horns, taloned hands, a tail and great dragon wings. People who meet them call them half-dragons. They are the one race here invented for the book: the first two known are Lagiel and Kyleena, two of Dawn’s five founders, remade when they crossed from Earth. Norse myth offers a precedent but not a source: Fáfnir was a dwarf’s son who became a dragon.</p>\n<p>The two sisters show the range. Lagiel is 185 cm with long red hair, scales on her cheeks, neck and arms, two small curved horns and four extra spikes along her face. Kyleena is about 180 cm, with great swept-back horns and a wingspan of about 5 m. Both are strong enough to cut stone with their talons.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (dragon-blooded álfr)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Flexible: +2 Str, +2 Cha</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Claws</td>\n<td>Two claws, 1d4 each, primary natural attacks</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Scales (natural armor)</td>\n<td>+1 natural armour bonus to AC</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Low-light vision</td>\n<td>See twice as far in dim light</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Untried wings <em>(adapted gliding wings)</em></td>\n<td>Take no falling damage; glide 20 ft. forward for every 5 ft. down. True flight (30 ft., clumsy) comes once the body learns its wings</td>\n<td>3</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>10</strong></td>\n</tr>\n</tbody>\n</table>\n<p>The tail is cosmetic for now. The Dragon type costs 10 RP, the whole standard budget, so Aesterlar are humanoids with dragon traits.</p>\n<p><strong>Favored class:</strong> Rune Carver. Alternate reward: +1/2 on Runelore checks per level.</p>"
+   },
+   "sort": 2200000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "1lGfMgxYuHmsREHR",
+   "_key": "!journal.pages!bnuxlKjdKQrIPsP5.1lGfMgxYuHmsREHR",
+   "name": "Open questions",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<ul>\n<li><strong>Folklore races.</strong> Nissar and Huldufólk come from later folklore, not the Eddas. Huldufólk are usually human-sized in the tales and are Small here by choice.</li>\n<li><strong>Aesterlar flight.</strong> Untried wings leave open when true flight arrives. Kyleena flies on her first day and Lagiel can’t yet, so it could be a story beat, a feat or a set level (5th, say).</li>\n<li><strong>Who can be Aesterlar.</strong> Only Lagiel and Kyleena are known. Whether other hoppers can be remade as Aesterlar depends on the primer’s open question on hopper bodies.</li>\n<li><strong>Dvergar and dökkálfar.</strong> Many scholars think Snorri's dark elves and the dwarves were one people. Keep them separate, or fold the dökkálfar into the dvergar?</li>\n<li><strong>The Vanir have no priesthood.</strong> Freyr, Freyja and Njörðr are not on the Asgardian Council list. Where do Vanirborn and Ljósálfar worship?</li>\n<li><strong>Gifts.</strong> Racial gifts use Cha for their DC whatever the race's casting stat. Confirm, or tie each gift to a tradition.</li>\n<li><strong>Energy types.</strong> Hel-touched and Draugr assume positive and negative energy exist. Hel-touched have an alternative weakness in their section; Draugr would need one too.</li>\n<li><strong>Favored-class rewards.</strong> The alternate rewards use skills and resistances, because the class features are still drafts. Class-specific rewards can replace them once the classes settle.</li>\n<li><strong>Check the RP costs.</strong> Types, sizes and ability modifiers match the Advanced Race Guide. Some trait costs, such as gliding wings, were set from memory, so check them against the book.</li>\n</ul>"
+   },
+   "sort": 2300000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  }
+ ],
+ "folder": null,
+ "sort": 900000,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

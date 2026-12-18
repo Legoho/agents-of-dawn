@@ -1,0 +1,29 @@
+{
+ "_id": "sC2OGbdrImC8VxSt",
+ "_key": "!items!sC2OGbdrImC8VxSt",
+ "name": "Hall meal (porridge, fish, bread)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 3 sp</p>"
+  },
+  "price": 0.3,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "Lc3DAxBS8aFbFAim",
+ "sort": 246,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Food and drink"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "1Ya7eZs4kbY11QKY",
+ "_key": "!items!1Ya7eZs4kbY11QKY",
+ "name": "Monkshood (wolfsbane) extract",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 25 gp</p><p><strong>Notes:</strong> Poison, injury: Fort DC 16, 1d3 Con, 2 saves to cure. Ylfingar and wolf-coats take 1d3 more</p>"
+  },
+  "price": 25.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "BIN7MmF4P8EZ6Vw6",
+ "sort": 210,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age remedies and substances"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

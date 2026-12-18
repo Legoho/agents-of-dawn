@@ -1,0 +1,29 @@
+{
+ "_id": "pJeid1646n4ool8T",
+ "_key": "!items!pJeid1646n4ool8T",
+ "name": "Níð-curse",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> One creature takes −4 on attacks, saves and checks, or loses each turn on a 50% chance (Will negates) [bestow curse]</p><p><strong>Lists:</strong> G · S3</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 3
+ },
+ "folder": "iG0B9rJo8uAVtY5s",
+ "sort": 52,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G · S3",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

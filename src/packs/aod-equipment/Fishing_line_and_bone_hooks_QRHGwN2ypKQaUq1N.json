@@ -1,0 +1,29 @@
+{
+ "_id": "QRHGwN2ypKQaUq1N",
+ "_key": "!items!QRHGwN2ypKQaUq1N",
+ "name": "Fishing line and bone hooks",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 sp</p><p><strong>Notes:</strong> +2 Survival to forage near water</p>"
+  },
+  "price": 0.2,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 113,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

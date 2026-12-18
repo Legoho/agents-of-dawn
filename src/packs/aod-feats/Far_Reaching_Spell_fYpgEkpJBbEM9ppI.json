@@ -1,0 +1,27 @@
+{
+ "_id": "fYpgEkpJBbEM9ppI",
+ "_key": "!items!fYpgEkpJBbEM9ppI",
+ "name": "Far-Reaching Spell",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Metamagic feat</em></p><p><strong>Increase:</strong> +1</p><p><strong>Effect:</strong> Range doubles; a touch spell becomes a 30-ft ranged touch</p><p><strong>Tradition:</strong> All</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "y5KaBvKbskHhDFXH",
+ "sort": 1170,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "metamagic",
+   "group": ""
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "7rc4bHs29txSdC2h",
+ "_key": "!items!7rc4bHs29txSdC2h",
+ "name": "Ground of spears",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Stone spikes in a 20-ft square / level deal 1d8 per 5 ft moved [spike stones]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 4
+ },
+ "folder": "xStahmmUOz97HkNW",
+ "sort": 61,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

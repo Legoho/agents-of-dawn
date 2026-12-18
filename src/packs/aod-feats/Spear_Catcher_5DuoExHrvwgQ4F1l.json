@@ -1,0 +1,27 @@
+{
+ "_id": "5DuoExHrvwgQ4F1l",
+ "_key": "!items!5DuoExHrvwgQ4F1l",
+ "name": "Spear-Catcher",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Ranged and thrown</em></p><p><strong>Prerequisites:</strong> Dex 15, Quick Draw, Combat Reflexes</p><p><strong>Benefit:</strong> Once per round, when a thrown weapon misses you, catch it with a free hand (Reflex save against the attack total, immediate action). On your next turn you can throw it back as a swift action</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 980,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Ranged and thrown"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

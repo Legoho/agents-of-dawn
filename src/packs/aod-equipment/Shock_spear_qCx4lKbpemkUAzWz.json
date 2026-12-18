@@ -1,0 +1,32 @@
+{
+ "_id": "qCx4lKbpemkUAzWz",
+ "_key": "!items!qCx4lKbpemkUAzWz",
+ "name": "Shock-spear",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>1,200 gp; 1d8 P + 1d6 electricity; Reach; 10 charges per cell. Tech: Tier 3 (Lightning-age, electric cells) · Electronics DC 22 · battery or rune-cell</p><p><em>Built and sold normally where the local tier is at least the listed tier; elsewhere see the tier gate.</em></p>"
+  },
+  "price": 1200.0,
+  "weight": {
+   "value": 0
+  },
+  "subType": "exotic"
+ },
+ "folder": "GYSkNfBQuKb7jtz3",
+ "sort": 44,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made weapons",
+   "tech": "Tier 3 (Lightning-age, electric cells) · Electronics DC 22 · battery or rune-cell",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

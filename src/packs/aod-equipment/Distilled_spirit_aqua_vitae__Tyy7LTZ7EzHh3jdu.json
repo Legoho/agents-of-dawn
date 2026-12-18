@@ -1,0 +1,31 @@
+{
+ "_id": "Tyy7LTZ7EzHh3jdu",
+ "_key": "!items!Tyy7LTZ7EzHh3jdu",
+ "name": "Distilled spirit (aqua vitae)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>2 gp per flask. Cleans wounds; burns as a thrown flask (1d6 fire, 1 round). Tech: Tier 1 (Forge-dawn, distillation) · Science DC 12 · fire</p>"
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "njiwSlA35fj6AuUf",
+ "sort": 218,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made medicine and chemistry",
+   "tech": "Tier 1 (Forge-dawn, distillation) · Science DC 12 · fire",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

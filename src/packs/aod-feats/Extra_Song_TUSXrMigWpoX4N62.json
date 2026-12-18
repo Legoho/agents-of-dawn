@@ -1,0 +1,27 @@
+{
+ "_id": "TUSXrMigWpoX4N62",
+ "_key": "!items!TUSXrMigWpoX4N62",
+ "name": "Extra Song",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Class support</em></p><p><strong>Prerequisites:</strong> Saga-song</p><p><strong>Benefit:</strong> +6 rounds of saga-song per day</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 580,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Class support"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

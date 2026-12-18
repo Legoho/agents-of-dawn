@@ -1,0 +1,31 @@
+{
+ "_id": "R3DgADS5WVN5vou7",
+ "_key": "!items!R3DgADS5WVN5vou7",
+ "name": "Rune-cell lamp (technomagical)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>1,800 gp; as the electric lamp, but buildable in a Tier 2 town: a rune-cell bridges the missing tier. Tech: Tier 3 (Lightning-age) · Electronics DC 20 + a Rune Carver's bridge (1,500 gp, CL 5) · rune-cell</p>"
+  },
+  "price": 1800.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 149,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 3 (Lightning-age) · Electronics DC 20 + a Rune Carver's bridge (1,500 gp, CL 5) · rune-cell",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

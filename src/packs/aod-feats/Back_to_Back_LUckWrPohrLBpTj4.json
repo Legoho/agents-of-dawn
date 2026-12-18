@@ -1,0 +1,27 @@
+{
+ "_id": "LUckWrPohrLBpTj4",
+ "_key": "!items!LUckWrPohrLBpTj4",
+ "name": "Back to Back",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Shield wall and the line</em></p><p><strong>Benefit:</strong> While adjacent to a partner, neither of you can be flanked</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1350,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Shield wall and the line"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

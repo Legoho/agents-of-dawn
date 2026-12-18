@@ -1,0 +1,16 @@
+{
+ "_id": "GYSkNfBQuKb7jtz3",
+ "_key": "!folders!GYSkNfBQuKb7jtz3",
+ "name": "Weapons — Dawn-made weapons",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 31,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

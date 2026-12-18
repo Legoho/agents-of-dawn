@@ -1,0 +1,27 @@
+{
+ "_id": "tTc1ctN79UxoBXn2",
+ "_key": "!items!tTc1ctN79UxoBXn2",
+ "name": "Surge-Rider",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Name</em></p><p><strong>Prerequisites:</strong> Name caster, CL 7</p><p><strong>Benefit:</strong> Once per day, reroll the Surge d12 and take either result. A Namespeaker with Hard-won calm can now do this twice per day</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 380,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Name"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

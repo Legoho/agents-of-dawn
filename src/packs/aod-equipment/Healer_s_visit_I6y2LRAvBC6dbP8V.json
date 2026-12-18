@@ -1,0 +1,29 @@
+{
+ "_id": "I6y2LRAvBC6dbP8V",
+ "_key": "!items!I6y2LRAvBC6dbP8V",
+ "name": "Healer's visit",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 sp</p><p><strong>Notes:</strong> Healing check by an NPC with +8</p>"
+  },
+  "price": 0.5,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 266,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "C0REVrcPpRxZbapF",
+ "_key": "!items!C0REVrcPpRxZbapF",
+ "name": "Raven's question",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Odin (the Hanged One).</em></p><p><strong>Effect:</strong> Ask one question of the dead</p>"
+  },
+  "level": 4
+ },
+ "folder": "OYCyPAADD9a9XVWy",
+ "sort": 129,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "odin",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

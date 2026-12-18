@@ -1,0 +1,29 @@
+{
+ "_id": "GdZJakTFHJqdQylU",
+ "_key": "!items!GdZJakTFHJqdQylU",
+ "name": "Holy symbol, iron or silver",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 gp / 25 gp</p><p><strong>Notes:</strong> Thor's hammer, Odin's valknut, Fenrir's chain-link, Hel's half-face, an ash leaf for Wanderers</p>"
+  },
+  "price": 1.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "x4CCfm9dLm4SJHOx",
+ "sort": 183,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Divine magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

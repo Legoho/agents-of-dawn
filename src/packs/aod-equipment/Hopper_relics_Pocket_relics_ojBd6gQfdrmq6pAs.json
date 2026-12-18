@@ -1,0 +1,16 @@
+{
+ "_id": "ojBd6gQfdrmq6pAs",
+ "_key": "!folders!ojBd6gQfdrmq6pAs",
+ "name": "Hopper relics — Pocket relics",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 316,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

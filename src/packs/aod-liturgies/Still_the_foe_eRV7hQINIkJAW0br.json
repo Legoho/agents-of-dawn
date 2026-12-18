@@ -1,0 +1,29 @@
+{
+ "_id": "eRV7hQINIkJAW0br",
+ "_key": "!items!eRV7hQINIkJAW0br",
+ "name": "Still the foe",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> One humanoid is paralysed, Will save each round to end it [hold person]</p><p><strong>Lists:</strong> G · S2</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 2
+ },
+ "folder": "IL98nTKCnhekPSBl",
+ "sort": 38,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G · S2",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

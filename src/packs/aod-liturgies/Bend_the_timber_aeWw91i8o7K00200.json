@@ -1,0 +1,29 @@
+{
+ "_id": "aeWw91i8o7K00200",
+ "_key": "!items!aeWw91i8o7K00200",
+ "name": "Bend the timber",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Warp one wooden object: a shield, bow, door or oar (Will negates if held) [warp wood]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 2
+ },
+ "folder": "IL98nTKCnhekPSBl",
+ "sort": 27,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

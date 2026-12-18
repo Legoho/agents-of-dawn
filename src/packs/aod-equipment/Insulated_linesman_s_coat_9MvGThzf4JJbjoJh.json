@@ -1,0 +1,31 @@
+{
+ "_id": "9MvGThzf4JJbjoJh",
+ "_key": "!items!9MvGThzf4JJbjoJh",
+ "name": "Insulated linesman's coat",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>300 gp; Light; +2 AC; Max Dex +5; ACP −1; electricity resistance 5. Tech: Tier 3 (Lightning-age, rune-circuit wiring) · Electronics DC 18 · none</p>"
+  },
+  "price": 300.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "sOr8YFjHwSbXZB96",
+ "sort": 75,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made armour",
+   "tech": "Tier 3 (Lightning-age, rune-circuit wiring) · Electronics DC 18 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

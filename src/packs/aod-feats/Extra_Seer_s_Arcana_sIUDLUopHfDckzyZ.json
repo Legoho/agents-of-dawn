@@ -1,0 +1,27 @@
+{
+ "_id": "sIUDLUopHfDckzyZ",
+ "_key": "!items!sIUDLUopHfDckzyZ",
+ "name": "Extra Seer's Arcana",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Class support</em></p><p><strong>Prerequisites:</strong> Seer's arcana</p><p><strong>Benefit:</strong> Gain one seer's arcana you qualify for</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 570,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Class support"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

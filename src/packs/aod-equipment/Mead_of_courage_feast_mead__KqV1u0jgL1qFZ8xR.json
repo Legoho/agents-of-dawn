@@ -1,0 +1,29 @@
+{
+ "_id": "KqV1u0jgL1qFZ8xR",
+ "_key": "!items!KqV1u0jgL1qFZ8xR",
+ "name": "Mead of courage (feast-mead)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 gp</p><p><strong>Notes:</strong> +1 Will against fear for 1 hour</p>"
+  },
+  "price": 1.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "BIN7MmF4P8EZ6Vw6",
+ "sort": 214,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age remedies and substances"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

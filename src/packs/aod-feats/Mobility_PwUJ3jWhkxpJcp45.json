@@ -1,0 +1,27 @@
+{
+ "_id": "PwUJ3jWhkxpJcp45",
+ "_key": "!items!PwUJ3jWhkxpJcp45",
+ "name": "Mobility",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Mobility and reflexes</em></p><p><strong>Prerequisites:</strong> Dodge</p><p><strong>Benefit:</strong> +4 AC against attacks of opportunity from moving</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 1000,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Mobility and reflexes"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

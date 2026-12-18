@@ -1,0 +1,29 @@
+{
+ "_id": "nWEhFvJ634VwbEkb",
+ "_key": "!items!nWEhFvJ634VwbEkb",
+ "name": "Bog-host",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Raise 1d4 + 2 shambling mounds of moss and mud [shambler]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 9
+ },
+ "folder": "3rFBx1BXClErYQgM",
+ "sort": 119,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

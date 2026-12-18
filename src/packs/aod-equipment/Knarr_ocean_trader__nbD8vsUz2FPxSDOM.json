@@ -1,0 +1,29 @@
+{
+ "_id": "nbD8vsUz2FPxSDOM",
+ "_key": "!items!nbD8vsUz2FPxSDOM",
+ "name": "Knarr (ocean trader)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 4,000 gp</p><p><strong>Crew:</strong> 8</p><p><strong>Passengers:</strong> 4 + 25 tons cargo</p><p><strong>Speed:</strong> 5 mph sail</p><p><strong>Notes:</strong> Crosses open sea; few oars</p>"
+  },
+  "price": 4000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 304,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

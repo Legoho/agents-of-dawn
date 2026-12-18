@@ -1,0 +1,27 @@
+{
+ "_id": "QsApc0SS9g5DhwQz",
+ "_key": "!items!QsApc0SS9g5DhwQz",
+ "name": "Warband's Glory",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Warband</em></p><p><strong>Benefit:</strong> Spend your Glory on a partner within 30 ft: they reroll an attack, maneuver or save, or block without an immediate action</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1440,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Warband"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

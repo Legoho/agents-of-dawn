@@ -1,0 +1,28 @@
+{
+ "_id": "Nx5BWkSmSMtrM64S",
+ "_key": "!items!Nx5BWkSmSMtrM64S",
+ "name": "Knot of remembering",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Nari (the Bound Son).</em></p><p><strong>Effect:</strong> Recall one thing the caster saw, perfectly</p>"
+  },
+  "level": 0
+ },
+ "folder": "eOSdPPgaiqjcGGdI",
+ "sort": 195,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "nari",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

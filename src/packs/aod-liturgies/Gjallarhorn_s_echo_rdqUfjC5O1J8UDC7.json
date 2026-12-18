@@ -1,0 +1,28 @@
+{
+ "_id": "rdqUfjC5O1J8UDC7",
+ "_key": "!items!rdqUfjC5O1J8UDC7",
+ "name": "Gjallarhorn's echo",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Heimdall (the Watchman).</em></p><p><strong>Effect:</strong> Every ally within a mile hears it; sleep, charm and paralysis end; foes in 60 ft are shaken</p>"
+  },
+  "level": 7
+ },
+ "folder": "jG5yVGRXruo3KmG5",
+ "sort": 151,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "heimdall",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "_id": "4q8PCJ351pd6MpiM",
+ "_key": "!folders!4q8PCJ351pd6MpiM",
+ "name": "Canon of Váli",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 114,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

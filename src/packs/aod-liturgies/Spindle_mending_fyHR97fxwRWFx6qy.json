@@ -1,0 +1,28 @@
+{
+ "_id": "fyHR97fxwRWFx6qy",
+ "_key": "!items!fyHR97fxwRWFx6qy",
+ "name": "Spindle-mending",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Frigg (the Silent Seer).</em></p><p><strong>Effect:</strong> Mend cloth, rope or a net</p>"
+  },
+  "level": 0
+ },
+ "folder": "QBVrDj6op5dnwcdg",
+ "sort": 138,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "frigg",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

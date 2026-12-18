@@ -1,0 +1,27 @@
+{
+ "_id": "33s6xmNB6LOG6KA1",
+ "_key": "!items!33s6xmNB6LOG6KA1",
+ "name": "Athletic",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Skills and lore</em></p><p><strong>Benefit:</strong> +2 on Climb and Swim</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 120,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Skills and lore"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

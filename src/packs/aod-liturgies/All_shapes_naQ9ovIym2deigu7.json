@@ -1,0 +1,29 @@
+{
+ "_id": "naQ9ovIym2deigu7",
+ "_key": "!items!naQ9ovIym2deigu7",
+ "name": "All shapes",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Take the shape of any beast, plant or elemental creature, changing freely, for 10 min / level [shapechange]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 9
+ },
+ "folder": "3rFBx1BXClErYQgM",
+ "sort": 118,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

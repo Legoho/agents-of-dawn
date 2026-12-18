@@ -1,0 +1,29 @@
+{
+ "_id": "0H2bahv3SdWr6iEA",
+ "_key": "!items!0H2bahv3SdWr6iEA",
+ "name": "Thrall's kirtle (undyed wool)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 sp</p><p><strong>Weight:</strong> 2 lb</p><p><strong>Notes:</strong> Marks the wearer as unfree; −2 Diplomacy at a Thing</p>"
+  },
+  "price": 0.5,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "EoXplg54Kk9WWTUM",
+ "sort": 231,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

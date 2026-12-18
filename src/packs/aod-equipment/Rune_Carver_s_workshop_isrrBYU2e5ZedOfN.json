@@ -1,0 +1,29 @@
+{
+ "_id": "isrrBYU2e5ZedOfN",
+ "_key": "!items!isrrBYU2e5ZedOfN",
+ "name": "Rune Carver's workshop",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 500 gp</p><p><strong>Notes:</strong> +2 Runelore when finding and fixing Bugs</p>"
+  },
+  "price": 500.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "qLg3nELMCuC0xVG4",
+ "sort": 175,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Rune magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "cyKpITUnbHbb00Vf",
+ "_key": "!items!cyKpITUnbHbb00Vf",
+ "name": "Rowan-berry ward",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 sp</p><p><strong>Notes:</strong> Hung on a door: Hel-touched and draugar must make Will DC 10 to cross; folk belief, works only on the weak</p>"
+  },
+  "price": 0.2,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "BIN7MmF4P8EZ6Vw6",
+ "sort": 217,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age remedies and substances"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

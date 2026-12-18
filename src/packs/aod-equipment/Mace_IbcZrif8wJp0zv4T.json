@@ -1,0 +1,30 @@
+{
+ "_id": "IbcZrif8wJp0zv4T",
+ "_key": "!items!IbcZrif8wJp0zv4T",
+ "name": "Mace",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 8 gp</p><p><strong>Damage:</strong> 1d8</p><p><strong>Crit:</strong> ×2</p><p><strong>Weight:</strong> 6 lb</p><p><strong>Type:</strong> B</p><p><strong>Traits:</strong> Armour-breaker</p>"
+  },
+  "subType": "martial",
+  "price": 8.0,
+  "weight": {
+   "value": 6.0
+  }
+ },
+ "folder": "VS3P3EqMZ06Il4f6",
+ "sort": 16,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Martial weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

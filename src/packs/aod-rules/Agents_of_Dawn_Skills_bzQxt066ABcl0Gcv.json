@@ -1,0 +1,246 @@
+{
+ "_id": "bzQxt066ABcl0Gcv",
+ "_key": "!journal!bzQxt066ABcl0Gcv",
+ "name": "Agents of Dawn — Skills",
+ "pages": [
+  {
+   "_id": "P2OVAIN5awlYcekQ",
+   "_key": "!journal.pages!bzQxt066ABcl0Gcv.P2OVAIN5awlYcekQ",
+   "name": "Introduction",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Status: first draft. Skills use the PF1e chassis with 27 saga-age skills (16 core, 6 Lore, Craft, Profession and 3 magic skills) plus 8 modern skills that only world hoppers start with.</p>"
+   },
+   "sort": 100000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "lHnTfAuhRCJzblPY",
+   "_key": "!journal.pages!bzQxt066ABcl0Gcv.lHnTfAuhRCJzblPY",
+   "name": "How skills work",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<ul>\n<li><strong>Check:</strong> d20 + ranks + ability modifier + bonuses vs a DC. PF2e degrees of success apply: beat the DC by 10 for a critical success, miss it by 10 for a critical failure.</li>\n<li><strong>Ranks:</strong> each level gives skill ranks equal to the class's rate + Int modifier (minimum 1). Max ranks in a skill = character level.</li>\n<li><strong>Class skills:</strong> +3 on a class skill once it has at least 1 rank.</li>\n<li><strong>Trained only:</strong> skills marked T can't be attempted with 0 ranks.</li>\n<li><strong>Armour check penalty:</strong> applies to skills marked ACP.</li>\n<li><strong>Era of origin:</strong> every character is either <em>Saga-born</em> (from Midgard's own time) or <em>Earthborn</em> (a world hopper, taken from Earth in 2010). Era decides which skills a character can take at 1st level; see Anachronism rules.</li>\n</ul>\n<h3>Typical DCs</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Task</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Easy</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Average</td>\n<td>15</td>\n</tr>\n<tr>\n<td>Hard</td>\n<td>20</td>\n</tr>\n<tr>\n<td>Heroic</td>\n<td>25</td>\n</tr>\n<tr>\n<td>Saga-worthy</td>\n<td>30</td>\n</tr>\n<tr>\n<td>Godlike</td>\n<td>40</td>\n</tr>\n</tbody>\n</table>\n<p>The list deliberately merges PF1e skills: Climb and Swim are one skill (Athletics), Disable Device and Sleight of Hand fold into Thievery, and the many Knowledge skills become six Lore skills.</p>"
+   },
+   "sort": 200000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "NiKgKIA3tk7r6zSX",
+   "_key": "!journal.pages!bzQxt066ABcl0Gcv.NiKgKIA3tk7r6zSX",
+   "name": "Core skills of Midgard",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Sixteen everyday skills cover what a saga hero does with body, wits and tongue. Flyting and Seafaring are new to this system; the rest are renamed or merged PF1e skills.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Skill</th>\n<th>Ability</th>\n<th>Flags</th>\n<th>Used for</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Acrobatics</td>\n<td>Dex</td>\n<td>ACP</td>\n<td>Balance on oar-shafts and icy ridges, tumble past foes, run the oars (leap along the oars of a moving ship).</td>\n</tr>\n<tr>\n<td>Animal Handling</td>\n<td>Wis</td>\n<td></td>\n<td>Train and calm horses, hounds, hawks and ravens; ride in battle; push a mount to a gallop or a swim. Replaces Handle Animal and Ride.</td>\n</tr>\n<tr>\n<td>Athletics</td>\n<td>Str</td>\n<td>ACP</td>\n<td>Climb cliffs and masts, swim cold water, row for hours, wrestle (glíma) outside combat. Replaces Climb and Swim.</td>\n</tr>\n<tr>\n<td>Diplomacy</td>\n<td>Cha</td>\n<td></td>\n<td>Speak at the Thing, broker peace and wergild, gather rumours in the mead-hall, ask a jarl for hospitality.</td>\n</tr>\n<tr>\n<td>Flyting</td>\n<td>Cha</td>\n<td></td>\n<td>Ritual boasts and insult-duels. A good boast before battle earns Glory (see Combat system); a won flyting can shame a foe (shaken) or end a feud without blood.</td>\n</tr>\n<tr>\n<td>Guile</td>\n<td>Cha</td>\n<td></td>\n<td>Lie, feint, wear a disguise, pass a hidden message. Replaces Bluff and Disguise.</td>\n</tr>\n<tr>\n<td>Healing</td>\n<td>Wis</td>\n<td></td>\n<td>Bind wounds, set bones, brew herbal remedies; treat a Wound from the Wounds table; ease the symptoms of Strain sickness (lowers its fever by one step for a night, never removes Strain).</td>\n</tr>\n<tr>\n<td>Intimidate</td>\n<td>Cha or Str</td>\n<td></td>\n<td>Cow by threat or by sheer size; Str when the threat is the arm, not the words.</td>\n</tr>\n<tr>\n<td>Linguistics</td>\n<td>Int</td>\n<td>T</td>\n<td>Learn languages, read and forge written runes (the script, not rune magic), decipher kennings and old inscriptions.</td>\n</tr>\n<tr>\n<td>Perception</td>\n<td>Wis</td>\n<td></td>\n<td>Notice ambushes, hidden doors, a ship on the horizon, a lie in someone's gear.</td>\n</tr>\n<tr>\n<td>Perform</td>\n<td>Cha</td>\n<td></td>\n<td>Recite skaldic verse, play the harp or lur, dance, tell a saga that people remember.</td>\n</tr>\n<tr>\n<td>Seafaring</td>\n<td>Wis</td>\n<td></td>\n<td>Steer a longship, read wind, wave, sun-stone and stars; navigate open sea; predict storms on the water.</td>\n</tr>\n<tr>\n<td>Sense Motive</td>\n<td>Wis</td>\n<td></td>\n<td>Spot a lie, read a mood, tell if an oath is meant.</td>\n</tr>\n<tr>\n<td>Stealth</td>\n<td>Dex</td>\n<td>ACP</td>\n<td>Move unseen and unheard, hide in snow or forest.</td>\n</tr>\n<tr>\n<td>Survival</td>\n<td>Wis</td>\n<td></td>\n<td>Track, forage, find shelter in a blizzard, avoid trolls' paths, read weather on land.</td>\n</tr>\n<tr>\n<td>Thievery</td>\n<td>Dex</td>\n<td>T, ACP</td>\n<td>Pick locks and pockets, disarm traps, palm small objects. Replaces Disable Device and Sleight of Hand.</td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 300000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "DJPDFZ0y4SE3QRQy",
+   "_key": "!journal.pages!bzQxt066ABcl0Gcv.DJPDFZ0y4SE3QRQy",
+   "name": "Lore skills",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Six Lore skills replace PF1e Knowledge. All use Int and are trained only. A check identifies a creature, recalls a fact or recognises a sign; DC 10 + the creature's CR for monsters, as PF1e.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Skill</th>\n<th>Covers</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Lore (Gods)</td>\n<td>The Æsir, Vanir, the Children of the End and Yggdrasil; the three priesthoods, their feuds, holy days and taboos; Lucifer and his Pact with Asgard; identify divine creatures and relics.</td>\n</tr>\n<tr>\n<td>Lore (Nine Realms)</td>\n<td>Yggdrasil's roots and branches, the realms and the roads between them, Bifröst's ruin; identify outsiders, elementals and creatures of Muspelheim and Niflheim.</td>\n</tr>\n<tr>\n<td>Lore (Sagas)</td>\n<td>History, genealogy, great houses, famous heroes and their weapons, Loki's disappearance and the long Ragnarök that has followed it.</td>\n</tr>\n<tr>\n<td>Lore (Law)</td>\n<td>Thing law, oaths and their binding, wergild prices, outlawry, inheritance, the rules of hospitality and the duel (hólmganga).</td>\n</tr>\n<tr>\n<td>Lore (Nature)</td>\n<td>Plants, beasts, seasons, poisons, the land-spirits (landvættir); identify animals, plant creatures and fey-like folk.</td>\n</tr>\n<tr>\n<td>Lore (Dead and Monsters)</td>\n<td>Draugar, haugbúar, trolls, jötnar, dragons and the restless dead; how to lay them to rest or keep them in their mounds.</td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 400000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "WfSp6dwio9Lp96Sv",
+   "_key": "!journal.pages!bzQxt066ABcl0Gcv.WfSp6dwio9Lp96Sv",
+   "name": "Crafts and trades",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Craft (Int) and Profession (Wis) are open skills: each specialty is bought separately. Both are class skills for every class. Craft makes things; Profession earns a living (half the check result in silver per week of work) and answers practical questions about the trade. Magic items are not made with Craft; item-making is a class feature (see Classes).</p>\n<p><strong>Craft specialties</strong></p>\n<ul>\n<li>Smithing: weapons, armour, tools, pattern-welded blades</li>\n<li>Shipwright: longships, knarrs, boats; repair a hull at sea</li>\n<li>Woodcarving: staves, shields, carved posts and prows (a Rune Carver's blanks)</li>\n<li>Jewellery: arm-rings, brooches, oath-rings, gold-work</li>\n<li>Weaving: sail-cloth, tablet weaving, tapestry, cloaks</li>\n<li>Leatherwork: harness, scabbards, boots, light armour</li>\n<li>Brewing: ale, mead, the feast's drink</li>\n<li>Bone and antler: combs, gaming pieces, needles</li>\n<li>Masonry and building: longhouses, mound-graves, earthworks</li>\n</ul>\n<p><strong>Profession specialties</strong></p>\n<p>Farmer, fisher, hunter, herder, merchant, sailor, steward, smith's hand, whaler, soldier (hirdman), ferryman, thrall-overseer (for villains and history), lawspeaker's clerk.</p>\n<p><strong>Modern specialties</strong> (only for characters who have learned them; see Anachronism rules): Craft (gunsmithing), Craft (machining), Craft (chemistry lab), Profession (soldier, nurse, programmer, mechanic, journalist, archaeologist).</p>"
+   },
+   "sort": 500000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "zMPYdI855hduqNNo",
+   "_key": "!journal.pages!bzQxt066ABcl0Gcv.zMPYdI855hduqNNo",
+   "name": "Magic skills",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Three trained-only skills replace Spellcraft and Use Magic Device, one per tradition, each on that tradition's casting ability. They never replace Inscription, Surge or Petition rolls; they help a character understand, identify and handle magic.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Skill</th>\n<th>Ability</th>\n<th>Tradition</th>\n<th>Used for</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Runelore</td>\n<td>Int</td>\n<td>Runic</td>\n<td>Read a rune program and predict what it will do; identify a rune item or a spell being carved; find and fix a Bug in a stave before it runs (DC 15 + tier); trigger a stave or stone you can't carve (DC 20 + tier).</td>\n</tr>\n<tr>\n<td>Namesight</td>\n<td>Wis</td>\n<td>Name</td>\n<td>Sense a Name being spoken and guess the spell; perceive the true Name of a thing or place; read fate-knots; tell how close a caster is to a Surge by their fever.</td>\n</tr>\n<tr>\n<td>Rites</td>\n<td>Cha</td>\n<td>Divine</td>\n<td>Lead a sacrifice (blót), funeral or hallowing; identify a liturgy or relic and its god; read omens of a god's Favor; recognise a priest's priesthood by sign and word.</td>\n</tr>\n</tbody>\n</table>\n<p>A character may use any of the three to identify another tradition's spell at +5 DC.</p>"
+   },
+   "sort": 600000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "3WLiFwvKTllXdMSU",
+   "_key": "!journal.pages!bzQxt066ABcl0Gcv.3WLiFwvKTllXdMSU",
+   "name": "Modern skills",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Eight modern skills came with the world hoppers. They are on no class list: an Earthborn character gets two of them as class skills from their background, and anyone else must learn them first (see Anachronism rules). All are trained only.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Skill</th>\n<th>Ability</th>\n<th>Used for</th>\n<th>Where it meets magic</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Computers</td>\n<td>Int</td>\n<td>Program, hack, recover data, run and repair software.</td>\n<td>Rune programs are code. 5 ranks in Computers gives +2 on Runelore, and the reverse.</td>\n</tr>\n<tr>\n<td>Electronics</td>\n<td>Int</td>\n<td>Build and fix circuits, radios, power supplies, sensors; scavenge parts.</td>\n<td>Rune-circuits: carved runes that carry current. Needed to wire a device to a rune-battery.</td>\n</tr>\n<tr>\n<td>Engineering</td>\n<td>Int</td>\n<td>Mechanics, structures, engines, hydraulics, siege-scale building, reading blueprints.</td>\n<td>Dvergar forge-craft and Dwarf-wrought bodies can be studied (Lore and Engineering both work, +2 if you have both).</td>\n</tr>\n<tr>\n<td>Science</td>\n<td>Int</td>\n<td>Chemistry, physics, biology, geology: analyse a sample, make a reagent, explain a phenomenon.</td>\n<td>Measure a spell's effects; does not explain why magic works (no check can).</td>\n</tr>\n<tr>\n<td>Medicine</td>\n<td>Wis</td>\n<td>Diagnose, operate, prescribe, treat infection and shock. Better than Healing with the right kit; worse without it.</td>\n<td>Can lower Strain fever like Healing and also treats a Wound in one day instead of a week. Cannot cure Strain.</td>\n</tr>\n<tr>\n<td>Vehicles</td>\n<td>Dex</td>\n<td>Drive cars, trucks and bikes; fly a small aircraft (DC +10); run powered boats.</td>\n<td>A rune-engine or nafn-ship (a Name-driven vessel) uses Vehicles to steer, not Seafaring.</td>\n</tr>\n<tr>\n<td>Investigation</td>\n<td>Int</td>\n<td>Forensics, archives, records, interviews, searching a database or the web.</td>\n<td>Find a hidden pattern in sagas, omens or rune records; trace who carved a stave.</td>\n</tr>\n<tr>\n<td>Tactics</td>\n<td>Int</td>\n<td>Modern small-unit tactics, logistics, planning, maps and radio drill.</td>\n<td>Once per combat, a successful DC 20 check before initiative grants one Teamwork feat you know to allies who can hear you, as a Skald's battle-chant.</td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 700000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "fakg21aWkzXOunPv",
+   "_key": "!journal.pages!bzQxt066ABcl0Gcv.fakg21aWkzXOunPv",
+   "name": "Anachronism rules",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Modern skills work in Midgard only as far as the tools and the world allow. Three rules handle this: who may learn them, what kit they need, and how far the world's technology has come.</p>\n<h3>Learning across eras</h3>\n<ul>\n<li><strong>Earthborn characters</strong> start with two modern skills as class skills (from their background) and may put ranks in any modern skill. They start with a -2 penalty on Lore (Law), Lore (Sagas) and Diplomacy at a Thing until they have spent one month in Midgard.</li>\n<li><strong>Saga-born characters</strong> may put ranks in a modern skill only after a teacher (usually a world hopper or a Dawn-trained scholar) spends four weeks of downtime with them. A modern skill learned this way can become a class skill through a feat (<em>Student of the Future</em>, to be added to the Feats doc).</li>\n<li>Both sides can learn the other's world: a world hopper can take Flyting, Seafaring or Rites like anyone else.</li>\n</ul>\n<h3>Tools and kits</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Kit</th>\n<th>Modifier</th>\n<th>Example</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>None</td>\n<td>Most tasks impossible; simple ones at -5</td>\n<td>Diagnosing a fever by symptoms alone</td>\n</tr>\n<tr>\n<td>Improvised</td>\n<td>-2</td>\n<td>Dvergar tools, a bone-saw, a rune-battery wired to a dead phone</td>\n</tr>\n<tr>\n<td>Proper modern kit</td>\n<td>+0</td>\n<td>A medical bag, a laptop, a toolbox</td>\n</tr>\n<tr>\n<td>Workshop or lab</td>\n<td>+2</td>\n<td>A field hospital, a forge-lab beneath a dvergar hall</td>\n</tr>\n</tbody>\n</table>\n<p>Modern devices need power. Batteries run down (track charges per device), and fresh power comes from a generator, sunlight, a Rune Carver's rune-battery (a stone holding a charge) or, at great risk, a captured shard of Múspell-fire.</p>\n<h3>Technology tiers</h3>\n<p>Technology rises slowly across the books because the Sending is one way. About a million people were taken from Earth in 2010, and Lucifer sends them into Midgard five a week, so the last arrive about 3,800 years after the first. Each brings only what was on them and what they knew in 2010; nothing from after 2010 ever arrives. Dawn rebuilds Earth's know-how one arrival at a time. The tier sets what can be built, bought or repaired in Midgard, not what a hopper carries in.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Tier</th>\n<th>Name</th>\n<th>What exists in Midgard</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>0</td>\n<td>Saga age</td>\n<td>Iron, sail, oar, runes. Modern skills need carried-in kit.</td>\n</tr>\n<tr>\n<td>1</td>\n<td>Forge-dawn</td>\n<td>Dvergar learn from the hoppers of Dawn: clockwork, gears, better steel, simple chemistry. Improvised kit becomes common.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Rune-engines</td>\n<td>Steam and rune-driven engines, printing, gunpowder (if wanted). Engineering and Science find proper kit in big halls.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Lightning-age</td>\n<td>Electricity through rune-circuits, radio, electric light. Electronics becomes a trade.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Weave of Yggdrasil</td>\n<td>Computers grown or carved into the World Tree's network; magic and code merge. Runelore and Computers become one discipline.</td>\n</tr>\n</tbody>\n</table>\n<h3>Magic meets technology</h3>\n<ul>\n<li><strong>Runic magic</strong> treats a device like a stave: a rune program can be carved onto a machine and runs through it. Bugs in rune-tech misfire as the device misbehaving.</li>\n<li><strong>Name magic</strong> works on machines only once someone has learned the device's true Name; new inventions have weak, unformed Names, so the first Namespeaker to name a machine may shape what it becomes.</li>\n<li><strong>Divine magic</strong> depends on the god: open question for how each priesthood sees technology (see below).</li>\n</ul>"
+   },
+   "sort": 800000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "1lGnEJmD1tMA69jj",
+   "_key": "!journal.pages!bzQxt066ABcl0Gcv.1lGnEJmD1tMA69jj",
+   "name": "Class skills",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Craft and Profession are class skills for every class and are not repeated below. Ranks per level are before the Int modifier.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Class</th>\n<th>Ranks / level</th>\n<th>Class skills</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Berserker</td>\n<td>4</td>\n<td>Acrobatics, Animal Handling, Athletics, Flyting, Intimidate, Lore (Nature), Perception, Seafaring, Survival</td>\n</tr>\n<tr>\n<td>Goði / Gyðja</td>\n<td>2</td>\n<td>Diplomacy, Healing, Linguistics, Lore (Gods), Lore (Law), Lore (Nine Realms), Lore (Sagas), Rites, Sense Motive</td>\n</tr>\n<tr>\n<td>Namespeaker</td>\n<td>2</td>\n<td>Guile, Intimidate, Lore (Dead and Monsters), Lore (Nine Realms), Namesight, Perception, Sense Motive</td>\n</tr>\n<tr>\n<td>Oathsworn</td>\n<td>2</td>\n<td>Animal Handling, Diplomacy, Flyting, Healing, Lore (Gods), Lore (Law), Rites, Sense Motive</td>\n</tr>\n<tr>\n<td>Rune Carver</td>\n<td>4</td>\n<td>Linguistics, all Lore, Perception, Runelore, Thievery</td>\n</tr>\n<tr>\n<td>Rune-Warrior</td>\n<td>2</td>\n<td>Athletics, Flyting, Intimidate, Lore (Nine Realms), Perception, Runelore, Seafaring, Survival</td>\n</tr>\n<tr>\n<td>Seiðr-seer</td>\n<td>2</td>\n<td>Acrobatics, Athletics, Intimidate, Lore (Dead and Monsters), Lore (Nine Realms), Namesight, Sense Motive</td>\n</tr>\n<tr>\n<td>Shield-Maiden / Huskarl</td>\n<td>2</td>\n<td>Animal Handling, Athletics, Flyting, Intimidate, Lore (Sagas), Seafaring, Survival</td>\n</tr>\n<tr>\n<td>Skald</td>\n<td>6</td>\n<td>Acrobatics, Diplomacy, Flyting, Guile, Intimidate, Linguistics, all Lore, Perception, Perform, Sense Motive, Stealth; Rites if ordained, Namesight if not</td>\n</tr>\n<tr>\n<td>Wanderer</td>\n<td>6</td>\n<td>Acrobatics, Animal Handling, Athletics, Diplomacy, Healing, Lore (Nature), Lore (Nine Realms), Perception, Rites, Seafaring, Sense Motive, Stealth, Survival, Thievery</td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 900000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "DxM696Q1tHszK2UN",
+   "_key": "!journal.pages!bzQxt066ABcl0Gcv.DxM696Q1tHszK2UN",
+   "name": "Earthborn backgrounds",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>A world hopper takes one background at 1st level (full write-ups in the Backgrounds doc). It gives two modern class skills and one rank in each.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Background</th>\n<th>Modern class skills</th>\n<th>Also gains</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Field medic</td>\n<td>Medicine, Science</td>\n<td>A medical bag (proper kit, 10 uses)</td>\n</tr>\n<tr>\n<td>Programmer</td>\n<td>Computers, Electronics</td>\n<td>A laptop from 2010, charged when they were taken</td>\n</tr>\n<tr>\n<td>Mechanic</td>\n<td>Engineering, Vehicles</td>\n<td>A toolbox (proper kit)</td>\n</tr>\n<tr>\n<td>Researcher or archaeologist</td>\n<td>Investigation, Science</td>\n<td>+2 on one Lore skill: they studied the sagas before arriving</td>\n</tr>\n<tr>\n<td>Soldier</td>\n<td>Tactics, Medicine</td>\n<td>Profession (soldier) as a class skill</td>\n</tr>\n<tr>\n<td>Scientist</td>\n<td>Science, Engineering</td>\n<td>Studies the arrival ground in Dawn; an adventure hook, not a power</td>\n</tr>\n<tr>\n<td>Driver or pilot</td>\n<td>Vehicles, Tactics</td>\n<td>Car keys and a multi-tool; the car stayed on Earth</td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 1000000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "rq6rqo9Stv3iWnMj",
+   "_key": "!journal.pages!bzQxt066ABcl0Gcv.rq6rqo9Stv3iWnMj",
+   "name": "Open questions",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<ul>\n<li>Firearms: proficiency and guns belong in the weapons and armour doc; do they exist before Tech tier 2?</li>\n<li>How does each priesthood see technology? One idea: the Asgardian Council embraces it as Odin's hunger for knowledge, the Children of the End see it as the world's new ending, and the Wanderers fear what it does to Yggdrasil.</li>\n<li>Should the four-week teaching time for Saga-born characters shorten as the tech tier rises?</li>\n<li>Add <em>Student of the Future</em> (General feat) and a matching <em>Saga-Learned</em> feat for world hoppers to the Feats doc.</li>\n<li>Tactics granting a Teamwork feat overlaps the Skald and Huskarl; needs playtesting.</li>\n<li>Racial favoured-class rewards could give bonus ranks in signature skills (Dvergar: Craft, Marbendlar: Seafaring).</li>\n</ul>"
+   },
+   "sort": 1100000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  }
+ ],
+ "folder": null,
+ "sort": 700000,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

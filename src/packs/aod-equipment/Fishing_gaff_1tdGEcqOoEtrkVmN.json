@@ -1,0 +1,30 @@
+{
+ "_id": "1tdGEcqOoEtrkVmN",
+ "_key": "!items!1tdGEcqOoEtrkVmN",
+ "name": "Fishing gaff",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp</p><p><strong>Damage:</strong> 1d4</p><p><strong>Crit:</strong> ×2</p><p><strong>Weight:</strong> 2 lb</p><p><strong>Type:</strong> P</p><p><strong>Traits:</strong> Hooking</p>"
+  },
+  "subType": "simple",
+  "price": 2.0,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "XtIpcSyrodOyicaH",
+ "sort": 11,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Simple weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

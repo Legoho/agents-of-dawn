@@ -7,8 +7,21 @@ A Foundry VTT module that adds the Agents of Dawn saga rules to the Pathfinder 1
 
 ## Installing
 
-1. Unzip into your Foundry user data folder, so that you have `Data/modules/agents-of-dawn/module.json`.
-2. Restart Foundry, open a Pathfinder 1e world and enable **Agents of Dawn** under *Manage Modules*.
+In Foundry, go to **Add-on Modules → Install Module** and paste this into **Manifest URL**:
+
+```
+https://github.com/Legoho/agents-of-dawn/releases/latest/download/module.json
+```
+
+Then enable **Agents of Dawn** in a Pathfinder 1e world under *Manage Modules*. New versions show an **Update** button in Foundry's module list.
+
+## Releasing a new version
+
+1. Commit your changes. Compendium contents live as JSON in `src/packs/`; the database files in `packs/` are built during the release and never committed.
+2. On GitHub, publish a release with a tag like `v0.1.2`.
+3. The *Release* workflow sets the version and download link in `module.json`, builds the compendiums, and attaches `module.json` and `agents-of-dawn.zip` to the release.
+
+To build the compendiums locally: `npm install`, then `npm run build:packs`.
 
 ## What it adds
 
@@ -38,7 +51,7 @@ Runes, Names and Gods tabs appear when the character has a class of that traditi
 | Compendium | Contents |
 | --- | --- |
 | Rules | All 14 rules docs as journals, one page per section |
-| Races | 18 races (PF1e race items) |
+| Races | 19 races, Aesterlar included (PF1e race items) |
 | Classes | 10 classes (PF1e class items with hit die, BAB and saves) |
 | Feats | 150 feats in General, Combat, Metamagic and Teamwork folders |
 | Backgrounds | 11 backgrounds (trait items), Earthborn and Saga-born |

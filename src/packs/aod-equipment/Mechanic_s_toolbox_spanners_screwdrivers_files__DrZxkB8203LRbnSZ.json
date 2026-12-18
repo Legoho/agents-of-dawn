@@ -1,0 +1,31 @@
+{
+ "_id": "DrZxkB8203LRbnSZ",
+ "_key": "!items!DrZxkB8203LRbnSZ",
+ "name": "Mechanic's toolbox (spanners, screwdrivers, files)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>80 gp; 20 lb. Proper kit for Engineering. Tech: Tier 1 (Forge-dawn, precision gears) · Engineering DC 15 · none</p>"
+  },
+  "price": 80.0,
+  "weight": {
+   "value": 20.0
+  }
+ },
+ "folder": "4FFaP5dzCgX0GlgT",
+ "sort": 193,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made kits",
+   "tech": "Tier 1 (Forge-dawn, precision gears) · Engineering DC 15 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

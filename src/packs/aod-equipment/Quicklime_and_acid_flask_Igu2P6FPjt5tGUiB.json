@@ -1,0 +1,31 @@
+{
+ "_id": "Igu2P6FPjt5tGUiB",
+ "_key": "!items!Igu2P6FPjt5tGUiB",
+ "name": "Quicklime and acid flask",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>15 gp. Thrown 10 ft; 1d6 acid and blinded 1 round (Reflex DC 13 negates the blindness). Tech: Tier 1 (Forge-dawn, basic chemistry) · Science DC 15 · none</p>"
+  },
+  "price": 15.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "njiwSlA35fj6AuUf",
+ "sort": 222,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made medicine and chemistry",
+   "tech": "Tier 1 (Forge-dawn, basic chemistry) · Science DC 15 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

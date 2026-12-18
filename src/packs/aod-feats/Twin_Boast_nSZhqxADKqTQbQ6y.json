@@ -1,0 +1,27 @@
+{
+ "_id": "nSZhqxADKqTQbQ6y",
+ "_key": "!items!nSZhqxADKqTQbQ6y",
+ "name": "Twin Boast",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Glory, Wounds and Hated foe</em></p><p><strong>Prerequisites:</strong> BAB +4</p><p><strong>Benefit:</strong> Make two boasts before a fight instead of one</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 1090,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Glory, Wounds and Hated foe"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

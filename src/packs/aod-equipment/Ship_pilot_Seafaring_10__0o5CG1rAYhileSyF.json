@@ -1,0 +1,29 @@
+{
+ "_id": "0o5CG1rAYhileSyF",
+ "_key": "!items!0o5CG1rAYhileSyF",
+ "name": "Ship pilot (Seafaring 10+)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp per day</p>"
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 261,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

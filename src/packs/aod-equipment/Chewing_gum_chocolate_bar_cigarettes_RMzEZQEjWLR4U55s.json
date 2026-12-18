@@ -1,0 +1,31 @@
+{
+ "_id": "RMzEZQEjWLR4U55s",
+ "_key": "!items!RMzEZQEjWLR4U55s",
+ "name": "Chewing gum, chocolate bar, cigarettes",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>5–30 gp each. Gone once eaten; cigarettes are a fierce hopper currency. Copy: Tier 1 for chocolate and tobacco once seeds or beans arrive</p>"
+  },
+  "price": 30.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ojBd6gQfdrmq6pAs",
+ "sort": 324,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Pocket relics",
+   "tech": null,
+   "copy": "Tier 1 for chocolate and tobacco once seeds or beans arrive"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

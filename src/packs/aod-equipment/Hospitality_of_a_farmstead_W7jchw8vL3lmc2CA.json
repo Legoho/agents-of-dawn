@@ -1,0 +1,29 @@
+{
+ "_id": "W7jchw8vL3lmc2CA",
+ "_key": "!items!W7jchw8vL3lmc2CA",
+ "name": "Hospitality of a farmstead",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost per night:</strong> free, by custom</p><p><strong>Notes:</strong> 3 nights; refusing a guest is a disgrace, abusing a host an outlawry offence</p>"
+  },
+  "price": 0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "DNjbKDvN16pglgIB",
+ "sort": 254,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Lodging"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "JhJX91B0x0ITlpW9",
+ "_key": "!items!JhJX91B0x0ITlpW9",
+ "name": "Wound-curse IV",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Touch deals 4d8 + CL (max +20) [inflict critical wounds]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> Children</p>"
+  },
+  "level": 4
+ },
+ "folder": "xStahmmUOz97HkNW",
+ "sort": 70,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "children",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

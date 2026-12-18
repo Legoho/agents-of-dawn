@@ -1,0 +1,31 @@
+{
+ "_id": "0uoVnkcy0LFRN4Cv",
+ "_key": "!items!0uoVnkcy0LFRN4Cv",
+ "name": "Field radio",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>3,000 gp; 30 lb. Talk across 30 miles to another set. Tech: Tier 3 (Lightning-age, radio) · Electronics DC 25 · battery, generator or rune-cell</p>"
+  },
+  "price": 3000.0,
+  "weight": {
+   "value": 30.0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 150,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 3 (Lightning-age, radio) · Electronics DC 25 · battery, generator or rune-cell",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

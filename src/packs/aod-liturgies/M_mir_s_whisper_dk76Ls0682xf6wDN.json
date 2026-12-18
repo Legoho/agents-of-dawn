@@ -1,0 +1,28 @@
+{
+ "_id": "dk76Ls0682xf6wDN",
+ "_key": "!items!dk76Ls0682xf6wDN",
+ "name": "Mímir's whisper",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Odin (the Hanged One).</em></p><p><strong>Effect:</strong> +2 on one Knowledge check; the caster takes 1 damage</p>"
+  },
+  "level": 0
+ },
+ "folder": "OYCyPAADD9a9XVWy",
+ "sort": 127,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "odin",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

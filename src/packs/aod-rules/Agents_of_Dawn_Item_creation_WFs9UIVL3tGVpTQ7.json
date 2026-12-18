@@ -1,0 +1,309 @@
+{
+ "_id": "WFs9UIVL3tGVpTQ7",
+ "_key": "!journal!WFs9UIVL3tGVpTQ7",
+ "name": "Agents of Dawn — Item creation",
+ "pages": [
+  {
+   "_id": "CpRys94MWGYtDiF6",
+   "_key": "!journal.pages!WFs9UIVL3tGVpTQ7.CpRys94MWGYtDiF6",
+   "name": "Overview",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Item creation keeps the PF1e engine (price formulas, half-price crafting, 1 day per 1,000 gp, check DC 5 + CL) but hangs it on the class and tradition rules already set. There are no item creation feats: a full caster makes permanent items from 3rd level in its own tradition only, and partial casters make their one personal item.</p>\n<p>Three things change from PF1e:</p>\n<ul>\n<li><strong>Tradition, not item type, decides who can make what.</strong> A Rune Carver can make a ring, a sword or a cloak, but every one of them is a rune program. A Goði can make the same sword, but it is a relic of a god.</li>\n<li><strong>The crafting check uses the tradition's magic skill</strong> (Runelore, Namesight or Rites) and has four degrees of success. A critical failure gives a flawed item in that tradition's own way: a Bug, a leaked Name, a rejected offering, a wild growth.</li>\n<li><strong>Items carry their tradition's nature after they are made.</strong> Rune items can be read and patched, Named things build Strain, relics can be withdrawn, and gifts must be tended.</li>\n</ul>\n<p>Earthborn know-how adds two more kinds: technological items, built with modern skills and capped by the local Technology tier, and technomagical items, where magic stands in for industry Midgard doesn't have yet. Building, writing down and teaching these is how a region's tier rises.</p>"
+   },
+   "sort": 200000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "dvz3yd4SDiuRrxL0",
+   "_key": "!journal.pages!WFs9UIVL3tGVpTQ7.dvz3yd4SDiuRrxL0",
+   "name": "Who can make what",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Eight of the ten classes make items; the other two (Berserker and Shield-Maiden / Huskarl) can only buy, find or commission them, or help with mundane Craft work.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Maker</th>\n<th>From level</th>\n<th>Makes</th>\n<th>Check skill</th>\n<th>Gold cost</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rune Carver</td>\n<td>3rd</td>\n<td>Rune items: any permanent item, as a rune program; plus rune-tablets and stones as class consumables</td>\n<td>Runelore (Int)</td>\n<td>1/4 of price</td>\n</tr>\n<tr>\n<td>Namespeaker</td>\n<td>3rd</td>\n<td>Named things: an object holding one Form or one named quality</td>\n<td>Namesight (Wis)</td>\n<td>1/2 of price</td>\n</tr>\n<tr>\n<td>Goði / Gyðja</td>\n<td>3rd</td>\n<td>Hallowed relics: any permanent item, consecrated to the maker's god</td>\n<td>Rites (Cha)</td>\n<td>1/2 of price, offered in a blót</td>\n</tr>\n<tr>\n<td>Wanderer</td>\n<td>3rd</td>\n<td>Tree-grown gifts: items of wood, bark, seed, bone or horn grown from the World Tree's living things</td>\n<td>Rites (Cha)</td>\n<td>1/2 of price, in soils and offerings</td>\n</tr>\n<tr>\n<td>Rune-Warrior</td>\n<td>3rd</td>\n<td>Skin-runes for others</td>\n<td>none</td>\n<td>200 gp per rune</td>\n</tr>\n<tr>\n<td>Oathsworn</td>\n<td>7th</td>\n<td>Oath-rings</td>\n<td>none</td>\n<td>100 gp × level</td>\n</tr>\n<tr>\n<td>Seiðr-seer</td>\n<td>7th</td>\n<td>Fate-knots</td>\n<td>none</td>\n<td>50 gp × tier × level</td>\n</tr>\n<tr>\n<td>Skald</td>\n<td>7th</td>\n<td>Saga-tokens (hymn if ordained, galdr if not)</td>\n<td>none</td>\n<td>100 gp × level</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Tradition lock.</strong> A maker can meet a spell requirement only with a spell, Form or liturgy of its own tradition. A Rune Carver cannot make a relic, and a Goði's knowledge of a liturgy does nothing for a rune item.</p>\n<p><strong>Helpers.</strong> Another caster of the same tradition can supply a spell requirement they know by working alongside the maker for the whole time. Anyone with ranks in a fitting Craft skill can work as a crafter's hand: it gives a +2 aid bonus to the check, never a requirement.</p>"
+   },
+   "sort": 300000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "Fh3o0fUmux8Wh0XQ",
+   "_key": "!journal.pages!WFs9UIVL3tGVpTQ7.Fh3o0fUmux8Wh0XQ",
+   "name": "Making a permanent item",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>A full caster follows these steps for any rune item, Named thing, relic or gift.</p>\n<ol>\n<li><strong>Set the price</strong> with the formulas in the next section. The item's caster level (CL) is the lowest CL at which its strongest spell requirement can be cast: 2 × tier − 1 (minimum 1), or the CL the formula needs if higher.</li>\n<li><strong>Meet the requirements.</strong> You need a CL of at least the item's CL, and every spell, Form or liturgy it lists, from your own tradition. Each other requirement you lack (a skill rank, a racial trait, a special place) adds +5 to the DC. A missing spell can't be skipped; get a helper who knows it.</li>\n<li><strong>Pay the cost</strong>: half the price, or a quarter of the price when a Rune Carver takes part in making it, in the materials your tradition uses. Masterwork components are paid in full and are not halved.</li>\n<li><strong>Spend the time</strong>: 1 day (8 hours) per 1,000 gp of price, minimum 1 day. Work must be in a quiet place and can stop and resume. While travelling or adventuring you can work 4 hours a day, which counts as half a day. Tree-grown gifts follow their own growing time instead.</li>\n<li><strong>Roll the check</strong> with your tradition's skill at the end: DC 5 + item CL, +5 per missing requirement. You can't take 10 if adventuring, and Glory can't be spent on it.</li>\n</ol>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Result</th>\n<th>Outcome</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Critical success (DC + 10 or more)</td>\n<td>The item is made, and you choose one: refund a quarter of the gold cost, or give the item a minor quirk of your choice (sheds light, hums near a foe, always points north).</td>\n</tr>\n<tr>\n<td>Success</td>\n<td>The item is made.</td>\n</tr>\n<tr>\n<td>Failure</td>\n<td>No item. You keep half the materials and can try again after half the original time.</td>\n</tr>\n<tr>\n<td>Critical failure (DC − 10 or worse)</td>\n<td>You make a flawed item in your tradition's way (see Tradition rules). You don't know it is flawed until it is used or studied.</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Adding to an item.</strong> You can add a power to an item that already exists by paying the difference between its old and new price, as PF1e. Only a maker of the item's own tradition can do it, except that a Rune Carver can patch any rune item.</p>"
+   },
+   "sort": 400000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "Wsk5ICCigwvKfQW4",
+   "_key": "!journal.pages!WFs9UIVL3tGVpTQ7.Wsk5ICCigwvKfQW4",
+   "name": "Pricing formulas",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Prices use PF1e's magic item table with tiers in place of spell levels. They are guidelines: compare a new item with a similar listed one and adjust.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Effect</th>\n<th>Price</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ability score bonus (enhancement)</td>\n<td>bonus² × 1,000 gp</td>\n</tr>\n<tr>\n<td>Armour or shield bonus (enhancement)</td>\n<td>bonus² × 1,000 gp</td>\n</tr>\n<tr>\n<td>Weapon bonus (enhancement)</td>\n<td>bonus² × 2,000 gp</td>\n</tr>\n<tr>\n<td>AC bonus (deflection)</td>\n<td>bonus² × 2,000 gp</td>\n</tr>\n<tr>\n<td>AC bonus (natural armour)</td>\n<td>bonus² × 2,000 gp</td>\n</tr>\n<tr>\n<td>AC bonus (other)</td>\n<td>bonus² × 2,500 gp</td>\n</tr>\n<tr>\n<td>Save bonus (resistance)</td>\n<td>bonus² × 1,000 gp</td>\n</tr>\n<tr>\n<td>Save bonus (other)</td>\n<td>bonus² × 2,000 gp</td>\n</tr>\n<tr>\n<td>Skill bonus (competence)</td>\n<td>bonus² × 100 gp</td>\n</tr>\n<tr>\n<td>CMB or CMD bonus (competence)</td>\n<td>bonus² × 500 gp</td>\n</tr>\n<tr>\n<td>Glory: +1 maximum Glory</td>\n<td>8,000 gp</td>\n</tr>\n<tr>\n<td>Glory: start each session with 1 Glory</td>\n<td>4,000 gp</td>\n</tr>\n<tr>\n<td>Strain: reduce Strain gained by 1, once per day</td>\n<td>3,000 gp × the highest tier it applies to</td>\n</tr>\n<tr>\n<td>Favor: +2 on one god's Petition rolls</td>\n<td>6,000 gp</td>\n</tr>\n<tr>\n<td>Damage reduction (stacks with heavy armour's DR)</td>\n<td>DR² × 2,000 gp</td>\n</tr>\n<tr>\n<td>Energy resistance</td>\n<td>10: 12,000 gp; 20: 28,000 gp; 30: 44,000 gp</td>\n</tr>\n<tr>\n<td>Spell resistance</td>\n<td>10,000 gp per point above SR 12 (minimum SR 13)</td>\n</tr>\n<tr>\n<td>Spell effect, single use, use-activated</td>\n<td>tier × CL × 50 gp</td>\n</tr>\n<tr>\n<td>Spell effect, command word or spoken name</td>\n<td>tier × CL × 1,800 gp</td>\n</tr>\n<tr>\n<td>Spell effect, use-activated or continuous</td>\n<td>tier × CL × 2,000 gp</td>\n</tr>\n<tr>\n<td>Uses per day</td>\n<td>divide the price above by (5 ÷ uses per day)</td>\n</tr>\n<tr>\n<td>Charges (50, not recharged)</td>\n<td>half the unlimited price</td>\n</tr>\n</tbody>\n</table>\n<p>Weapon and armour special abilities (frost, keen, bashing, fortification and so on) keep their PF1e bonus equivalents and flat prices. A weapon's total bonus can't exceed +10, and it needs at least +1 enhancement before it takes an ability.</p>\n<p><strong>Modifiers</strong></p>\n<ul>\n<li><strong>Multiple powers on one item:</strong> the most expensive at full price, each other at × 1.5.</li>\n<li><strong>No slot (carried, not worn):</strong> × 2 for bonuses; carried items that fire spells (a horn, a staff) are not doubled.</li>\n<li><strong>Wrong slot</strong> (a power on an unusual body slot): × 1.5.</li>\n<li><strong>Tier 0 spells</strong> count as tier 1/2. <strong>Continuous spells with a duration in rounds</strong> × 4, in minutes × 2, in 10 minutes × 1.5, in 24 hours or longer × 1/2.</li>\n<li><strong>Charge-per-day items for one tradition only</strong> (only usable by runecasters, say): × 0.7.</li>\n</ul>\n<p><strong>Body slots</strong></p>\n<p>Head, brow (headband), eyes, shoulders (cloak), neck, chest, body (armour), belt, wrists (one pair of bracers or up to two arm-rings), hands, two finger rings, feet. Arm-rings are the common Norse shape for magic, so the second wrist ring is a deliberate change from PF1e.</p>"
+   },
+   "sort": 500000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "gNSFTiJX9AQSpuZf",
+   "_key": "!journal.pages!WFs9UIVL3tGVpTQ7.gNSFTiJX9AQSpuZf",
+   "name": "Tradition rules",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Each tradition makes items under the procedure above, then adds its own requirements, nature and flaw.</p>\n<h3>Rune items (Rune Carver)</h3>\n<p>A rune item is a program cut into wood, bone, metal or stone. It is the cheapest tradition and the most open.</p>\n<ul>\n<li><strong>Cost and materials:</strong> 1/4 of price in pigments, blood-silver and carving tools.</li>\n<li><strong>Program:</strong> write each power as a trigger and an effect (\"when the wearer is struck by fire, cast <em>resist energy (fire)</em> on the wearer\"). The item does exactly what the runes say, for anyone who holds it.</li>\n<li><strong>Reading and patching:</strong> any runecaster can read an item with Runelore (DC 15 + CL; Rune-sight does it at once). Patching changes a trigger or target and takes 1 day per 1,000 gp of the power changed, with a check at DC 10 + CL. A failed patch by 10 or more Crashes: the item goes dark for a week.</li>\n<li><strong>Weakness:</strong> sundering the carved part, or scraping or burning the runes, suppresses the item until repaired.</li>\n<li><strong>Flaw (critical failure): Bugged.</strong> The GM secretly rewrites one word of the program: the wrong trigger, the wrong target, or a missing limit. The item still works, just not as intended.</li>\n</ul>\n<h3>Named things (Namespeaker)</h3>\n<p>A Named thing has a true name and holds one Form or one named quality behind it.</p>\n<ul>\n<li><strong>Cost and materials:</strong> half the price, spent on the object itself (it must be finely made: masterwork or worth 100 gp) and on silence and fasting during the naming.</li>\n<li><strong>One power only.</strong> A Named thing holds either one Form the maker knows, or one quality (a bonus from the price table, or one weapon or armour ability). It can't take a second power later.</li>\n<li><strong>Use:</strong> the bearer speaks the name to use a Form (a free part of the action that fires it). Qualities are always on.</li>\n<li><strong>Strain:</strong> the object gains 1 Strain each time it fires a Form, rolls the Surge die like a caster and loses all Strain at dawn. Qualities build no Strain.</li>\n<li><strong>The name is the key:</strong> anyone who learns the name (from the maker, or Namesight DC 20 + CL) can command it, and another Namespeaker who knows it can unmake it.</li>\n<li><strong>Flaw (critical failure): Leaked name.</strong> Someone else learned the name during the naming: a rival, a spirit, a passing draugr. The GM decides who and when they show it.</li>\n</ul>\n<h3>Hallowed relics (Goði / Gyðja)</h3>\n<p>A relic is any item consecrated to the maker's god. Its power is the god's, on loan.</p>\n<ul>\n<li><strong>Cost and materials:</strong> half the price, offered as sacrifice in a blót at a shrine or holy place. The maker must be ordained and at Favor 0 or higher when the blót begins.</li>\n<li><strong>Bearers:</strong> a relic works only for someone its god tolerates. It does nothing for an ordained member of the enemy priesthood, and falls silent for a bearer who acts against the god's tenets until they atone.</li>\n<li><strong>Withdrawal:</strong> if the maker's Favor drops to −3 or lower, the god may withdraw the power of every relic they made.</li>\n<li><strong>Selling:</strong> a relic can be given or bequeathed, but selling one costs the seller 1 Favor with its god if they are ordained.</li>\n<li><strong>Flaw (critical failure): Rejected offering.</strong> The sacrifice is consumed, no item is made, and the maker loses 1 Favor. A god of the Children of the End may instead accept it, but on terms the GM names.</li>\n</ul>\n<h3>Tree-grown gifts (Wanderer)</h3>\n<p>A gift is grown, not made: an ash staff, a seed necklace, a bark-faced shield, a horn shed by one of the Tree's stags.</p>\n<ul>\n<li><strong>Cost and materials:</strong> half the price, in rare soils, waters and offerings.</li>\n<li><strong>Time:</strong> 1 week per 1,000 gp of price to grow. Growing needs only 1 hour of tending a day, so you can grow while you travel, if you carry the seedling. You can grow as many gifts at once as your Wis mod (minimum 1).</li>\n<li><strong>Shape:</strong> gifts are wood, bark, seed, leaf, bone or horn. A metal weapon or mail can't be grown, but a gift can be grafted onto one: a wooden haft, a bark facing.</li>\n<li><strong>Bearers:</strong> the Tree takes no sides, so anyone of any priesthood can use a gift.</li>\n<li><strong>Tending:</strong> after a month away from soil, sunlight and water a gift falls dormant until it is tended for a day.</li>\n<li><strong>Flaw (critical failure): Wild growth.</strong> The gift works only in one season, or grows thorns that deal 1 damage to its bearer each time it is used, or puts down roots when left on the ground for an hour. The GM picks one.</li>\n</ul>\n<h3>Joint works</h3>\n<p>Two makers of different traditions can make one item together, such as a sword with a runic edge and a hallowed hilt. Each pays half the cost (a quarter of the price in total when one maker is a Rune Carver), both must be present for the whole time, and both roll; the item is flawed if either critically fails. The item has both traditions' natures and both weaknesses. A Goði of the Asgardian Council and one of the Children of the End can never make a joint work.</p>"
+   },
+   "sort": 600000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "VEQPvrNMMiVIa19C",
+   "_key": "!journal.pages!WFs9UIVL3tGVpTQ7.VEQPvrNMMiVIa19C",
+   "name": "Personal items",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Partial and half casters make one narrow kind of item, bound to one named creature. These skip the price formulas and the crafting check: the class feature sets the cost and the effect, and the item always works as made.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Item</th>\n<th>Maker</th>\n<th>Cost</th>\n<th>Time</th>\n<th>Limit out at once</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Skin-rune</td>\n<td>Rune-Warrior</td>\n<td>200 gp</td>\n<td>1 day</td>\n<td>Bearer holds 1 per 4 character levels (min 1)</td>\n<td>One learned skin-rune, tattooed for life; never goes dark or changes</td>\n</tr>\n<tr>\n<td>Oath-ring</td>\n<td>Oathsworn</td>\n<td>100 gp × maker level</td>\n<td>1 day</td>\n<td>Maker's Cha mod (min 1)</td>\n<td>+2 attack vs one named foe, +2 AC guarding one named person, or +4 saves vs one named kind of creature, while the oath holds</td>\n</tr>\n<tr>\n<td>Fate-knot</td>\n<td>Seiðr-seer</td>\n<td>50 gp × tier × maker level</td>\n<td>1 hour per tier</td>\n<td>Maker's Wis mod (min 1)</td>\n<td>One Form fires on the bearer when a named fate comes to pass; unties once used</td>\n</tr>\n<tr>\n<td>Saga-token</td>\n<td>Skald</td>\n<td>100 gp × maker level</td>\n<td>1 day</td>\n<td>Maker's Cha mod (min 1)</td>\n<td>+2 when repeating the deed it tells; stores 1 Glory per session</td>\n</tr>\n</tbody>\n</table>\n<p>Common rules:</p>\n<ul>\n<li><strong>Bound.</strong> A personal item works only for the one it names. It can't be sold, and taken from its bearer it does nothing for the thief.</li>\n<li><strong>Tradition nature.</strong> Oath-rings and hymn saga-tokens follow relic rules (withdrawn if the maker's Favor falls to −3). Fate-knots and galdr saga-tokens are Named: they gain 1 Strain per use and can Surge. Skin-runes can be read like rune items but never patched.</li>\n<li><strong>Breaking.</strong> A broken oath cracks the ring and costs bearer and maker 1 Favor each. A destroyed knot or token is simply gone; a skin-rune ends only with its bearer's death.</li>\n<li><strong>Slots.</strong> Oath-rings and saga-token arm-rings use a wrist slot. Fate-knots, skin-runes and plaque or stick tokens use no slot.</li>\n</ul>"
+   },
+   "sort": 700000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "LtrhGa8Pe2TIBqee",
+   "_key": "!journal.pages!WFs9UIVL3tGVpTQ7.LtrhGa8Pe2TIBqee",
+   "name": "Mundane and masterwork crafting",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Anyone can make ordinary goods with the Craft skill, using PF1e's weekly progress rule with degrees of success.</p>\n<ol>\n<li><strong>Pay a third of the price</strong> in raw materials.</li>\n<li><strong>Roll Craft once per week</strong> of work against the item's DC.</li>\n<li><strong>Progress:</strong> on a success, multiply your check result by the DC; that many silver pieces of the price are done. The item is finished when progress reaches its price in sp. For a day's work, divide the week's progress by 7.</li>\n</ol>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Result</th>\n<th>Progress</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Critical success</td>\n<td>Double progress</td>\n</tr>\n<tr>\n<td>Success</td>\n<td>Check × DC in sp</td>\n</tr>\n<tr>\n<td>Failure</td>\n<td>No progress this week</td>\n</tr>\n<tr>\n<td>Critical failure</td>\n<td>No progress, and half the raw materials are ruined</td>\n</tr>\n</tbody>\n</table>\n<p>You can add 10 to the DC to work twice as fast. Craft can also repair an item at a fifth of its price, with the same DC.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Item</th>\n<th>Craft</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Simple weapon, bow, sling</td>\n<td>weapons or bows</td>\n<td>12</td>\n</tr>\n<tr>\n<td>Martial weapon (sword, Dane axe, bearded axe)</td>\n<td>weapons</td>\n<td>15</td>\n</tr>\n<tr>\n<td>Exotic weapon</td>\n<td>weapons</td>\n<td>18</td>\n</tr>\n<tr>\n<td>Armour or shield</td>\n<td>armour</td>\n<td>10 + armour or shield bonus</td>\n</tr>\n<tr>\n<td>Masterwork component</td>\n<td>as the item</td>\n<td>20</td>\n</tr>\n<tr>\n<td>Boat (færæingr, karve)</td>\n<td>ships</td>\n<td>15</td>\n</tr>\n<tr>\n<td>Longship (snekkja, drakkar)</td>\n<td>ships</td>\n<td>20</td>\n</tr>\n<tr>\n<td>Very simple item (spoon, rope, cloak)</td>\n<td>any</td>\n<td>5</td>\n</tr>\n<tr>\n<td>Fine jewellery, arm-ring of silver</td>\n<td>jewellery</td>\n<td>15</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Masterwork.</strong> The masterwork component is crafted as its own item: +300 gp for a weapon (+1 attack), +150 gp for armour or a shield (armour check penalty −1 less). Every magic weapon, armour piece and shield must be masterwork first, and every Named thing must be masterwork or worth 100 gp.</p>\n<p><strong>Modern goods.</strong> Devices from Earth's know-how follow the next section, Technological items.</p>"
+   },
+   "sort": 800000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "2oPuVG5IH3z6aQb8",
+   "_key": "!journal.pages!WFs9UIVL3tGVpTQ7.2oPuVG5IH3z6aQb8",
+   "name": "Technological items",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Devices are built like mundane goods, but with a modern skill instead of Craft, and the region's Technology tier caps what can be built. Each device has a tier (0–4), a skill, a DC, a price and a power need.</p>\n<p><strong>Building.</strong> Pay a third of the price in raw materials and roll the device's skill (Engineering, Electronics, Science, Computers, Medicine or Vehicles) once a week, under the weekly progress rule and degrees of success in Mundane crafting. A Saga-born builder must have learned the skill first (a teacher and 4 weeks, as the Skills doc sets).</p>\n<p><strong>Blueprints.</strong> You need a blueprint, or to know the device by heart. An Earthborn with ranks in the skill knows the devices of their field as they were in 2010, never later; the GM judges what their background plausibly covers. Drawing a blueprint takes 1 day per device tier and a check against DC 10 + 5 × tier. A blueprint lets anyone with the skill build the device, and it can be copied, sold or stolen.</p>\n<p><strong>The tier gate.</strong> Compare the device's tier with the Technology tier of the place it is built.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Device tier</th>\n<th>What it takes</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>At or below the local tier</td>\n<td>Normal build.</td>\n</tr>\n<tr>\n<td>One above</td>\n<td>A prototype: a blueprint is needed, DC +5, raw materials × 2. On a natural 1 when it is used, it breaks until repaired (1 hour, same DC).</td>\n</tr>\n<tr>\n<td>Two or more above</td>\n<td>Impossible, unless each missing tier is bridged by one Earth part or by technomagic (next section).</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Power.</strong> A device without power does nothing.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Tier</th>\n<th>Power</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>0–1</td>\n<td>Muscle, springs, weights, water or wind wheels</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Steam (a day's fuel) or a rune-engine</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Electricity: batteries, generators, rune-cells</td>\n</tr>\n<tr>\n<td>4</td>\n<td>The Weave of Yggdrasil, or a tier 3 source at half effect</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Earth relics.</strong> Whatever hoppers carried in (a phone, a lighter, a wristwatch, a pack of antibiotics) can't be copied above the local tier, but it can be used until it fails, studied, or salvaged. Studying a relic for a week gives +2 on the blueprint check for a device of its kind. Salvaging destroys it and yields one Earth part: a component no Midgard forge can make, which bridges one missing tier for one device.</p>\n<p><strong>Sample devices</strong> (prices are placeholders)</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Device</th>\n<th>Tier</th>\n<th>Skill</th>\n<th>DC</th>\n<th>Price</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Spyglass</td>\n<td>1</td>\n<td>Engineering</td>\n<td>15</td>\n<td>100 gp</td>\n<td>Halves Perception distance penalties</td>\n</tr>\n<tr>\n<td>Antiseptic kit (distilled spirit, boiled linen)</td>\n<td>1</td>\n<td>Medicine</td>\n<td>15</td>\n<td>50 gp</td>\n<td>+2 on Medicine to treat Wounds; a treated Wound can't fester</td>\n</tr>\n<tr>\n<td>Crank-crossbow</td>\n<td>1</td>\n<td>Engineering</td>\n<td>18</td>\n<td>250 gp</td>\n<td>Reload a heavy crossbow as a move action</td>\n</tr>\n<tr>\n<td>Printing press</td>\n<td>2</td>\n<td>Engineering</td>\n<td>20</td>\n<td>1,500 gp</td>\n<td>Copies blueprints and treatises; needed to spread breakthroughs quickly</td>\n</tr>\n<tr>\n<td>Steam pump</td>\n<td>2</td>\n<td>Engineering</td>\n<td>20</td>\n<td>2,000 gp</td>\n<td>Drains mines and ships; a hall built around one can power tier 2 workshops</td>\n</tr>\n<tr>\n<td>Field radio</td>\n<td>3</td>\n<td>Electronics</td>\n<td>25</td>\n<td>3,000 gp</td>\n<td>Talk across 30 miles to another set</td>\n</tr>\n<tr>\n<td>Electric lamp and cells</td>\n<td>3</td>\n<td>Electronics</td>\n<td>20</td>\n<td>300 gp</td>\n<td>Bright light 60 ft for 8 hours per charge</td>\n</tr>\n<tr>\n<td>Weave terminal</td>\n<td>4</td>\n<td>Computers</td>\n<td>30</td>\n<td>10,000 gp</td>\n<td>Reads and writes the World Tree's network; see Advancing technology</td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 900000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "iALTPwaOEb27Nvks",
+   "_key": "!journal.pages!WFs9UIVL3tGVpTQ7.iALTPwaOEb27Nvks",
+   "name": "Technomagical items",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>A technomagical item is a device with magic in its workings: a lamp lit by a rune-cell, a wagon whose boiler burns on a Named fire. Magic can do the job of industry Midgard doesn't have yet, so technomagic is the fastest way to push technology ahead.</p>\n<p><strong>Making one.</strong> It is a joint work between a tech builder and a magic maker; one character with both can do it alone.</p>\n<ol>\n<li>Build the device under Technological items.</li>\n<li>Make the magic under the permanent item procedure and your tradition's rules, with the device as the item.</li>\n<li><strong>Price</strong> = device price + magic price. <strong>Gold cost</strong> = a third of the device price in raw materials, plus half the magic price, or a quarter when a Rune Carver takes part.</li>\n</ol>\n<p><strong>Bridging tiers.</strong> A bridge is a magic power that does a missing tier's job: a rune-cell instead of a battery, a Named fire instead of a coal-fed boiler, a blessing that keeps a seal from leaking.</p>\n<ul>\n<li>Each bridge covers one tier above the local Technology tier. Price: 500 gp × device tier, with a CL of 2 × device tier − 1.</li>\n<li>A device whose missing tiers are all bridged is built normally, with no prototype penalty. One tier left unbridged makes it a prototype; two left unbridged makes it impossible.</li>\n<li>The bridge's tradition nature stays with the device: rune-cells can be read and patched, a Named boiler builds Strain, a blessing can be withdrawn.</li>\n</ul>\n<p><strong>By tradition</strong></p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Tradition</th>\n<th>Technomagic</th>\n<th>Nature in a machine</th>\n<th>Flaw on a critical failure</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Runic</td>\n<td>Rune-circuits, rune-engines and runeware: rune programs that run a device to the letter</td>\n<td>Works for anyone; any runecaster can read and patch it, and at tier 4 so can anyone with Computers</td>\n<td>Bugged: the machine runs the wrong program, faithfully</td>\n</tr>\n<tr>\n<td>Name</td>\n<td>Named engines: a machine with a true name holding one Form or quality</td>\n<td>Gains 1 Strain per use of its Form, or per 4 hours a Named bridge runs; Strain shows as heat, smoke and shaking, and a Surge makes it lurch, burn or act on its own</td>\n<td>Leaked name: someone else can command the engine</td>\n</tr>\n<tr>\n<td>Divine (relic)</td>\n<td>Hallowed machines: a device consecrated to a god</td>\n<td>Only if the god accepts the machine, which the GM decides by the god's nature and which a Rites petition can ask; works only for bearers the god tolerates</td>\n<td>Rejected offering: no magic, the maker loses 1 Favor</td>\n</tr>\n<tr>\n<td>Divine (gift)</td>\n<td>Grown machines: circuit-bark, seed-cells, sap-lines</td>\n<td>Must be tended like any gift; at tier 4 these are how Weave terminals are made</td>\n<td>Wild growth: the machine sprouts, roots or works only in one season</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Examples</strong></p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Item</th>\n<th>Built in</th>\n<th>Makers</th>\n<th>Price</th>\n<th>Gold cost</th>\n<th>Checks</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Rune-cell lamp: tier 3 electric lamp, rune-cell bridge</td>\n<td>Tier 2 town</td>\n<td>Electronics builder + Rune Carver</td>\n<td>1,800 gp (lamp 300 + bridge 1,500)</td>\n<td>475 gp (100 raw + 1/4 of 1,500)</td>\n<td>Electronics DC 20; Runelore DC 10 (CL 5)</td>\n</tr>\n<tr>\n<td>Smoke-ox: tier 2 steam wagon, Named-fire bridge, no fuel</td>\n<td>Tier 1 village</td>\n<td>Engineering builder + Namespeaker</td>\n<td>5,000 gp (wagon 4,000 + bridge 1,000)</td>\n<td>1,834 gp (1,334 raw + 1/2 of 1,000)</td>\n<td>Engineering DC 20; Namesight DC 8 (CL 3)</td>\n</tr>\n</tbody>\n</table>\n<p>The Smoke-ox gains 1 Strain per 4 hours on the road, so a long day's haul risks a Surge.</p>"
+   },
+   "sort": 1000000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "VVB9wr4BmNH0xiXN",
+   "_key": "!journal.pages!WFs9UIVL3tGVpTQ7.VVB9wr4BmNH0xiXN",
+   "name": "Advancing technology",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>A region rises one Technology tier when all three breakthroughs of the next tier are established there. Each region (Dawn, a jarldom, a trading town) has its own tier. Hoppers always arrive at Dawn, so Dawn leads and knowledge spreads outward by trade, fosterage, war and theft. Nothing newer than 2010 can ever be reached.</p>\n<p><strong>Breakthroughs by tier</strong></p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Tier</th>\n<th>Name</th>\n<th>Breakthroughs</th>\n<th>Main skills</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Forge-dawn</td>\n<td>Crucible steel; clockwork and precision gears; distillation and basic chemistry</td>\n<td>Engineering, Science</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Rune-engines</td>\n<td>Steam or rune-engine; printing press; gunpowder or machine tools (the setting's choice)</td>\n<td>Engineering, Science</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Lightning-age</td>\n<td>Generators and rune-circuit wiring; radio; electric light and cells</td>\n<td>Electronics</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Weave of Yggdrasil</td>\n<td>Transistors or grown semiconductors; the computer; the Weave link to the World Tree</td>\n<td>Electronics, Computers, with Runelore or Rites</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Establishing a breakthrough</strong> takes three steps, in order, in the region:</p>\n<ol>\n<li><strong>Proven.</strong> Build one working device of the breakthrough there: a prototype, or a technomagical version.</li>\n<li><strong>Written.</strong> Write a treatise: the blueprints and the why behind them. It takes 1 week per tier and a check against DC 15 + 5 × tier with the main skill. A printing press makes copies in a day; by hand each copy takes a week.</li>\n<li><strong>Rooted.</strong> Fund a workshop (1,000 gp × tier²) and train hands: 5 × tier people with ranks in the main skill. A teacher trains up to 1 + their Int or Wis mod students at once, in 4 weeks, as the Skills doc sets.</li>\n</ol>\n<p>Once a breakthrough is established, its devices are built normally in that region, even before the region's tier rises. Other devices of that tier are still prototypes.</p>\n<p><strong>Spreading</strong> a breakthrough to another region needs only a treatise copy, one trained hand who travels there, and a new workshop: the Proven step is skipped.</p>\n<p><strong>Pace.</strong> In the world, a tier takes generations. In play, a party can push one or two breakthroughs during a campaign through downtime. The GM sets each region's starting tier from where the book's timeline stands.</p>"
+   },
+   "sort": 1100000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "2pDcHYVk8M3Lw54h",
+   "_key": "!journal.pages!WFs9UIVL3tGVpTQ7.2pDcHYVk8M3Lw54h",
+   "name": "Special materials",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Special materials are added to the base item's price before any magic. All prices are placeholders until the weapons and armour doc sets the economy.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Material</th>\n<th>Source</th>\n<th>Effect</th>\n<th>Price</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Dwarf-steel</td>\n<td>Forged only by dvergar, or with a dvergr helper</td>\n<td>Weapons ignore hardness below 20; armour gives DR 1 (medium) or DR 2 (heavy) on top of heavy armour's DR</td>\n<td>Weapon +3,000 gp; armour +5,000 / +10,000 / +15,000 gp (light / medium / heavy)</td>\n</tr>\n<tr>\n<td>Sky-iron</td>\n<td>Fallen stars, cold-forged</td>\n<td>Bypasses DR/sky-iron of jötnar and trolls</td>\n<td>Weapon price × 2; +2,000 gp to enchant</td>\n</tr>\n<tr>\n<td>Rime-silver</td>\n<td>Mined at the edge of Niflheim</td>\n<td>Armour counts as one category lighter; weapons weigh half</td>\n<td>Armour +1,000 / +4,000 / +9,000 gp; weapons +500 gp per lb</td>\n</tr>\n<tr>\n<td>Blood-silver</td>\n<td>Silver quenched in a sacrifice</td>\n<td>Bypasses DR/silver (draugr, shapeshifters)</td>\n<td>Ammunition +2 gp each; weapons +90 to +180 gp</td>\n</tr>\n<tr>\n<td>World-ash wood</td>\n<td>Fallen Yggdrasil wood, given only by Wanderers</td>\n<td>Half weight; a gift grown of it counts as masterwork</td>\n<td>+10 gp per lb</td>\n</tr>\n<tr>\n<td>Dragon-scale</td>\n<td>Shed or taken from a wyrm</td>\n<td>Armour with resistance 5 to the wyrm's energy, free</td>\n<td>Masterwork price × 2</td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 1200000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "7qVdsb7I8oho61Nn",
+   "_key": "!journal.pages!WFs9UIVL3tGVpTQ7.7qVdsb7I8oho61Nn",
+   "name": "Worked examples",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Item</th>\n<th>Maker</th>\n<th>Price</th>\n<th>Gold cost</th>\n<th>Time</th>\n<th>Check</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Ice-biter: +1 frost longsword</td>\n<td>Rune Carver</td>\n<td>8,315 gp (+2 equivalent: 8,000; masterwork: 315)</td>\n<td>2,315 gp (1/4 of 8,000 + masterwork in full)</td>\n<td>8 days</td>\n<td>Runelore DC 13 (CL 8)</td>\n</tr>\n<tr>\n<td>Storm-horn: tier 3 lightning Form, CL 5, 3/day on its name</td>\n<td>Namespeaker</td>\n<td>16,200 gp (3 × 5 × 1,800 = 27,000, ÷ 5/3)</td>\n<td>8,100 gp + a 100 gp horn</td>\n<td>17 days</td>\n<td>Namesight DC 10 (CL 5)</td>\n</tr>\n<tr>\n<td>Týr's steadfast ring: +2 resistance on saves, arm-ring</td>\n<td>Goði of Týr</td>\n<td>6,000 gp (4,000 × 1.5 for the wrist slot)</td>\n<td>3,000 gp in a blót</td>\n<td>6 days</td>\n<td>Rites DC 11 (CL 6)</td>\n</tr>\n<tr>\n<td>Rowan-face shield: +1 heavy wooden shield</td>\n<td>Wanderer</td>\n<td>1,157 gp (+1: 1,000; masterwork shield: 157)</td>\n<td>657 gp</td>\n<td>2 weeks</td>\n<td>Rites DC 8 (CL 3)</td>\n</tr>\n</tbody>\n</table>\n<p>The horn gains 1 Strain each time it fires, so a third blast in one day can Surge. The ring is silent on any ordained member of the Children of the End.</p>"
+   },
+   "sort": 1300000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "HQE2wVL5XxNZrt6T",
+   "_key": "!journal.pages!WFs9UIVL3tGVpTQ7.HQE2wVL5XxNZrt6T",
+   "name": "Selling",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Magic items sell for half their price. Relics sold by an ordained seller cost them 1 Favor, and personal items can't be sold at all.</p>"
+   },
+   "sort": 1400000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "9NbiwJoAorNqd2k0",
+   "_key": "!journal.pages!WFs9UIVL3tGVpTQ7.9NbiwJoAorNqd2k0",
+   "name": "Open questions",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<ul>\n<li><strong>New price lines</strong> for Glory, Strain and Favor items need playtesting.</li>\n<li><strong>Heirlooms.</strong> Should personal items pass to an heir, saga-style, instead of being unsellable and bound?</li>\n<li><strong>Joint works across enemy priesthoods</strong> are banned here; confirm.</li>\n<li><strong>Item lists</strong> (weapons and armour abilities, wondrous items by tradition) are still to write.</li>\n<li><strong>Gods and machines.</strong> Which gods accept hallowed machines, and do the priesthoods take sides on technology?</li>\n<li><strong>Gunpowder</strong> at tier 2, or machine tools instead (also open in the Skills doc).</li>\n<li><strong>Device prices, bridge cost (500 gp × tier) and workshop costs</strong> are placeholders until the gear doc sets the economy.</li>\n</ul>"
+   },
+   "sort": 1500000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  }
+ ],
+ "folder": null,
+ "sort": 1300000,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

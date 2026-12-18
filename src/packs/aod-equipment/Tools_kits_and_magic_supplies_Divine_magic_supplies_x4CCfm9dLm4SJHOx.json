@@ -1,0 +1,16 @@
+{
+ "_id": "x4CCfm9dLm4SJHOx",
+ "_key": "!folders!x4CCfm9dLm4SJHOx",
+ "name": "Tools, kits and magic supplies — Divine magic supplies",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 183,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "Zf0cCs3quYiCDB1t",
+ "_key": "!items!Zf0cCs3quYiCDB1t",
+ "name": "Mead, horn",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 sp</p>"
+  },
+  "price": 0.5,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "Lc3DAxBS8aFbFAim",
+ "sort": 249,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Food and drink"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

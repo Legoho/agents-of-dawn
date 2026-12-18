@@ -1,0 +1,27 @@
+{
+ "_id": "7IdmAzrkC1qbH03m",
+ "_key": "!items!7IdmAzrkC1qbH03m",
+ "name": "Battle-Boast",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Glory, Wounds and Hated foe</em></p><p><strong>Prerequisites:</strong> Cha 13</p><p><strong>Benefit:</strong> Once per fight, as a swift action, boast about this fight (GM approves). Fulfilled: +1 Glory. Broken: lose 1 Glory, not all</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 1080,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Glory, Wounds and Hated foe"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

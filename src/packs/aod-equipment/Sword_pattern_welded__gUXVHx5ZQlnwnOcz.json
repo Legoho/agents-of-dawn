@@ -1,0 +1,30 @@
+{
+ "_id": "gUXVHx5ZQlnwnOcz",
+ "_key": "!items!gUXVHx5ZQlnwnOcz",
+ "name": "Sword (pattern-welded)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 40 gp</p><p><strong>Damage:</strong> 1d8</p><p><strong>Crit:</strong> 19–20/×2</p><p><strong>Weight:</strong> 4 lb</p><p><strong>Type:</strong> S or P</p><p><strong>Traits:</strong> Status weapon: +1 on Diplomacy and Flyting with jarls and hirdmen</p>"
+  },
+  "subType": "martial",
+  "price": 40.0,
+  "weight": {
+   "value": 4.0
+  }
+ },
+ "folder": "VS3P3EqMZ06Il4f6",
+ "sort": 13,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Martial weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

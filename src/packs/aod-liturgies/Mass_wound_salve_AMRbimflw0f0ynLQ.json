@@ -1,0 +1,29 @@
+{
+ "_id": "AMRbimflw0f0ynLQ",
+ "_key": "!items!AMRbimflw0f0ynLQ",
+ "name": "Mass wound-salve",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Up to one creature / level in 30 ft heal 1d8 + CL (max +25) [mass cure light wounds]</p><p><strong>Lists:</strong> G W · S5</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 5
+ },
+ "folder": "4aUvQKzL76HKV55W",
+ "sort": 83,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · S5",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

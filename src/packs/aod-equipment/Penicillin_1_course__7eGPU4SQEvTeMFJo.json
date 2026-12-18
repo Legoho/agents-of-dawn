@@ -1,0 +1,31 @@
+{
+ "_id": "7eGPU4SQEvTeMFJo",
+ "_key": "!items!7eGPU4SQEvTeMFJo",
+ "name": "Penicillin (1 course)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>100 gp. Cures a festering Wound or bacterial disease outright; mould cultures need a lab. Tech: Tier 3 (Lightning-age) · Science DC 25 with Medicine 1+ rank · electric incubator</p>"
+  },
+  "price": 100.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "njiwSlA35fj6AuUf",
+ "sort": 227,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made medicine and chemistry",
+   "tech": "Tier 3 (Lightning-age) · Science DC 25 with Medicine 1+ rank · electric incubator",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

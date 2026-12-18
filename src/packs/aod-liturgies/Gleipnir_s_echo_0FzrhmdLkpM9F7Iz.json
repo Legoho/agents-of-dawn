@@ -1,0 +1,28 @@
+{
+ "_id": "0FzrhmdLkpM9F7Iz",
+ "_key": "!items!0FzrhmdLkpM9F7Iz",
+ "name": "Gleipnir's echo",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Tyr (the One-Handed).</em></p><p><strong>Effect:</strong> Bind one creature of any size; it saves (Will) each round; the caster cannot use one hand while it lasts</p>"
+  },
+  "level": 8
+ },
+ "folder": "MTeR3PYEaM0J5wNq",
+ "sort": 147,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "tyr",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

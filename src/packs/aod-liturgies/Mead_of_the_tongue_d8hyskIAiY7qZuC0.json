@@ -1,0 +1,28 @@
+{
+ "_id": "d8hyskIAiY7qZuC0",
+ "_key": "!items!d8hyskIAiY7qZuC0",
+ "name": "Mead of the tongue",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Bragi (the Gods' Skald).</em></p><p><strong>Effect:</strong> Allies in 30 ft gain +1 to hit and on saves for 1 min</p>"
+  },
+  "level": 2
+ },
+ "folder": "JlQ080ccG9vHAWXI",
+ "sort": 165,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "bragi",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

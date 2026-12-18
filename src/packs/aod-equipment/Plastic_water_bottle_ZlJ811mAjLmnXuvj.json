@@ -1,0 +1,31 @@
+{
+ "_id": "ZlJ811mAjLmnXuvj",
+ "_key": "!items!ZlJ811mAjLmnXuvj",
+ "name": "Plastic water bottle",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>15 gp. A waterskin that never leaks. Copy: Tier 4</p>"
+  },
+  "price": 15.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "a2lB7RRSgClswxwP",
+ "sort": 344,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing and gear relics",
+   "tech": null,
+   "copy": "Tier 4"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

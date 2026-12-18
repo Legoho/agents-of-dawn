@@ -1,0 +1,28 @@
+{
+ "_id": "QIKQ4KZ9HAISc9wV",
+ "_key": "!items!QIKQ4KZ9HAISc9wV",
+ "name": "Tyr's judgment",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Tyr (the One-Handed).</em></p><p><strong>Effect:</strong> Every creature in 60 ft that lied under oath today is stunned 1 round (Will negates)</p>"
+  },
+  "level": 6
+ },
+ "folder": "MTeR3PYEaM0J5wNq",
+ "sort": 146,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "tyr",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

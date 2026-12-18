@@ -1,0 +1,28 @@
+{
+ "_id": "9upjCJTXIvK3b6KH",
+ "_key": "!items!9upjCJTXIvK3b6KH",
+ "name": "Kin-sense",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Nari (the Bound Son).</em></p><p><strong>Effect:</strong> Learn where one blood relative is and whether they live, anywhere on Midgard</p>"
+  },
+  "level": 4
+ },
+ "folder": "eOSdPPgaiqjcGGdI",
+ "sort": 197,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "nari",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

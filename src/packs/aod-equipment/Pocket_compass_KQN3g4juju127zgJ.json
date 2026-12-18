@@ -1,0 +1,31 @@
+{
+ "_id": "KQN3g4juju127zgJ",
+ "_key": "!items!KQN3g4juju127zgJ",
+ "name": "Pocket compass",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>25 gp. +2 Survival and Seafaring to keep direction. Copy: Tier 1 (magnetic compass)</p>"
+  },
+  "price": 25.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "a2lB7RRSgClswxwP",
+ "sort": 346,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing and gear relics",
+   "tech": null,
+   "copy": "Tier 1 (magnetic compass)"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

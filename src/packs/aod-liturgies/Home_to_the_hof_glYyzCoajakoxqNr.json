@@ -1,0 +1,29 @@
+{
+ "_id": "glYyzCoajakoxqNr",
+ "_key": "!items!glYyzCoajakoxqNr",
+ "name": "Home to the hof",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> The caster and allies return to the patron's temple; Wanderers to a tree they tended [word of recall]</p><p><strong>Lists:</strong> G W</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 6
+ },
+ "folder": "AGG1X9NhtsLOyY5M",
+ "sort": 93,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

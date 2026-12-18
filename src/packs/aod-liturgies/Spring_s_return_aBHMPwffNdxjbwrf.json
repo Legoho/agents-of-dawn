@@ -1,0 +1,28 @@
+{
+ "_id": "aBHMPwffNdxjbwrf",
+ "_key": "!items!aBHMPwffNdxjbwrf",
+ "name": "Spring's return",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Idunn (Keeper of the Apples).</em></p><p><strong>Effect:</strong> End one disease or poison, and fatigue</p>"
+  },
+  "level": 3
+ },
+ "folder": "MdtXOCV8LO4RDZBU",
+ "sort": 160,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "idunn",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "_id": "ZFzzIcRMgt1vC6sm",
+ "_key": "!folders!ZFzzIcRMgt1vC6sm",
+ "name": "Armour and shields — Armour",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 55,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

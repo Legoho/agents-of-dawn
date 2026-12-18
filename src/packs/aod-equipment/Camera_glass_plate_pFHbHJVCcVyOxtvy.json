@@ -1,0 +1,31 @@
+{
+ "_id": "pFHbHJVCcVyOxtvy",
+ "_key": "!items!pFHbHJVCcVyOxtvy",
+ "name": "Camera, glass-plate",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>500 gp; 8 lb. +2 Investigation when the scene is photographed. Tech: Tier 3 (Lightning-age) · Science DC 20 · none (flash powder optional)</p>"
+  },
+  "price": 500.0,
+  "weight": {
+   "value": 8.0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 152,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 3 (Lightning-age) · Science DC 20 · none (flash powder optional)",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

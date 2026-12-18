@@ -1,0 +1,29 @@
+{
+ "_id": "UhoQJsykypdXTYHl",
+ "_key": "!items!UhoQJsykypdXTYHl",
+ "name": "Command",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> One creature obeys a one-word command for 1 round (Will negates) [command]</p><p><strong>Lists:</strong> G · S1</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 1
+ },
+ "folder": "wJjADTJM5jPsSMPW",
+ "sort": 13,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G · S1",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

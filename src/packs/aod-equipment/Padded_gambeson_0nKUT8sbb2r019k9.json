@@ -1,0 +1,35 @@
+{
+ "_id": "0nKUT8sbb2r019k9",
+ "_key": "!items!0nKUT8sbb2r019k9",
+ "name": "Padded gambeson",
+ "type": "equipment",
+ "img": "icons/equipment/chest/breastplate-scale-grey.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 gp</p><p><strong>Category:</strong> Light</p><p><strong>AC:</strong> +1</p><p><strong>Max Dex:</strong> +8</p><p><strong>ACP:</strong> 0</p><p><strong>Speed:</strong> 30 ft</p><p><strong>Weight:</strong> 10 lb</p>"
+  },
+  "subType": "armor",
+  "armor": {
+   "value": 1,
+   "dex": 8,
+   "acp": 0
+  },
+  "price": 5.0,
+  "weight": {
+   "value": 10.0
+  }
+ },
+ "folder": "ZFzzIcRMgt1vC6sm",
+ "sort": 55,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Armour"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

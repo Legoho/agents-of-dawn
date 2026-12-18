@@ -1,0 +1,28 @@
+{
+ "_id": "rScJTAHsGeyKikoq",
+ "_key": "!items!rScJTAHsGeyKikoq",
+ "name": "Rage-gift",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Váli (the Wolf-Son).</em></p><p><strong>Effect:</strong> Allies in 30 ft rage as Berserkers for 1 min</p>"
+  },
+  "level": 6
+ },
+ "folder": "4q8PCJ351pd6MpiM",
+ "sort": 203,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "vali",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

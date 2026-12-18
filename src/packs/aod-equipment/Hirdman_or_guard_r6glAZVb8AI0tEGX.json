@@ -1,0 +1,29 @@
+{
+ "_id": "r6glAZVb8AI0tEGX",
+ "_key": "!items!r6glAZVb8AI0tEGX",
+ "name": "Hirdman or guard",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 3 sp per day</p>"
+  },
+  "price": 0.3,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 259,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

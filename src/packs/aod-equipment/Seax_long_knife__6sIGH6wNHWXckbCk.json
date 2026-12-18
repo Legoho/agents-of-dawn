@@ -1,0 +1,30 @@
+{
+ "_id": "6sIGH6wNHWXckbCk",
+ "_key": "!items!6sIGH6wNHWXckbCk",
+ "name": "Seax (long knife)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 4 gp</p><p><strong>Damage:</strong> 1d4</p><p><strong>Crit:</strong> 19–20/×2</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Type:</strong> P or S</p><p><strong>Traits:</strong> Light, Concealable</p>"
+  },
+  "subType": "simple",
+  "price": 4.0,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "XtIpcSyrodOyicaH",
+ "sort": 1,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Simple weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

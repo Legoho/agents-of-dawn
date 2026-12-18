@@ -1,0 +1,31 @@
+{
+ "_id": "zc4qKXIDfWD8TRQn",
+ "_key": "!items!zc4qKXIDfWD8TRQn",
+ "name": "Glass lantern (hooded)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>12 gp; 2 lb. 30-ft bright light for 6 hours per pint of oil; can be shuttered. Tech: Tier 1 (Forge-dawn) · Engineering DC 12 · oil</p>"
+  },
+  "price": 12.0,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 139,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 1 (Forge-dawn) · Engineering DC 12 · oil",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "JqZT9EmpAEb0SwRr",
+ "_key": "!items!JqZT9EmpAEb0SwRr",
+ "name": "Drive and Strike",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Warband</em></p><p><strong>Prerequisites:</strong> Improved Bull Rush or Improved Trip</p><p><strong>Benefit:</strong> When you bull rush or trip a foe, an adjacent partner who threatens it gets a free attack of opportunity</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1400,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Warband"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "sPiLBsK61kemZcVG",
+ "_key": "!items!sPiLBsK61kemZcVG",
+ "name": "Two-Weapon Fighting",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Weapons and style</em></p><p><strong>Prerequisites:</strong> Dex 15</p><p><strong>Benefit:</strong> Two-weapon penalties drop to −2 / −2</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 760,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Weapons and style"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

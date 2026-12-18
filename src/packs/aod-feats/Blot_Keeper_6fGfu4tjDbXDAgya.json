@@ -1,0 +1,27 @@
+{
+ "_id": "6fGfu4tjDbXDAgya",
+ "_key": "!items!6fGfu4tjDbXDAgya",
+ "name": "Blot-Keeper",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Divine</em></p><p><strong>Prerequisites:</strong> Divine caster, Knowledge (religion) 3 ranks</p><p><strong>Benefit:</strong> Your blót costs half as much. When the GM judges it worthy, you also gain +2 on your next Petition check that week</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 400,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Divine"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

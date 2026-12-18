@@ -1,0 +1,28 @@
+{
+ "_id": "WxQ8T9rWTSlt4cpk",
+ "_key": "!items!WxQ8T9rWTSlt4cpk",
+ "name": "Locked to strangers",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Frigg (the Silent Seer).</em></p><p><strong>Effect:</strong> A door or chest opens only to members of the household for 1 day / level</p>"
+  },
+  "level": 2
+ },
+ "folder": "QBVrDj6op5dnwcdg",
+ "sort": 139,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "frigg",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

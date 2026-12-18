@@ -1,0 +1,31 @@
+{
+ "_id": "rh6BQOml8QTdTxl6",
+ "_key": "!items!rh6BQOml8QTdTxl6",
+ "name": "World-ash living mail",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>10,000 gp; Medium; +6 AC; Max Dex +5; ACP −1; DR 2; heals 1 hp of its own damage per hour; grows to fit. A technomagical tree-grown gift: a Wanderer tends it. Tech: Tier 4 (Weave of Yggdrasil, Weave link) · Computers DC 30 with Rites · the Weave</p>"
+  },
+  "price": 10000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "sOr8YFjHwSbXZB96",
+ "sort": 77,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made armour",
+   "tech": "Tier 4 (Weave of Yggdrasil, Weave link) · Computers DC 30 with Rites · the Weave",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

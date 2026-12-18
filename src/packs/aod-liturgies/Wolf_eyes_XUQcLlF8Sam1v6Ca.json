@@ -1,0 +1,28 @@
+{
+ "_id": "XUQcLlF8Sam1v6Ca",
+ "_key": "!items!XUQcLlF8Sam1v6Ca",
+ "name": "Wolf-eyes",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Váli (the Wolf-Son).</em></p><p><strong>Effect:</strong> Low-light vision and scent for 10 min</p>"
+  },
+  "level": 0
+ },
+ "folder": "4q8PCJ351pd6MpiM",
+ "sort": 200,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "vali",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

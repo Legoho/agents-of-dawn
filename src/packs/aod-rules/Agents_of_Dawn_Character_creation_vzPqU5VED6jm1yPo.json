@@ -1,0 +1,309 @@
+{
+ "_id": "vzPqU5VED6jm1yPo",
+ "_key": "!journal!vzPqU5VED6jm1yPo",
+ "name": "Agents of Dawn — Character creation",
+ "pages": [
+  {
+   "_id": "X6n37RDWV7onzm5B",
+   "_key": "!journal.pages!vzPqU5VED6jm1yPo.X6n37RDWV7onzm5B",
+   "name": "Overview",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>A 1st-level Agents of Dawn character is built in eleven steps. The order follows PF1e, with Era of origin and Background placed between race and class. Status: first draft, 2026-12-16.</p>\n<p>This doc gathers the choices; the full rules stay in their own docs. Where they disagree, the specific doc wins. Anything none of them covers falls back to PF1e.</p>\n<ol>\n<li><strong>Concept</strong> — who you are, where you come from, which side of the war touches you.</li>\n<li><strong>Ability scores</strong> — point buy or 4d6 drop lowest.</li>\n<li><strong>Race</strong> — one of 17 standard races, or the Einherjar if the GM allows advanced races.</li>\n<li><strong>Era of origin</strong> — Saga-born (born on Midgard) or Earthborn (a hopper taken in 2010).</li>\n<li><strong>Background</strong> — one from your era.</li>\n<li><strong>Class</strong> — and, for divine casters, a priesthood and god.</li>\n<li><strong>Skills</strong> — ranks, class skills, background skills.</li>\n<li><strong>Feats</strong> — one at 1st level, plus any bonus feats.</li>\n<li><strong>Alignment</strong> — your temperament on the Courage × Wit grid.</li>\n<li><strong>Gold and equipment</strong> — starting gold by class; Earthborn start with what they carried.</li>\n<li><strong>Derived numbers and finishing touches</strong> — hp, AC, saves, attacks, Glory, Strain, Favor, name and history.</li>\n</ol>\n<p>Rules docs used: <a href=\"https://claude.ai/artifact/4iKkp1CqPZDuqR7JWiWF7b\">Core rules</a> · <a href=\"https://claude.ai/artifact/9nKYga3RQoCXavS6MCWRW2\">Races</a> · <a href=\"https://claude.ai/artifact/MDrbBJu3snsKw1LsrN76jC\">Skills</a> · <a href=\"https://claude.ai/artifact/U1FXvMH9hLHyLs9uD1Z7PM\">Backgrounds</a> · <a href=\"https://claude.ai/artifact/TXb6ENNWxP3u42BR6hfxYo\">Classes</a> · <a href=\"https://claude.ai/artifact/EeutwUP3iAFvvp9ed6Zzhv\">Feats</a> · <a href=\"https://claude.ai/artifact/J3iXhPdXRT8uMTt5wSUqj4\">Gods</a> · <a href=\"https://claude.ai/artifact/WCMXcdHYqTDnwkCpoTuFHE\">Magic system</a> · <a href=\"https://claude.ai/artifact/JwUaR235QcHjLc5tTvpN4P\">Combat system</a> · <a href=\"https://claude.ai/artifact/E6tWSKkYRoJRGUnzRXcKyi\">Equipment</a> · <a href=\"https://claude.ai/artifact/TrcVtQoMEh63FGs7irZtfP\">Setting primer</a></p>"
+   },
+   "sort": 200000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "coDLLZRUdfyrltWs",
+   "_key": "!journal.pages!vzPqU5VED6jm1yPo.coDLLZRUdfyrltWs",
+   "name": "Step 1: Concept",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Start with a sentence about who the character is, then answer four questions. Each answer points at a later step.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Question</th>\n<th>Shapes</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Were you born on Midgard, or taken from Earth in 2010?</td>\n<td>Era (step 4), race (step 3)</td>\n</tr>\n<tr>\n<td>Where do you stand in Ragnarök: Council, Children of the End, the World Tree, or none?</td>\n<td>Class and priesthood (step 6)</td>\n</tr>\n<tr>\n<td>What do you do when danger comes: charge, hold, or wait?</td>\n<td>Alignment (step 9)</td>\n</tr>\n<tr>\n<td>What did you leave behind, and what do you want?</td>\n<td>Background hooks (step 5), finishing touches (step 11)</td>\n</tr>\n</tbody>\n</table>\n<p>Tell the GM if your concept crosses the two warring priesthoods. Council and Children followers attack each other on sight, so a mixed party needs a reason to hold together. A Wanderer is the usual bridge.</p>"
+   },
+   "sort": 300000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "VOIafQQDsmLf5z5g",
+   "_key": "!journal.pages!vzPqU5VED6jm1yPo.VOIafQQDsmLf5z5g",
+   "name": "Step 2: Ability scores",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Use point buy with 15 points unless the GM picks another method. The six scores are PF1e's: Str, Dex, Con, Int, Wis, Cha.</p>\n<p><strong>Methods</strong></p>\n<ul>\n<li><strong>Point buy:</strong> 10 (low fantasy), 15 (standard, default), 20 (high fantasy) or 25 (epic). Every score starts at 10; buy before racial modifiers.</li>\n<li><strong>Rolling:</strong> 4d6, drop the lowest die, six times; place the results as you like.</li>\n</ul>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Score</th>\n<th>7</th>\n<th>8</th>\n<th>9</th>\n<th>10</th>\n<th>11</th>\n<th>12</th>\n<th>13</th>\n<th>14</th>\n<th>15</th>\n<th>16</th>\n<th>17</th>\n<th>18</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Point cost</td>\n<td>–4</td>\n<td>–2</td>\n<td>–1</td>\n<td>0</td>\n<td>1</td>\n<td>2</td>\n<td>3</td>\n<td>5</td>\n<td>7</td>\n<td>10</td>\n<td>13</td>\n<td>17</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Casting abilities.</strong> Each magic tradition runs on one score. Put your highest score there if you cast.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Tradition</th>\n<th>Ability</th>\n<th>Classes</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Runic</td>\n<td>Int</td>\n<td>Rune Carver, Rune-Warrior</td>\n</tr>\n<tr>\n<td>Name</td>\n<td>Wis</td>\n<td>Namespeaker, Seiðr-seer, unordained Skald</td>\n</tr>\n<tr>\n<td>Divine</td>\n<td>Cha</td>\n<td>Goði / Gyðja, Oathsworn, Wanderer, ordained Skald</td>\n</tr>\n</tbody>\n</table>\n<p>Scores rise by +1 at 4th, 8th, 12th, 16th and 20th level.</p>"
+   },
+   "sort": 400000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "TVAC46i6PuoTCZ7n",
+   "_key": "!journal.pages!vzPqU5VED6jm1yPo.TVAC46i6PuoTCZ7n",
+   "name": "Step 3: Race",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Pick one of the 17 standard races and apply its ability modifiers. Earthborn characters must be human, because every hopper Lucifer sent is human. Full traits and racial gifts are in the <a href=\"https://claude.ai/artifact/9nKYga3RQoCXavS6MCWRW2\">Races</a> doc.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Race</th>\n<th>Size</th>\n<th>Ability modifiers</th>\n<th>Favored class</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Humans of Midgard</td>\n<td>Medium</td>\n<td>+2 any one</td>\n<td>Any</td>\n</tr>\n<tr>\n<td>Dvergar</td>\n<td>Medium</td>\n<td>+2 Con, +2 Int, –2 Cha</td>\n<td>Rune Carver</td>\n</tr>\n<tr>\n<td>Ljósálfar</td>\n<td>Medium</td>\n<td>+2 Dex, +2 Cha, –2 Con</td>\n<td>Wanderer</td>\n</tr>\n<tr>\n<td>Dökkálfar</td>\n<td>Medium</td>\n<td>+2 Dex, +2 Wis, –2 Cha</td>\n<td>Namespeaker</td>\n</tr>\n<tr>\n<td>Jötunborn</td>\n<td>Medium</td>\n<td>+2 Str, +2 Wis, –2 Dex</td>\n<td>Skald</td>\n</tr>\n<tr>\n<td>Vanirborn</td>\n<td>Medium</td>\n<td>+2 Wis, +2 Cha</td>\n<td>Seiðr-seer</td>\n</tr>\n<tr>\n<td>Hel-touched</td>\n<td>Medium</td>\n<td>+2 Con, +2 Wis, –2 Cha</td>\n<td>Goði / Gyðja</td>\n</tr>\n<tr>\n<td>Múspell-born</td>\n<td>Medium</td>\n<td>+2 Con, +2 Cha, –2 Wis</td>\n<td>Berserker</td>\n</tr>\n<tr>\n<td>Rime-born</td>\n<td>Medium</td>\n<td>+2 Con, +2 Int, –2 Cha</td>\n<td>Rune-Warrior</td>\n</tr>\n<tr>\n<td>Ylfingar</td>\n<td>Medium</td>\n<td>+2 Str, +2 Wis, –2 Cha</td>\n<td>Berserker</td>\n</tr>\n<tr>\n<td>Marbendlar</td>\n<td>Medium</td>\n<td>+2 Con, +2 Wis, –2 Cha</td>\n<td>Seiðr-seer</td>\n</tr>\n<tr>\n<td>Hálftröll</td>\n<td>Medium</td>\n<td>+2 Str, +2 Con</td>\n<td>Shield-Maiden / Huskarl</td>\n</tr>\n<tr>\n<td>Nissar</td>\n<td>Small</td>\n<td>+2 Dex, +2 Wis, –2 Str</td>\n<td>Wanderer</td>\n</tr>\n<tr>\n<td>Huldufólk</td>\n<td>Small</td>\n<td>+2 Dex, +2 Cha, –2 Con</td>\n<td>Namespeaker</td>\n</tr>\n<tr>\n<td>Draugr</td>\n<td>Medium</td>\n<td>+2 Str, +2 Cha, –2 Dex</td>\n<td>Goði / Gyðja</td>\n</tr>\n<tr>\n<td>Valkyrie-born</td>\n<td>Medium</td>\n<td>+2 Dex, +2 Cha, –2 Con</td>\n<td>Shield-Maiden / Huskarl</td>\n</tr>\n<tr>\n<td>Dwarf-wrought</td>\n<td>Medium</td>\n<td>+2 Str, +2 Int, –2 Cha</td>\n<td>Rune-Warrior</td>\n</tr>\n<tr>\n<td>Einherjar (advanced, GM approval)</td>\n<td>Medium</td>\n<td>+2 Str, +2 Con</td>\n<td>Oathsworn</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class.</strong> Each level you take in your favored class gives +1 hp, +1 skill rank, or the race's alternate reward. Humans pick any one class as favored.</p>\n<p><strong>Racial gifts</strong> work like PF1e spell-like abilities: no Strain, carving or Favor, and save DC 10 + tier + Cha.</p>"
+   },
+   "sort": 500000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "u9fZovmU5qnmenwD",
+   "_key": "!journal.pages!vzPqU5VED6jm1yPo.u9fZovmU5qnmenwD",
+   "name": "Step 4: Era of origin",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Choose Saga-born or Earthborn. The choice decides your backgrounds, your access to modern skills and your starting wealth.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th></th>\n<th>Saga-born</th>\n<th>Earthborn</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Who</td>\n<td>Born on Midgard, Dawn included</td>\n<td>A world hopper taken from Earth in 2010</td>\n</tr>\n<tr>\n<td>Race</td>\n<td>Any</td>\n<td>Human only</td>\n</tr>\n<tr>\n<td>Backgrounds</td>\n<td>Saga-born list</td>\n<td>Earthborn list</td>\n</tr>\n<tr>\n<td>Modern skills</td>\n<td>Need a teacher and 4 weeks of downtime each</td>\n<td>2 modern class skills from the background</td>\n</tr>\n<tr>\n<td>Knowledge</td>\n<td>Midgard's own</td>\n<td>Earth as of 2010, never newer</td>\n</tr>\n<tr>\n<td>Starting wealth</td>\n<td>Class starting gold</td>\n<td>No gold; only what they carried when taken</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Arrival date.</strong> An Earthborn character arrived in Dawn on one of Lucifer's weekly drops of five, in any century of the Sending. Pick the year with the GM. People taken together on Earth may have arrived centuries apart.</p>\n<p><strong>Lost memory.</strong> Most hoppers forget their own Earth name. That forgotten name is their true name, and only Odin or Lucifer can restore it. Decide with the GM what your character still remembers.</p>"
+   },
+   "sort": 600000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "StczUozpN4MlB5aQ",
+   "_key": "!journal.pages!vzPqU5VED6jm1yPo.StczUozpN4MlB5aQ",
+   "name": "Step 5: Background",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Take one background from your era. It gives 2 class skills with 1 rank in each, one feature, a kit and two story hooks. Full entries are in the <a href=\"https://claude.ai/artifact/U1FXvMH9hLHyLs9uD1Z7PM\">Backgrounds</a> doc.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Era</th>\n<th>Backgrounds</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Earthborn</td>\n<td>Field Medic, Programmer, Archaeologist, Soldier, Reenactor</td>\n</tr>\n<tr>\n<td>Saga-born</td>\n<td>Ash-child, Freed Thrall, Jarl's Fosterling, Oar-mate, Temple-raised, Traveler's Apprentice</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>An Earthborn background's 2 class skills are modern skills. Its kit is only what the hopper had on them when taken.</li>\n<li>A Reenactor takes no penalty on Diplomacy at a Thing.</li>\n<li>A Temple-raised character is marked by one priesthood. Pick it now; it should match a divine class's priesthood if you take one.</li>\n<li>A Traveler's Apprentice starts with one modern skill already learned.</li>\n</ul>\n<p>Write down both hooks. The GM uses them to tie you into the story.</p>"
+   },
+   "sort": 700000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "2cjAjl6NWWGyL4xW",
+   "_key": "!journal.pages!vzPqU5VED6jm1yPo.2cjAjl6NWWGyL4xW",
+   "name": "Step 6: Class and priesthood",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Pick one of the ten classes. Full class tables and features are in the <a href=\"https://claude.ai/artifact/TXb6ENNWxP3u42BR6hfxYo\">Classes</a> doc.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Class</th>\n<th>Role</th>\n<th>Hit die</th>\n<th>BAB</th>\n<th>Good saves</th>\n<th>Skills / level</th>\n<th>Tradition (ability)</th>\n<th>Max tier</th>\n<th>Main resource</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Berserker</td>\n<td>Barbarian</td>\n<td>d12</td>\n<td>Full</td>\n<td>Fort</td>\n<td>4 + Int</td>\n<td>None</td>\n<td>—</td>\n<td>Glory</td>\n</tr>\n<tr>\n<td>Goði / Gyðja</td>\n<td>Cleric</td>\n<td>d8</td>\n<td>Medium</td>\n<td>Fort, Will</td>\n<td>2 + Int</td>\n<td>Divine (Cha)</td>\n<td>9</td>\n<td>Favor</td>\n</tr>\n<tr>\n<td>Namespeaker</td>\n<td>Sorcerer</td>\n<td>d6</td>\n<td>Low</td>\n<td>Will</td>\n<td>2 + Int</td>\n<td>Name (Wis)</td>\n<td>9</td>\n<td>Strain</td>\n</tr>\n<tr>\n<td>Oathsworn</td>\n<td>Paladin</td>\n<td>d10</td>\n<td>Full</td>\n<td>Fort, Will</td>\n<td>2 + Int</td>\n<td>Divine (Cha), always ordained</td>\n<td>4</td>\n<td>Favor and Glory</td>\n</tr>\n<tr>\n<td>Rune Carver</td>\n<td>Crafter, trapfinder</td>\n<td>d6</td>\n<td>Low</td>\n<td>Ref, Will</td>\n<td>4 + Int</td>\n<td>Runic (Int)</td>\n<td>9</td>\n<td>Stones and staves</td>\n</tr>\n<tr>\n<td>Rune-Warrior</td>\n<td>Martial rune-user</td>\n<td>d10</td>\n<td>Full</td>\n<td>Fort, Will</td>\n<td>2 + Int</td>\n<td>Runic (Int)</td>\n<td>4</td>\n<td>Etchings</td>\n</tr>\n<tr>\n<td>Seiðr-seer</td>\n<td>Magus</td>\n<td>d8</td>\n<td>Medium</td>\n<td>Fort, Will</td>\n<td>2 + Int</td>\n<td>Name (Wis)</td>\n<td>6</td>\n<td>Strain</td>\n</tr>\n<tr>\n<td>Shield-Maiden / Huskarl</td>\n<td>Fighter</td>\n<td>d10</td>\n<td>Full</td>\n<td>Fort</td>\n<td>2 + Int</td>\n<td>None</td>\n<td>—</td>\n<td>Glory</td>\n</tr>\n<tr>\n<td>Skald</td>\n<td>Skald</td>\n<td>d8</td>\n<td>Medium</td>\n<td>Fort, Will</td>\n<td>4 + Int</td>\n<td>Divine (Cha) if ordained, Name (Wis) if not</td>\n<td>6</td>\n<td>Glory, plus Favor or Strain</td>\n</tr>\n<tr>\n<td>Wanderer</td>\n<td>Druid–rogue</td>\n<td>d8</td>\n<td>Medium</td>\n<td>Ref, Will</td>\n<td>6 + Int</td>\n<td>Divine (Cha)</td>\n<td>9</td>\n<td>Favor</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Divine casters choose a priesthood and a god.</strong> Goðar, Oathsworn, Wanderers and ordained Skalds are ordained into one of three priesthoods. Pick a god from the <a href=\"https://claude.ai/artifact/J3iXhPdXRT8uMTt5wSUqj4\">Gods</a> doc and note its domains, taboos and starting Favor.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Priesthood</th>\n<th>Gods</th>\n<th>Bonus type</th>\n<th>Stance</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Asgardian Council</td>\n<td>Odin, Thor, Frigg, Tyr, Heimdall, Sif, Idunn, Bragi, Balder</td>\n<td>Sacred</td>\n<td>Delays the End; Hated foe (+1) against the Children</td>\n</tr>\n<tr>\n<td>Children of the End</td>\n<td>Fenrir, Jörmungandr, Hel, Sleipnir, Nari, Váli</td>\n<td>Profane</td>\n<td>Holds the End is owed; Hated foe (+1) against the Council</td>\n</tr>\n<tr>\n<td>Wanderers of the World Tree</td>\n<td>Yggdrasil</td>\n<td>Sacred</td>\n<td>Negotiators; can call parley</td>\n</tr>\n</tbody>\n</table>\n<p>The Vanir, Loki and Lucifer ordain no one on Midgard, and Earth faiths' prayers reach nothing there.</p>\n<p><strong>Other class choices at 1st level</strong> — note these now:</p>\n<ul>\n<li>Berserker: beast-path.</li>\n<li>Namespeaker: Great Name and starting Names. Seiðr-seer: Great Name and Names.</li>\n<li>Oathsworn: the oath.</li>\n<li>Rune Carver: known runes. Rune-Warrior: starting etchings.</li>\n<li>Wanderer: path (druid, oracle or guide).</li>\n<li>Skald: ordained or unordained.</li>\n</ul>"
+   },
+   "sort": 800000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "yAOAdsH9HafrOvJI",
+   "_key": "!journal.pages!vzPqU5VED6jm1yPo.yAOAdsH9HafrOvJI",
+   "name": "Step 7: Skills",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>At 1st level you spend your class's skill ranks plus your Int modifier (minimum 1). Add 1 more if you took the favored class skill rank. The full list is in the <a href=\"https://claude.ai/artifact/MDrbBJu3snsKw1LsrN76jC\">Skills</a> doc.</p>\n<ol>\n<li>Mark your class skills from the class entry.</li>\n<li>Add the 2 class skills from your background, with their free rank in each. These ranks do not come out of your class budget.</li>\n<li>Spend your ranks. Max ranks in one skill = your level (1 at 1st level).</li>\n<li>A class skill with at least 1 rank gets +3.</li>\n<li>Add the ability modifier and any racial bonuses.</li>\n</ol>\n<p><strong>Skill groups</strong></p>\n<ul>\n<li><strong>Core (16):</strong> the saga-age skills, including Flyting (earns Glory) and Seafaring.</li>\n<li><strong>Lore (6), Craft, Profession.</strong></li>\n<li><strong>Magic (3):</strong> Runelore (Int), Namesight (Wis), Rites (Cha). They never replace Inscription, Surge or Petition rolls.</li>\n<li><strong>Modern (8):</strong> Computers, Electronics, Engineering, Science, Medicine, Vehicles, Investigation, Tactics. Earthborn get two as class skills from their background. Saga-born need a teacher and 4 weeks of downtime per skill. Every modern skill needs kit and power, and is limited by the region's Technology tier.</li>\n</ul>"
+   },
+   "sort": 900000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "zVypYaEehTAqdWyE",
+   "_key": "!journal.pages!vzPqU5VED6jm1yPo.zVypYaEehTAqdWyE",
+   "name": "Step 8: Feats",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Take one feat at 1st level, plus any bonus feats your class or race grants. Feats are listed in the <a href=\"https://claude.ai/artifact/EeutwUP3iAFvvp9ed6Zzhv\">Feats</a> doc.</p>\n<ul>\n<li><strong>Types:</strong> General, Combat, Metamagic, Teamwork.</li>\n<li><strong>Shield-Maiden / Huskarl:</strong> a bonus Combat feat at 1st level and every even level.</li>\n<li><strong>No item creation feats.</strong> Making magic items is a class feature.</li>\n<li><strong>Metamagic</strong> follows your tradition: rune spaces for runic, higher slot or Overspeak for Name, higher Boon for divine liturgies. There is no Still Spell; Silent Spell exists for Name and divine casters.</li>\n<li><strong>Teamwork feats</strong> can be lent to allies by a Skald's battle-chant, a Huskarl's sworn ward or a wolf-coat Berserker's trance.</li>\n</ul>\n<p>After 1st level you gain a feat at every odd level.</p>"
+   },
+   "sort": 1000000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "GLo0Psz0M4nE97Df",
+   "_key": "!journal.pages!vzPqU5VED6jm1yPo.GLo0Psz0M4nE97Df",
+   "name": "Step 9: Alignment",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Alignment is temperament, not morality: how boldly you face danger (Courage) and how you go about things (Wit). Pick one of the nine beast-named cells.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Courage \\ Wit</th>\n<th>Cunning</th>\n<th>Practical</th>\n<th>Forthright</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Bold</strong></td>\n<td>Wolf</td>\n<td>Eagle</td>\n<td>Bear</td>\n</tr>\n<tr>\n<td><strong>Steady</strong></td>\n<td>Raven</td>\n<td>Stag</td>\n<td>Horse</td>\n</tr>\n<tr>\n<td><strong>Wary</strong></td>\n<td>Serpent</td>\n<td>Squirrel</td>\n<td>Ox</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>Berserkers cannot be Wary. Every other class, Oathsworn included, can take any alignment.</li>\n<li>No god favors an alignment, and no magic detects it. Priesthoods judge deeds.</li>\n<li><strong>Drift:</strong> 3 marks toward one side move you one step on that axis.</li>\n<li><strong>True to nature:</strong> gain 1 Glory per session when your alignment costs you something (needs playtesting).</li>\n</ul>\n<p>The <a href=\"https://claude.ai/artifact/4iKkp1CqPZDuqR7JWiWF7b\">Core rules</a> doc describes each cell in a sentence.</p>"
+   },
+   "sort": 1100000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "nwwn1E3ej898ctCG",
+   "_key": "!journal.pages!vzPqU5VED6jm1yPo.nwwn1E3ej898ctCG",
+   "name": "Step 10: Gold and equipment",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Saga-born characters roll starting gold by class; Earthborn characters start with no gold. Buy gear from the <a href=\"https://claude.ai/artifact/E6tWSKkYRoJRGUnzRXcKyi\">Equipment</a> doc at prices for your starting region's Technology tier.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Class</th>\n<th>Starting gold</th>\n<th>Average</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Oathsworn</td>\n<td>5d6 × 10 gp</td>\n<td>175 gp</td>\n</tr>\n<tr>\n<td>Shield-Maiden / Huskarl</td>\n<td>5d6 × 10 gp</td>\n<td>175 gp</td>\n</tr>\n<tr>\n<td>Goði / Gyðja</td>\n<td>4d6 × 10 gp</td>\n<td>140 gp</td>\n</tr>\n<tr>\n<td>Rune-Warrior</td>\n<td>4d6 × 10 gp</td>\n<td>140 gp</td>\n</tr>\n<tr>\n<td>Seiðr-seer</td>\n<td>4d6 × 10 gp</td>\n<td>140 gp</td>\n</tr>\n<tr>\n<td>Berserker</td>\n<td>3d6 × 10 gp</td>\n<td>105 gp</td>\n</tr>\n<tr>\n<td>Skald</td>\n<td>3d6 × 10 gp</td>\n<td>105 gp</td>\n</tr>\n<tr>\n<td>Wanderer</td>\n<td>3d6 × 10 gp</td>\n<td>105 gp</td>\n</tr>\n<tr>\n<td>Namespeaker</td>\n<td>2d6 × 10 gp</td>\n<td>70 gp</td>\n</tr>\n<tr>\n<td>Rune Carver</td>\n<td>2d6 × 10 gp</td>\n<td>70 gp</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Earthborn kit.</strong> List what your character had on them when taken in 2010: clothes, phone, keys, wallet and the background's kit. These become hopper relics, with a Copy line showing the tier at which Midgard can build its own version. Modern devices need power to work.</p>\n<p><strong>Price by tier.</strong> An item costs its listed price × 2^(item tier − local tier). Dawn always leads in technology.</p>\n<p><strong>Casters' supplies.</strong> Casting needs no gestures, but runic casters need staves, stones or tablets to carve. Check the magic supplies section of the Equipment doc for your tradition.</p>"
+   },
+   "sort": 1200000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "iowIBFZjYVScDNpZ",
+   "_key": "!journal.pages!vzPqU5VED6jm1yPo.iowIBFZjYVScDNpZ",
+   "name": "Step 11: Derived numbers and finishing touches",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Work out the numbers below with PF1e formulas. The <a href=\"https://claude.ai/artifact/JwUaR235QcHjLc5tTvpN4P\">Combat system</a> doc has the details.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Number</th>\n<th>At 1st level</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Hit points</td>\n<td>Maximum on your hit die + Con modifier (+1 if favored class hp)</td>\n</tr>\n<tr>\n<td>Base attack bonus</td>\n<td>Full +1; Medium +0; Low +0</td>\n</tr>\n<tr>\n<td>Saves</td>\n<td>Good save +2, poor save +0, plus Con (Fort), Dex (Ref), Wis (Will)</td>\n</tr>\n<tr>\n<td>Armour Class</td>\n<td>10 + armour + shield + Dex + size; heavy armour also gives small DR</td>\n</tr>\n<tr>\n<td>Initiative</td>\n<td>Dex modifier</td>\n</tr>\n<tr>\n<td>CMB / CMD</td>\n<td>BAB + Str + size / 10 + BAB + Str + Dex + size</td>\n</tr>\n<tr>\n<td>Spell save DC</td>\n<td>10 + tier + casting modifier</td>\n</tr>\n<tr>\n<td>Glory</td>\n<td>Track 0–5; the martial resource</td>\n</tr>\n<tr>\n<td>Strain</td>\n<td>0 (Name casters only)</td>\n</tr>\n<tr>\n<td>Favor</td>\n<td>Your god's starting value (divine casters only)</td>\n</tr>\n<tr>\n<td>Wounds</td>\n<td>None; a separate track from Strain</td>\n</tr>\n</tbody>\n</table>\n<p>Use the medium XP track unless the GM picks slow or fast.</p>\n<p><strong>Finishing touches</strong></p>\n<ul>\n<li><strong>Name.</strong> Saga-born take a Norse-style name. Earthborn usually go by a name given in Dawn, since most forget their Earth name.</li>\n<li><strong>Look and age.</strong> Earthborn keep the body they had when taken.</li>\n<li><strong>Ties.</strong> Name one person or place you care about, and one enemy or rival.</li>\n<li><strong>First boast.</strong> Write one boast you mean to fulfil. It is a natural first source of Glory.</li>\n</ul>"
+   },
+   "sort": 1300000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "gSxo54vgj4emT6TX",
+   "_key": "!journal.pages!vzPqU5VED6jm1yPo.gSxo54vgj4emT6TX",
+   "name": "Character sheet checklist",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Tick each line before the first session.</p>\n<ul>\n<li>[ ] Concept sentence and the four concept answers</li>\n<li>[ ] Six ability scores, with racial modifiers applied</li>\n<li>[ ] Race, size, traits, racial gifts and favored class</li>\n<li>[ ] Era of origin (Earthborn: arrival year and what you remember)</li>\n<li>[ ] Background: 2 skills with 1 rank each, feature, kit, two hooks</li>\n<li>[ ] Class, plus 1st-level choices (beast-path, Great Name, oath, runes, path)</li>\n<li>[ ] Priesthood and god, if a divine caster</li>\n<li>[ ] Skill ranks spent, class skills marked</li>\n<li>[ ] Feat(s)</li>\n<li>[ ] Alignment cell</li>\n<li>[ ] Gold spent, gear listed (Earthborn: relics and their Copy tiers)</li>\n<li>[ ] hp, AC, saves, BAB, CMB/CMD, initiative, spell DC</li>\n<li>[ ] Glory, Strain and Favor tracks set</li>\n<li>[ ] Name, look, ties, first boast</li>\n</ul>"
+   },
+   "sort": 1400000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "0bGlWUQ9noQ47UAa",
+   "_key": "!journal.pages!vzPqU5VED6jm1yPo.0bGlWUQ9noQ47UAa",
+   "name": "Open questions",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<ul>\n<li>Do Earthborn humans use the Humans of Midgard race entry, or need their own?</li>\n<li>Do Dawn-born children of hoppers need their own background or era?</li>\n<li>What Glory does a new character start with: 0, or 1?</li>\n<li>What starting Favor does a new divine caster have with their god?</li>\n<li>Must a Temple-raised character's priesthood match a divine class's priesthood?</li>\n<li>Can an Earthborn character take a divine class at 1st level, given Earth faiths reach nothing on Midgard?</li>\n<li>Hopper bodies and arrival kit are still open in the Setting primer (human vs remade; own clothes vs linen). The answer changes step 4 and step 10.</li>\n<li>The Setting primer's first five include half-dragons, an orc and an elf, while the rules say all hoppers are human.</li>\n</ul>"
+   },
+   "sort": 1500000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  }
+ ],
+ "folder": null,
+ "sort": 300000,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

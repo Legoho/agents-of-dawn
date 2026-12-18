@@ -1,0 +1,16 @@
+{
+ "_id": "BuSsUBhE77LFfwM2",
+ "_key": "!folders!BuSsUBhE77LFfwM2",
+ "name": "Weapons — Exotic weapons",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 25,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

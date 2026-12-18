@@ -1,0 +1,31 @@
+{
+ "_id": "snCntenJAVweoNEW",
+ "_key": "!items!snCntenJAVweoNEW",
+ "name": "Chemistry lab",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>2,500 gp. Workshop for Science; makes powder, acids and reagents. Tech: Tier 2 (Rune-engines) · Science DC 20 · steam or fire</p>"
+  },
+  "price": 2500.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "4FFaP5dzCgX0GlgT",
+ "sort": 197,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made kits",
+   "tech": "Tier 2 (Rune-engines) · Science DC 20 · steam or fire",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

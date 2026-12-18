@@ -1,0 +1,28 @@
+{
+ "_id": "yWX9xxaqknpuMdRC",
+ "_key": "!items!yWX9xxaqknpuMdRC",
+ "name": "The name that outlives",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Bragi (the Gods' Skald).</em></p><p><strong>Effect:</strong> A fallen ally rises for one day to finish one deed, then dies again</p>"
+  },
+  "level": 8
+ },
+ "folder": "JlQ080ccG9vHAWXI",
+ "sort": 168,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "bragi",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

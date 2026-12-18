@@ -1,0 +1,28 @@
+{
+ "_id": "5gPgZ5vvPvXaUdto",
+ "_key": "!items!5gPgZ5vvPvXaUdto",
+ "name": "Huginn's flight",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Odin (the Hanged One).</em></p><p><strong>Effect:</strong> See through a raven's eyes for 10 min / level</p>"
+  },
+  "level": 1
+ },
+ "folder": "OYCyPAADD9a9XVWy",
+ "sort": 128,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "odin",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

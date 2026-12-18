@@ -1,0 +1,32 @@
+{
+ "_id": "ZMuHnJJp2Kgiblu6",
+ "_key": "!items!ZMuHnJJp2Kgiblu6",
+ "name": "Matchlock arquebus",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>500 gp; 1d12; ×4; range 40 ft; 10 lb; B and P. Reload a full-round action; misfire on a natural 1 or in rain. Ignores 2 points of armour DR. Tech: Tier 2 (Rune-engines, gunpowder) · Engineering DC 20 · powder</p><p><em>Built and sold normally where the local tier is at least the listed tier; elsewhere see the tier gate.</em></p>"
+  },
+  "price": 500.0,
+  "weight": {
+   "value": 10.0
+  },
+  "subType": "exotic"
+ },
+ "folder": "GYSkNfBQuKb7jtz3",
+ "sort": 36,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made weapons",
+   "tech": "Tier 2 (Rune-engines, gunpowder) · Engineering DC 20 · powder",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

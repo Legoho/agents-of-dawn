@@ -1,0 +1,29 @@
+{
+ "_id": "03wMry9s2sL6lH9A",
+ "_key": "!items!03wMry9s2sL6lH9A",
+ "name": "Rope, walrus-hide (50 ft)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp</p><p><strong>Weight:</strong> 8 lb</p><p><strong>Notes:</strong> Hardness 1, 4 hp, DC 25 to burst</p>"
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 8.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 102,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

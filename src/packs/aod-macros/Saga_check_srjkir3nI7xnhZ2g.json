@@ -1,0 +1,21 @@
+{
+ "_id": "srjkir3nI7xnhZ2g",
+ "_key": "!macros!srjkir3nI7xnhZ2g",
+ "name": "Saga check",
+ "type": "script",
+ "img": "icons/sundries/gaming/dice-pair-white-green.webp",
+ "command": "// Roll any d20 check against a DC with degrees of success.\ngame.agentsOfDawn.promptCheck();",
+ "scope": "global",
+ "folder": null,
+ "sort": 4000,
+ "author": null,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "p69ph52722fNwOAZ",
+ "_key": "!items!p69ph52722fNwOAZ",
+ "name": "Wound-salve IV",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Heal 4d8 + CL (max +20) [cure critical wounds]</p><p><strong>Lists:</strong> G W · S4</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 4
+ },
+ "folder": "xStahmmUOz97HkNW",
+ "sort": 71,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · S4",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

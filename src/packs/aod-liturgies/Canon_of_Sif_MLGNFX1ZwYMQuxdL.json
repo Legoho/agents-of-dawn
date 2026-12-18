@@ -1,0 +1,16 @@
+{
+ "_id": "MLGNFX1ZwYMQuxdL",
+ "_key": "!folders!MLGNFX1ZwYMQuxdL",
+ "name": "Canon of Sif",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 105,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

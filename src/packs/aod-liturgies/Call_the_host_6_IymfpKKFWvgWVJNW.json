@@ -1,0 +1,29 @@
+{
+ "_id": "IymfpKKFWvgWVJNW",
+ "_key": "!items!IymfpKKFWvgWVJNW",
+ "name": "Call the host 6",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Summon one tier 6 creature of the priesthood [summon monster VI]</p><p><strong>Lists:</strong> G W</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 6
+ },
+ "folder": "AGG1X9NhtsLOyY5M",
+ "sort": 87,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

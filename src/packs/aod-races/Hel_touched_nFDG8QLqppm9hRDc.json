@@ -1,0 +1,26 @@
+{
+ "_id": "nFDG8QLqppm9hRDc",
+ "_key": "!items!nFDG8QLqppm9hRDc",
+ "name": "Hel-touched",
+ "type": "race",
+ "img": "icons/environment/people/group.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>8 race points.</em></p><p>Hel-touched are mortals marked by Helheim, born to those who walked the Hel-road or touched by Hel herself. Snorri describes Hel as half blue-black and half flesh-coloured. Many Hel-touched carry a smaller version of that split, one side of the body corpse-pale. Hermóðr rode the Hel-road and came back, and in Baldrs draumar Odin wakes a dead seeress to question her. Hel-touched share that speech with the dead. Many follow the Children of the End, though nothing obliges them to.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (hel-touched)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Con, +2 Wis, –2 Cha</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Helmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Resist level drain</td>\n<td>No penalties from the first negative level each day; +2 saves vs level drain</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Undead resistance</td>\n<td>+2 saves vs disease and mind-affecting effects from undead</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Knowledge (religion): the roads and halls of the dead</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Corpse-speech <em>(gift, adapted)</em></td>\n<td>1/day: ask a corpse one question it could have answered in life (tier 2; needs a voice)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Darkvision</td>\n<td>60 ft.</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Low-light vision</td>\n<td>See twice as far in dim light</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Negative energy affinity</td>\n<td>Healed by negative energy, harmed by positive</td>\n<td>–1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>8</strong></td>\n</tr>\n</tbody>\n</table>\n<p>If Agents of Dawn has no positive and negative energy, swap that weakness for <em>Hel's chill</em>: healing magic restores half as much to you (also –1 RP).</p>\n<p><strong>Favored class:</strong> Goði / Gyðja. Alternate reward: +1/2 on Knowledge (religion) checks per level.</p>"
+  },
+  "size": "med"
+ },
+ "folder": null,
+ "sort": 6000,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "rp": 8
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

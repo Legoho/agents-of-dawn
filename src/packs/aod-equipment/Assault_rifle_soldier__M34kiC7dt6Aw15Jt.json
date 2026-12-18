@@ -1,0 +1,32 @@
+{
+ "_id": "M34kiC7dt6Aw15Jt",
+ "_key": "!items!M34kiC7dt6Aw15Jt",
+ "name": "Assault rifle (soldier)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>25,000 gp. 2d8; ×3; range 80 ft; can fire a burst (−2, two targets adjacent to each other). One or two magazines. Copy: Tier 4; the bolt-action rifle (Tier 3) is the nearest Midgard can get before then</p><p><em>Few hoppers were armed when they were taken. These are rare, and their ammunition is finite until the copy tier.</em></p>"
+  },
+  "price": 25000.0,
+  "weight": {
+   "value": 0
+  },
+  "subType": "exotic"
+ },
+ "folder": "9BN3R0muf9Xg3DO7",
+ "sort": 349,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Weapon relics",
+   "tech": null,
+   "copy": "Tier 4; the bolt-action rifle (Tier 3) is the nearest Midgard can get before then"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

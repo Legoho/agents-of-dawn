@@ -1,0 +1,26 @@
+{
+ "_id": "LrxUeMBUqVfDwoE2",
+ "_key": "!items!LrxUeMBUqVfDwoE2",
+ "name": "Nissar",
+ "type": "race",
+ "img": "icons/environment/people/group.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>7 race points, Small.</em></p><p>Nissar are small farm-wardens: quick-tempered, handy with animals and fiercely loyal to the household they adopt. They come from later Scandinavian folklore, where the nisse or tomte guards a farm and its horses and expects his porridge on Yule Eve. Some folklorists trace him back to the founding ancestor buried in the farm's mound, which ties nissar to the Draugr.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Fey; low-light vision included</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Small / slow (20 ft.)</td>\n<td>–1</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Dex, +2 Wis, –2 Str</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Handle Animal</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Hearth-watch <em>(adapted skill bonus)</em></td>\n<td>+2 Perception inside a home or farm you have lived in for a week</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Unseen hands <em>(gift)</em></td>\n<td>At will: move one unattended object of up to 5 lb. within 30 ft. (tier 0)</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Grudge-keeper <em>(adapted hatred)</em></td>\n<td>+1 on attack rolls against a creature that has harmed your household</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>7</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Wanderer. Alternate reward: +1/2 on Handle Animal checks per level.</p>"
+  },
+  "size": "sm"
+ },
+ "folder": null,
+ "sort": 13000,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "rp": 7
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

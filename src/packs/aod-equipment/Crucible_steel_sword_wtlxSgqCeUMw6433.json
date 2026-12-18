@@ -1,0 +1,32 @@
+{
+ "_id": "wtlxSgqCeUMw6433",
+ "_key": "!items!wtlxSgqCeUMw6433",
+ "name": "Crucible-steel sword",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>120 gp; 1d8; 18–20/×2; 3 lb; S or P. Flexes rather than breaks; hardness 12. Tech: Tier 1 (Forge-dawn, crucible steel) · Craft (smithing) DC 20 with Engineering 1+ rank · none</p><p><em>Built and sold normally where the local tier is at least the listed tier; elsewhere see the tier gate.</em></p>"
+  },
+  "price": 120.0,
+  "weight": {
+   "value": 3.0
+  },
+  "subType": "exotic"
+ },
+ "folder": "GYSkNfBQuKb7jtz3",
+ "sort": 33,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made weapons",
+   "tech": "Tier 1 (Forge-dawn, crucible steel) · Craft (smithing) DC 20 with Engineering 1+ rank · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

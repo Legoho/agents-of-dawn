@@ -1,0 +1,28 @@
+{
+ "_id": "iXD4H9xytO3zkxzv",
+ "_key": "!items!iXD4H9xytO3zkxzv",
+ "name": "Root-sense",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Yggdrasil (the World Ash).</em></p><p><strong>Effect:</strong> Know which way is north and where the nearest fresh water is</p>"
+  },
+  "level": 0
+ },
+ "folder": "hryc2bdQz3cEiSED",
+ "sort": 205,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "yggdrasil",
+   "priesthood": "tree"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "YiC32t1aQPl0Kkvi",
+ "_key": "!items!YiC32t1aQPl0Kkvi",
+ "name": "Ballistic riot shield",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>600 gp; +3 AC; hardness 12; 40 shield HP; Block 10; ACP −2. Clear window: no Perception penalty. Tech: Tier 3 (Lightning-age) · Science DC 25 · none</p>"
+  },
+  "price": 600.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "3f3Xj6ED5x1HLchj",
+ "sort": 87,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Shields",
+   "tech": "Tier 3 (Lightning-age) · Science DC 25 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

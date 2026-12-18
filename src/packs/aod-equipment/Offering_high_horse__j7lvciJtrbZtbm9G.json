@@ -1,0 +1,29 @@
+{
+ "_id": "j7lvciJtrbZtbm9G",
+ "_key": "!items!j7lvciJtrbZtbm9G",
+ "name": "Offering, high (horse)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 30 gp</p><p><strong>Notes:</strong> Expected for great petitions to the Council's gods</p>"
+  },
+  "price": 30.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "x4CCfm9dLm4SJHOx",
+ "sort": 188,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Divine magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

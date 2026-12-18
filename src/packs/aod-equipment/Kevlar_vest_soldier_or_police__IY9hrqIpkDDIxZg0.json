@@ -1,0 +1,31 @@
+{
+ "_id": "IY9hrqIpkDDIxZg0",
+ "_key": "!items!IY9hrqIpkDDIxZg0",
+ "name": "Kevlar vest (soldier or police)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>5,000 gp. Light; +4 AC; DR 3 against firearms and piercing. Copy: Tier 4 (as the woven aramid vest; Tier 3 only as a prototype or with an Earth part)</p>"
+  },
+  "price": 5000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "a2lB7RRSgClswxwP",
+ "sort": 345,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing and gear relics",
+   "tech": null,
+   "copy": "Tier 4 (as the woven aramid vest; Tier 3 only as a prototype or with an Earth part)"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

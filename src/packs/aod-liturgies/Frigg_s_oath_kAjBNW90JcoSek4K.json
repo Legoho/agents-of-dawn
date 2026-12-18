@@ -1,0 +1,28 @@
+{
+ "_id": "kAjBNW90JcoSek4K",
+ "_key": "!items!kAjBNW90JcoSek4K",
+ "name": "Frigg's oath",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Frigg (the Silent Seer).</em></p><p><strong>Effect:</strong> All weapons of one kind swear not to harm one creature for 24 hours</p>"
+  },
+  "level": 6
+ },
+ "folder": "QBVrDj6op5dnwcdg",
+ "sort": 141,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "frigg",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

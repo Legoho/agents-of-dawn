@@ -1,0 +1,31 @@
+{
+ "_id": "iOj7oKs4MxB8ByUl",
+ "_key": "!items!iOj7oKs4MxB8ByUl",
+ "name": "Electrician's kit (meter, solder, wire, rune-cell tester)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>400 gp; 10 lb. Proper kit for Electronics. Tech: Tier 3 (Lightning-age, rune-circuit wiring) · Electronics DC 20 · battery or rune-cell</p>"
+  },
+  "price": 400.0,
+  "weight": {
+   "value": 10.0
+  }
+ },
+ "folder": "4FFaP5dzCgX0GlgT",
+ "sort": 198,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made kits",
+   "tech": "Tier 3 (Lightning-age, rune-circuit wiring) · Electronics DC 20 · battery or rune-cell",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

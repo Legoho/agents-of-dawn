@@ -1,0 +1,29 @@
+{
+ "_id": "7qIlNvR2j7pAqSHB",
+ "_key": "!items!7qIlNvR2j7pAqSHB",
+ "name": "Freeman's outfit (tunic, trousers, wrap-leggings, shoes)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp</p><p><strong>Weight:</strong> 5 lb</p>"
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 5.0
+  }
+ },
+ "folder": "EoXplg54Kk9WWTUM",
+ "sort": 232,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

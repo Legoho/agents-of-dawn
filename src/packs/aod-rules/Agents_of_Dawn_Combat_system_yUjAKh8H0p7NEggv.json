@@ -1,0 +1,288 @@
+{
+ "_id": "yUjAKh8H0p7NEggv",
+ "_key": "!journal!yUjAKh8H0p7NEggv",
+ "name": "Agents of Dawn — Combat system",
+ "pages": [
+  {
+   "_id": "mxfFDq3eamkLK12D",
+   "_key": "!journal.pages!yUjAKh8H0p7NEggv.mxfFDq3eamkLK12D",
+   "name": "Overview",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Combat in Agents of Dawn is a d20 system built on the 3.5 / PF1e chassis, with a few PF2e ideas where they make the table faster: degrees of success, active shield blocks and a flat penalty for extra attacks. It uses the same action names as the magic system (standard, move, full-round, swift, immediate), so a stave fired as a standard action means the same thing here.</p>\n<p>The world sets the tone. Ragnarök has already happened, the gods are split into warring priesthoods, and fame is the only afterlife anyone can count on. Fights should be short, dangerous and remembered.</p>\n<p>Design principles:</p>\n<ul>\n<li><strong>Shields matter.</strong> The round shield is the defining weapon of the setting. Raising, locking and splintering shields are core actions, not feats.</li>\n<li><strong>Fame is a resource.</strong> Martial characters earn and spend Glory, the way Name casters manage Strain and divine casters manage Favor. Every tradition and every fighter has one dial to watch.</li>\n<li><strong>Casters can be fought.</strong> Armour never hinders casting, so casters are checked in other ways: staves can be broken or stolen, Strain sickness weakens a Name caster as the fight goes on, and a god's attention can be turned against its priest.</li>\n<li><strong>Failure makes story.</strong> As with Bugs, Surges and Interpreted petitions, a bad roll in combat should change the scene: a shield splits, a weapon is lost, a boast is broken.</li>\n<li><strong>Fast at the table.</strong> One attack roll, no confirmation rolls, one damage roll. Critical hits come from beating AC by 10.</li>\n</ul>"
+   },
+   "sort": 200000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "agB8ApBjNgGa9SPa",
+   "_key": "!journal.pages!yUjAKh8H0p7NEggv.agB8ApBjNgGa9SPa",
+   "name": "Core numbers",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Every combat number is a d20 roll plus a bonus against a fixed target, as in 3.5 and PF1e. The six abilities and their modifiers work as in 3.5 (modifier = (score − 10) ÷ 2, rounded down).</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Number</th>\n<th>Formula</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Melee attack</td>\n<td>d20 + BAB + Str mod + size + weapon bonuses</td>\n</tr>\n<tr>\n<td>Ranged attack</td>\n<td>d20 + BAB + Dex mod + size − range penalty</td>\n</tr>\n<tr>\n<td>Armour Class (AC)</td>\n<td>10 + armour + shield + Dex mod (up to the armour's cap) + size + other</td>\n</tr>\n<tr>\n<td>Touch AC</td>\n<td>AC without armour and shield (rays, grabs, touch spells)</td>\n</tr>\n<tr>\n<td>Flat-footed AC</td>\n<td>AC without Dex mod and without a shield block</td>\n</tr>\n<tr>\n<td>Combat Maneuver Bonus (CMB)</td>\n<td>BAB + Str mod + size</td>\n</tr>\n<tr>\n<td>Combat Maneuver Defense (CMD)</td>\n<td>10 + BAB + Str mod + Dex mod + size</td>\n</tr>\n<tr>\n<td>Saves (Fort / Ref / Will)</td>\n<td>d20 + base save + Con / Dex / Wis mod</td>\n</tr>\n<tr>\n<td>Initiative</td>\n<td>d20 + Dex mod + other</td>\n</tr>\n<tr>\n<td>Hit points</td>\n<td>Class hit die per level + Con mod per level; maximum at level 1</td>\n</tr>\n</tbody>\n</table>\n<h3>Base attack and saves</h3>\n<p>Classes use three BAB tracks and two save tracks, as in 3.5. Full BAB grants extra attacks at +6, +11 and +16 (see Attacking).</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Track</th>\n<th>Progression</th>\n<th>Classes from the magic system</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Full BAB</td>\n<td>+1 per level</td>\n<td>Rune-warrior, Oathsworn</td>\n</tr>\n<tr>\n<td>Medium BAB</td>\n<td>+3/4 per level</td>\n<td>Goði / Gyðja, Wanderer, Skald, Seiðr-seer</td>\n</tr>\n<tr>\n<td>Low BAB</td>\n<td>+1/2 per level</td>\n<td>Runecarver, Namespeaker</td>\n</tr>\n<tr>\n<td>Good save</td>\n<td>2 + 1/2 level</td>\n<td>Two per class</td>\n</tr>\n<tr>\n<td>Poor save</td>\n<td>1/3 level</td>\n<td>The rest</td>\n</tr>\n</tbody>\n</table>\n<p>Pure martial classes (berserker, shield-maiden, huskarl, archer) are not designed yet; they would use full BAB and the Glory rules below.</p>\n<h3>Hit dice</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Hit die</th>\n<th>Classes</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>d12</td>\n<td>Berserker (proposed)</td>\n</tr>\n<tr>\n<td>d10</td>\n<td>Rune-warrior, Oathsworn, shield-maiden and huskarl (proposed)</td>\n</tr>\n<tr>\n<td>d8</td>\n<td>Goði / Gyðja, Wanderer, Skald, Seiðr-seer</td>\n</tr>\n<tr>\n<td>d6</td>\n<td>Runecarver, Namespeaker</td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 300000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "TgQhIhnY56AvXXTN",
+   "_key": "!journal.pages!yUjAKh8H0p7NEggv.TgQhIhnY56AvXXTN",
+   "name": "The round",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>A round is 6 seconds. Everyone acts once per round in initiative order, highest first; ties go to the higher Dex, then to a d20 roll-off.</p>\n<h3>Starting a fight</h3>\n<ol>\n<li><strong>Boasts.</strong> If there is time before steel is drawn, characters may make one boast each (see Glory). The GM decides whether there is time; an ambush allows none.</li>\n<li><strong>Surprise.</strong> Anyone unaware of the enemy at the start is flat-footed until their first turn. If only one side is aware, that side gets a surprise round with one standard or move action each.</li>\n<li><strong>Initiative.</strong> Everyone rolls d20 + Dex mod + other bonuses once. The order stays the same for the whole fight.</li>\n<li><strong>Rounds.</strong> Each creature takes its turn; conditions that say \"start of turn\" or \"end of turn\" trigger then.</li>\n</ol>\n<h3>Actions on your turn</h3>\n<p>On your turn you get <strong>one standard action, one move action and one swift action</strong>, plus any number of free actions. You can trade the standard action for a second move action, or spend standard + move together as one full-round action. Each round you also get <strong>one immediate action</strong>, used on or off your turn; using it costs your next swift action.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Action</th>\n<th>Common uses</th>\n<th>Provokes?</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Standard</td>\n<td>One attack, fire a stave, cast a spell, cast a liturgy, aid another, call parley</td>\n<td>Spells, liturgies and staves: no. Ranged attacks and maneuvers without the matching feat: yes</td>\n</tr>\n<tr>\n<td>Move</td>\n<td>Move your speed, draw or stow a weapon, stand up, pick up a stave, raise your shield</td>\n<td>Moving out of a threatened square: yes</td>\n</tr>\n<tr>\n<td>Full-round</td>\n<td>Full attack, carve one rune in the field, a petition in combat, charge, run, withdraw</td>\n<td>Carving a rune: yes</td>\n</tr>\n<tr>\n<td>Swift</td>\n<td>Spend Glory, lock shields, fire a quickened stave, some class features</td>\n<td>No</td>\n</tr>\n<tr>\n<td>Immediate</td>\n<td>Shield block, Name counter (see Magic in combat), some class features</td>\n<td>No</td>\n</tr>\n<tr>\n<td>Free</td>\n<td>Drop an item, speak a few words, end concentration</td>\n<td>No</td>\n</tr>\n<tr>\n<td>5-foot step</td>\n<td>Move 5 feet without provoking, if you do not otherwise move this round</td>\n<td>No</td>\n</tr>\n</tbody>\n</table>\n<h3>Attacks of opportunity</h3>\n<p>Every creature threatens the squares it can reach with a melee weapon and may make one attack of opportunity (AoO) per round, plus one more per point of Dex bonus with the Combat Reflexes feat. An AoO is a single melee attack at full bonus, made when a threatened creature leaves a threatened square, makes a ranged attack, tries a maneuver without the matching feat, carves a rune, or drinks, reads or picks something up.</p>\n<p>Casting a spell <strong>does not provoke</strong>. Casting needs no gestures or components in this world, so there is no moment of vulnerability to strike. Carving a rune does provoke, because the runecaster's hands and eyes are busy with the knife.</p>\n<h3>Readied and delayed actions</h3>\n<p>You can ready a standard, move or swift action against a stated trigger (\"when the priest starts speaking\"). You can also delay, dropping to a lower place in the order for the rest of the fight.</p>"
+   },
+   "sort": 400000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "hkNMbAAI3y1rksiy",
+   "_key": "!journal.pages!yUjAKh8H0p7NEggv.hkNMbAAI3y1rksiy",
+   "name": "Attacking",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>An attack is one d20 roll against AC, read in four degrees, as in PF2e. Criticals need no confirmation roll.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Result</th>\n<th>Outcome</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Beat AC by 10 or more</td>\n<td><strong>Critical hit.</strong> Multiply damage by the weapon's multiplier</td>\n</tr>\n<tr>\n<td>Meet or beat AC</td>\n<td><strong>Hit.</strong> Roll damage</td>\n</tr>\n<tr>\n<td>Miss by 1–9</td>\n<td><strong>Miss</strong></td>\n</tr>\n<tr>\n<td>Miss by 10 or more</td>\n<td><strong>Bad miss.</strong> No extra effect, except under the optional Mishaps rule (below)</td>\n</tr>\n</tbody>\n</table>\n<p>A <strong>natural 20</strong> always hits and improves the result by one degree (a hit becomes a critical). A <strong>natural 1</strong> always misses. A natural roll inside a weapon's <strong>threat range</strong> (for example 19–20 for a sword) also improves the result by one degree, but only if the attack hits.</p>\n<h3>Damage</h3>\n<p>Roll the weapon's damage + Str mod (×1.5 Str for two-handed weapons, ×0.5 for the off hand; ranged weapons add Str only if they are thrown or mighty bows). On a critical, multiply everything except extra dice such as sneak attack, rune-etched bonus dice or spell damage.</p>\n<p>Damage reduction (DR) subtracts from every physical hit; resistance subtracts from every hit of one energy type. Iron, silver and rune-etched weapons bypass the DR of certain creatures (draugr, trolls, jötnar), to be set per creature.</p>\n<h3>More than one attack</h3>\n<ul>\n<li><strong>Full attack (full-round action):</strong> one attack at full BAB, then one extra attack for each +5 above +1 (at +6, +11, +16), each at −5 more than the last. You may take a 5-foot step but not move.</li>\n<li><strong>Two weapons:</strong> one extra off-hand attack, with −6 main hand / −10 off hand, reduced to −4 / −4 with a light off-hand weapon and to −2 / −2 with the Two-Weapon Fighting feat. A shield can be the off-hand weapon (shield bash).</li>\n<li><strong>Charge (full-round):</strong> move up to double speed in a straight line and make one attack at +2; −2 AC until your next turn. A spear or hooked weapon set against a charge deals double damage.</li>\n</ul>\n<h3>Ranged attacks</h3>\n<p>Each full range increment beyond the first gives −2, up to 5 increments for thrown weapons and 10 for projectiles. Shooting into melee is at −4 unless you have Precise Shot. Cover gives the target +4 AC (+2 for partial cover).</p>\n<h3>Flanking and position</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Situation</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Flanking (ally directly opposite)</td>\n<td>+2 on melee attacks</td>\n</tr>\n<tr>\n<td>Higher ground</td>\n<td>+1 on melee attacks</td>\n</tr>\n<tr>\n<td>Target prone</td>\n<td>+4 melee, −4 ranged</td>\n</tr>\n<tr>\n<td>Attacker prone</td>\n<td>−4 melee, cannot use most ranged weapons except crossbows</td>\n</tr>\n<tr>\n<td>Target flat-footed or blinded</td>\n<td>Loses Dex to AC and cannot shield block</td>\n</tr>\n<tr>\n<td>Target in a shield wall</td>\n<td>Cannot be flanked from the front (see Shields)</td>\n</tr>\n</tbody>\n</table>\n<h3>Weapons of the North</h3>\n<p>A starting list. \"Hooking\" gives +2 on disarm, trip and shield-pull maneuvers; \"Brace\" deals double damage against a charge; \"Splitting\" deals double damage to shields.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Weapon</th>\n<th>Hands</th>\n<th>Damage</th>\n<th>Threat / crit</th>\n<th>Type</th>\n<th>Traits</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Seax (long knife)</td>\n<td>Light</td>\n<td>1d4</td>\n<td>19–20 / ×2</td>\n<td>P or S</td>\n<td>Concealable</td>\n</tr>\n<tr>\n<td>Hand axe</td>\n<td>Light</td>\n<td>1d6</td>\n<td>20 / ×3</td>\n<td>S</td>\n<td>Thrown 10 ft</td>\n</tr>\n<tr>\n<td>Bearded axe</td>\n<td>One</td>\n<td>1d8</td>\n<td>20 / ×3</td>\n<td>S</td>\n<td>Hooking, Splitting</td>\n</tr>\n<tr>\n<td>Sword</td>\n<td>One</td>\n<td>1d8</td>\n<td>19–20 / ×2</td>\n<td>S or P</td>\n<td>Costly; status weapon</td>\n</tr>\n<tr>\n<td>Spear</td>\n<td>One or two</td>\n<td>1d8</td>\n<td>20 / ×3</td>\n<td>P</td>\n<td>Brace, thrown 20 ft</td>\n</tr>\n<tr>\n<td>War hammer</td>\n<td>One</td>\n<td>1d8</td>\n<td>20 / ×3</td>\n<td>B</td>\n<td>Ignores 2 points of armour DR (see Shields and armour)</td>\n</tr>\n<tr>\n<td>Dane axe</td>\n<td>Two</td>\n<td>1d12</td>\n<td>20 / ×3</td>\n<td>S</td>\n<td>Hooking, Splitting</td>\n</tr>\n<tr>\n<td>Long spear</td>\n<td>Two</td>\n<td>1d8</td>\n<td>20 / ×3</td>\n<td>P</td>\n<td>Reach, Brace</td>\n</tr>\n<tr>\n<td>Javelin</td>\n<td>One</td>\n<td>1d6</td>\n<td>20 / ×2</td>\n<td>P</td>\n<td>Thrown 30 ft</td>\n</tr>\n<tr>\n<td>Short bow</td>\n<td>Two</td>\n<td>1d6</td>\n<td>20 / ×3</td>\n<td>P</td>\n<td>Range 60 ft</td>\n</tr>\n<tr>\n<td>Long bow (yew)</td>\n<td>Two</td>\n<td>1d8</td>\n<td>20 / ×3</td>\n<td>P</td>\n<td>Range 100 ft</td>\n</tr>\n<tr>\n<td>Sling</td>\n<td>One</td>\n<td>1d4</td>\n<td>20 / ×2</td>\n<td>B</td>\n<td>Range 50 ft</td>\n</tr>\n<tr>\n<td>Round shield (bash)</td>\n<td>One</td>\n<td>1d4</td>\n<td>20 / ×2</td>\n<td>B</td>\n<td>See Shields</td>\n</tr>\n</tbody>\n</table>\n<h3>Optional: Mishaps</h3>\n<p>For grittier tables: on a natural 1, the attacker rolls a d6. On a 1, they drop the weapon; on a 2, the weapon is stuck in a shield or wall and needs a move action to free; on a 3–6, nothing extra happens.</p>"
+   },
+   "sort": 500000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "5ubcBgO5Yh3MuXqO",
+   "_key": "!journal.pages!yUjAKh8H0p7NEggv.5ubcBgO5Yh3MuXqO",
+   "name": "Shields and armour",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Armour never hinders casting in this world, so its cost is paid in mobility, stamina and proficiency instead. Shields are active: they add AC all the time, and can also be raised, locked into a wall and used to block a blow, at the cost of the shield itself.</p>\n<h3>Armour</h3>\n<p>Armour adds to AC, caps the Dex bonus you keep, and imposes an armour check penalty (ACP) on Str- and Dex-based skills. Heavy armour also gives damage reduction against physical hits. Wearing armour without proficiency applies its ACP to attack rolls as well.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Armour</th>\n<th>Category</th>\n<th>AC</th>\n<th>Max Dex</th>\n<th>ACP</th>\n<th>DR</th>\n<th>Speed</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Padded gambeson</td>\n<td>Light</td>\n<td>+1</td>\n<td>+8</td>\n<td>0</td>\n<td>—</td>\n<td>30 ft</td>\n</tr>\n<tr>\n<td>Hide or boiled leather</td>\n<td>Light</td>\n<td>+2</td>\n<td>+6</td>\n<td>−1</td>\n<td>—</td>\n<td>30 ft</td>\n</tr>\n<tr>\n<td>Mail shirt (byrnie)</td>\n<td>Medium</td>\n<td>+4</td>\n<td>+4</td>\n<td>−2</td>\n<td>1</td>\n<td>25 ft</td>\n</tr>\n<tr>\n<td>Gambeson and byrnie</td>\n<td>Medium</td>\n<td>+5</td>\n<td>+3</td>\n<td>−3</td>\n<td>1</td>\n<td>25 ft</td>\n</tr>\n<tr>\n<td>Long mail hauberk</td>\n<td>Heavy</td>\n<td>+6</td>\n<td>+2</td>\n<td>−5</td>\n<td>2</td>\n<td>20 ft</td>\n</tr>\n<tr>\n<td>Lamellar (Eastern trade)</td>\n<td>Heavy</td>\n<td>+7</td>\n<td>+1</td>\n<td>−6</td>\n<td>2</td>\n<td>20 ft</td>\n</tr>\n</tbody>\n</table>\n<p>Armour and magic:</p>\n<ul>\n<li>No arcane spell failure, no penalty to spell DCs, Concentration, Petition or Surge rolls.</li>\n<li>ACP <strong>does</strong> apply to Inscription checks for carving runes in the field: the runecaster's hands are doing fine work in mail gloves.</li>\n<li>Sleeping in medium or heavy armour means you wake fatigued. A Name caster in fever (Strain 6–8) who is also fatigued from armour becomes exhausted instead.</li>\n</ul>\n<h3>Shields</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Shield</th>\n<th>AC</th>\n<th>Hardness</th>\n<th>Shield HP</th>\n<th>Block (DR on a block)</th>\n<th>ACP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Small round shield</td>\n<td>+1</td>\n<td>4</td>\n<td>15</td>\n<td>4</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Round shield (linden)</td>\n<td>+2</td>\n<td>5</td>\n<td>20</td>\n<td>5</td>\n<td>−1</td>\n</tr>\n<tr>\n<td>Iron-rimmed round shield</td>\n<td>+2</td>\n<td>7</td>\n<td>25</td>\n<td>7</td>\n<td>−1</td>\n</tr>\n<tr>\n<td>Great round shield</td>\n<td>+3</td>\n<td>5</td>\n<td>30</td>\n<td>5</td>\n<td>−2</td>\n</tr>\n</tbody>\n</table>\n<p>A shield adds its AC bonus as long as you carry it and are not flat-footed. Three active uses:</p>\n<ul>\n<li><strong>Raise shield (move action).</strong> Until the start of your next turn, the shield's AC bonus is doubled.</li>\n<li><strong>Shield block (immediate action).</strong> When a physical attack hits you, the shield takes the blow: reduce the damage by the shield's Block value. The shield takes any damage left over, minus its hardness. At 0 shield HP the shield splinters and is useless. Shields are cheap, and a fighter is expected to go through two or three in a hard battle.</li>\n<li><strong>Shield wall (swift action, lock shields).</strong> Two or more adjacent allies with raised shields lock them. Each gains +1 AC for each adjacent locked ally (maximum +2), cannot be flanked from the wall's front, and gets +4 CMD against bull rush and overrun. A member who moves or drops their shield breaks the wall at that point.</li>\n</ul>\n<p>Splitting weapons (bearded axe, Dane axe) deal double damage to shields, whether from a block or a sunder. Hooking weapons can try to <strong>shield-pull</strong> (see Combat maneuvers) to open a gap in the wall.</p>\n<h3>Rune-shields</h3>\n<p>The painted rim of a shield is a natural surface for a stave. A runecaster can carve a prepared stave onto a shield, using its slot as normal. Its Trigger can be <strong>On breaking</strong>, which fires when the shield splinters, or <strong>When struck</strong>, which fires on the next blow it blocks. A splintering shield that releases Fire + Area into the attacker's face is a favourite of rune-warriors. The usual Bug risks apply to field-carved shields.</p>"
+   },
+   "sort": 600000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "FMyn8vJ01rvsIyBd",
+   "_key": "!journal.pages!yUjAKh8H0p7NEggv.FMyn8vJ01rvsIyBd",
+   "name": "Combat maneuvers",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>A maneuver is d20 + CMB against the target's CMD, as in PF1e, read with the same degrees as an attack: beat CMD by 10 or more for the improved effect. Each maneuver takes the place of one attack, so a full attack can mix strikes and maneuvers. Without the matching Improved feat, a maneuver provokes an attack of opportunity from the target.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Maneuver</th>\n<th>Success</th>\n<th>Beat CMD by 10+</th>\n<th>Notes</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Bull rush</td>\n<td>Push 5 ft, +5 ft per 5 over CMD</td>\n<td>Target also falls prone</td>\n<td>Shield wall members get +4 CMD</td>\n</tr>\n<tr>\n<td>Disarm</td>\n<td>Target drops one held item</td>\n<td>You take the item if you have a free hand</td>\n<td>Hooking +2</td>\n</tr>\n<tr>\n<td>Grapple</td>\n<td>Both grappled; target cannot move away</td>\n<td>Target pinned</td>\n<td>Grappled Name casters gain +1 Strain per spell</td>\n</tr>\n<tr>\n<td>Trip</td>\n<td>Target prone</td>\n<td>Target also drops one held item</td>\n<td>Hooking +2</td>\n</tr>\n<tr>\n<td>Sunder</td>\n<td>Deal weapon damage to an item (minus hardness)</td>\n<td>Double damage to the item</td>\n<td>Splitting weapons double damage to shields</td>\n</tr>\n<tr>\n<td>Shield-pull</td>\n<td>Target loses its shield's AC bonus until its next turn and leaves the shield wall</td>\n<td>Shield torn away and dropped</td>\n<td>Hooking weapons only; +2</td>\n</tr>\n<tr>\n<td>Seize</td>\n<td>Snatch an unheld or loosely worn item (a stave on a belt, a pouch, an amulet)</td>\n<td>Target does not notice until its turn</td>\n<td>Main tool against runecasters</td>\n</tr>\n<tr>\n<td>Overrun</td>\n<td>Move through the target's space</td>\n<td>Target also falls prone</td>\n<td>Target may step aside instead</td>\n</tr>\n</tbody>\n</table>\n<h3>Staves as targets</h3>\n<p>The magic system makes staves the runecaster's weak point, and combat makes that concrete:</p>\n<ul>\n<li>A stave has hardness 2 and 5 hp. Sundering it destroys it without firing it, unless its Trigger is On breaking, in which case it fires on the nearest valid target. Breaking an enemy's fire-stave in melee is a gamble.</li>\n<li>A seized stave can be fired by its new holder, with the maker's CL and DC (the stave cannot tell who holds it). A Bearer target rune now means the thief.</li>\n<li>A runecaster can read a seized enemy stave as a free action and learn exactly what it does.</li>\n</ul>\n<h3>Divine symbols and Name casters</h3>\n<p>Divine casters need no holy symbol, and Name casters need nothing at all, so there is nothing to seize from them. They are countered by pressure instead: grappling, frightening and wounding a Name caster raises their Strain, and a priest can be made to break their god's tenets (see Priesthoods on the battlefield).</p>"
+   },
+   "sort": 700000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "f4WSmLmkIJzzLuo0",
+   "_key": "!journal.pages!yUjAKh8H0p7NEggv.f4WSmLmkIJzzLuo0",
+   "name": "Glory and boasts",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Glory is the martial counterpart to Strain and Favor: a pool of 0–5 points that every character has, earned by great deeds and spent to perform greater ones. After Ragnarök no one is sure the halls of the honored dead still stand, so fame among the living is the one afterlife anyone can count on.</p>\n<p>Every character starts each session with 1 Glory. Unspent Glory carries over between fights but not between sessions, unless a skald makes a saga of it (below).</p>\n<h3>Earning Glory</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Deed</th>\n<th>Glory</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Fulfil a boast</td>\n<td>+2</td>\n</tr>\n<tr>\n<td>Drop a foe whose CR is equal to or higher than your level</td>\n<td>+1</td>\n</tr>\n<tr>\n<td>Score a critical hit against a dangerous foe (GM's call)</td>\n<td>+1</td>\n</tr>\n<tr>\n<td>Take a hit meant for an ally (shield block on their behalf, or step into the blow)</td>\n<td>+1</td>\n</tr>\n<tr>\n<td>Hold a doorway, bridge or shield wall alone for a full round</td>\n<td>+1</td>\n</tr>\n<tr>\n<td>A skald composes a saga of the battle afterwards (downtime, once per battle)</td>\n<td>+1 to each named hero, kept into the next session</td>\n</tr>\n</tbody>\n</table>\n<h3>Spending Glory</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Cost</th>\n<th>Effect</th>\n<th>Action</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Reroll one attack, maneuver or save, after seeing the roll; take the new result</td>\n<td>Free</td>\n</tr>\n<tr>\n<td>1</td>\n<td>Make a shield block without spending your immediate action</td>\n<td>Free</td>\n</tr>\n<tr>\n<td>1</td>\n<td>Give an ally who can hear you +2 on their next attack or save</td>\n<td>Swift</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Take one extra move action this turn (once per round)</td>\n<td>Free</td>\n</tr>\n<tr>\n<td>2</td>\n<td><strong>Stand fast:</strong> when reduced to 0 HP or below, stay conscious and acting until the end of your next turn; then normal dying rules apply</td>\n<td>Free</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Take one extra standard action this turn (once per fight)</td>\n<td>Free</td>\n</tr>\n</tbody>\n</table>\n<p>Glory cannot be spent on the Surge die, Inscription checks or Petition checks. Names, runes and gods do not care how famous you are.</p>\n<h3>Boasts</h3>\n<p>Before a fight (or at a feast the night before), a character may make one boast: a specific, witnessed promise. \"I will kill their chieftain.\" \"No one passes this door while I stand.\" \"I will take the priest's staff from her hand.\" The GM approves it as hard but possible.</p>\n<ul>\n<li><strong>Fulfilled:</strong> +2 Glory, and the deed is remembered.</li>\n<li><strong>Broken:</strong> lose all current Glory, and −2 on Charisma-based checks with everyone who heard it until the boast is made good or atoned for.</li>\n<li><strong>Sworn by a god:</strong> a boast sworn by a god counts as an oath. Fulfilling it may grant +1 Favor; breaking it costs 1 Favor, as in the magic system. Tyr's priests take this especially seriously.</li>\n</ul>\n<h3>Hooks for martial classes</h3>\n<p>Glory is the resource martial classes are built around, as Strain is for Namespeakers:</p>\n<ul>\n<li><strong>Berserker:</strong> spends Glory to enter berserkergang (bonus Str and DR, cannot block or retreat).</li>\n<li><strong>Shield-maiden / huskarl:</strong> gains Glory for every block made on an ally's behalf; can spend it to lock a shield wall with no action.</li>\n<li><strong>Oathsworn:</strong> may treat Glory and Favor as one pool when fulfilling boasts sworn by their god.</li>\n<li><strong>Skald:</strong> can grant Glory in battle through song, and is the only class that lets Glory outlast the session.</li>\n</ul>"
+   },
+   "sort": 800000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "M8IpYYuGVgJybwkc",
+   "_key": "!journal.pages!yUjAKh8H0p7NEggv.M8IpYYuGVgJybwkc",
+   "name": "Magic in combat",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>All three traditions cast as a standard action and none provoke, so a caster in the second rank is always a threat. What differs is how each one can be disrupted, and what goes wrong under pressure.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th></th>\n<th>Runic</th>\n<th>Name</th>\n<th>Divine</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Safe mode in combat</td>\n<td>Fire a prepared stave (standard, or no action with a Trigger)</td>\n<td>Cast a known Form (standard)</td>\n<td>Cast a liturgy (standard)</td>\n</tr>\n<tr>\n<td>Risky mode in combat</td>\n<td>Carve in the field (full-round per rune, provokes)</td>\n<td>Improvise or Overspeak (standard, extra Strain)</td>\n<td>Petition (full-round)</td>\n</tr>\n<tr>\n<td>What the enemy can do</td>\n<td>Sunder or seize staves; hit them while carving</td>\n<td>Grapple, frighten and wound to push Strain up</td>\n<td>Force the priest to act against the god's tenets</td>\n</tr>\n<tr>\n<td>What goes wrong</td>\n<td>Bug or Crash on a failed Inscription</td>\n<td>Surge; Strain sickness builds through the fight</td>\n<td>Interpreted petition or a Price mid-battle</td>\n</tr>\n</tbody>\n</table>\n<h3>Concentration</h3>\n<p>A Concentration check (d20 + CL + casting mod, as in the magic system) is needed when:</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Situation</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Damaged during a full-round casting (field carving, petition)</td>\n<td>10 + damage taken + tier</td>\n</tr>\n<tr>\n<td>Casting while grappled</td>\n<td>10 + grappler's CMB + tier</td>\n</tr>\n<tr>\n<td>Maintaining a concentration effect after taking damage</td>\n<td>10 + damage taken + tier</td>\n</tr>\n<tr>\n<td>Casting during violent weather, on a ship in a storm, on horseback at a gallop</td>\n<td>15 + tier</td>\n</tr>\n</tbody>\n</table>\n<p>Failing loses the spell and its slot. For a field-carved stave, the stave is ruined and all rune actions spent on it are lost. Strain sickness penalties (−1 / −2 / −4) apply to these checks.</p>\n<h3>Runic magic in battle</h3>\n<ul>\n<li><strong>Arming the warband.</strong> Before a fight, the runecaster hands out staves. Any ally can fire one as a standard action, with the maker's CL and DC. A warband with a runecaster fights with a few extra spells in every pocket.</li>\n<li><strong>Triggers do the work.</strong> Staves with Triggers (When struck, When crossed, On breaking) fire with no action, even on the enemy's turn. This makes runic magic the strongest tradition for ambushes, defence and traps.</li>\n<li><strong>Field carving is slow.</strong> A 3rd-tier stave carved in the field needs up to 5 full rounds (one per rune), provokes each round, and applies ACP to the Inscription check. It is meant for desperate moments.</li>\n</ul>\n<h3>Name magic in battle</h3>\n<p>Strain gained in combat, using the magic system's table:</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Trigger</th>\n<th>Strain</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cast a known Form</td>\n<td>+1</td>\n</tr>\n<tr>\n<td>Improvise</td>\n<td>+2</td>\n</tr>\n<tr>\n<td>Overspeak</td>\n<td>+2 per boost</td>\n</tr>\n<tr>\n<td>Cast while below half HP, frightened or grappled</td>\n<td>+1</td>\n</tr>\n<tr>\n<td>Counter a spell (any time)</td>\n<td>+2</td>\n</tr>\n<tr>\n<td>Counter as an immediate action, without a readied action</td>\n<td>+2 more</td>\n</tr>\n</tbody>\n</table>\n<p>A Name caster gets visibly sicker as a fight goes on: headache by the third or fourth spell, fever soon after. Fatigue from fever (−2 Str and Dex) also lowers their AC and attacks. Mirror and Wildfire Surges in melee can hit allies, so Name casters often stand apart.</p>\n<h3>Divine magic in battle</h3>\n<ul>\n<li><strong>Liturgies are the combat tool.</strong> They are reliable, take a standard action and never misfire.</li>\n<li><strong>Petitions take a full round</strong> because the caster has to find the words. They do not provoke, but taking damage during the petition calls for a Concentration check.</li>\n<li><strong>A Price in battle</strong> can be immediate. The god may demand something now (\"Leave the wounded one\", \"Strike only with your left hand until sunset\"), and the petition takes effect the moment the caster complies.</li>\n<li><strong>Favor moves in combat.</strong> Acting against the god's nature mid-fight (fleeing before Tyr, sparing a foe before Fenrir) can cost Favor on the spot.</li>\n</ul>\n<h3>Countering</h3>\n<p>Countering uses the magic system's checks (d20 + CL vs 11 + enemy CL, −4 across traditions). Normally it takes a readied standard action and a slot of equal or higher tier. A Name caster can instead counter as an immediate action without readying, at +2 extra Strain (+4 in total).</p>\n<h3>Spell attacks</h3>\n<p>Rays and touch spells roll d20 + BAB + Dex mod (ranged) or Str mod (melee) against touch AC, with the same degrees as weapons. A critical spell attack doubles the spell's damage dice. Saves against spells work as in 3.5: success means half damage or no effect, as the spell says.</p>"
+   },
+   "sort": 900000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "RFsaFBGnyoshNpW4",
+   "_key": "!journal.pages!yUjAKh8H0p7NEggv.RFsaFBGnyoshNpW4",
+   "name": "Priesthoods on the battlefield",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>The three priesthoods shape who fights whom. The Asgardian Council and the Children of the End attack each other on sight; the Wanderers of the World Tree try to stop the fighting and are sometimes attacked for it. These rules apply to ordained casters, Oathsworn and sworn followers, and the GM decides who counts as a follower.</p>\n<h3>Sacred enmity (Asgardian Council and Children of the End)</h3>\n<ul>\n<li><strong>Recognition.</strong> Spotting that someone serves the enemy priesthood takes a Perception check (DC 10 for open symbols, DC 20 for someone hiding them) or Knowledge (religion) for subtler signs.</li>\n<li><strong>Hated foe.</strong> Against ordained members of the enemy priesthood, a caster or Oathsworn gets +1 on attack rolls and +1 to the save DC of their liturgies.</li>\n<li><strong>On sight means on sight.</strong> An ordained caster who knowingly lets an enemy priest leave unchallenged, without good reason, may lose 1 Favor (GM's call). \"Good reason\" covers a Wanderer's parley, being badly outnumbered, or an oath already sworn.</li>\n<li><strong>No mercy from the gods.</strong> Healing or aiding an ordained member of the enemy priesthood costs 1 Favor, and petitions on their behalf take −4 on top of other penalties.</li>\n</ul>\n<h3>Parley (Wanderers of the World Tree)</h3>\n<p>A Wanderer (or anyone ordained by the World Tree) can call parley as a standard action, as long as they can be heard by both sides.</p>\n<ol>\n<li>The leader of each hostile group makes a Will save against DC 10 + 1/2 the Wanderer's level + Cha mod.</li>\n<li>On a failed save, that group stops attacking for a number of rounds equal to the Wanderer's Cha mod (minimum 1), unless attacked. Talking can then happen at normal speed.</li>\n<li>On a successful save, the group fights on, but the Wanderer's attempt is noted: attacking a Wanderer who called parley is seen as shameful in most of Midgard (−2 Charisma-based checks with neutral witnesses).</li>\n<li><strong>Zealots</strong> (marked by the GM in a stat block or as a character's choice) are immune to parley and may turn on the Wanderer. A Wanderer gets +2 AC and +2 on saves against attacks from a zealot in the round they call parley, as the World Tree shields its own.</li>\n</ol>\n<p>Parley can be used once per fight per Wanderer. Breaking a parley once agreed counts as breaking an oath, with the Favor cost of the magic system.</p>\n<h3>Unordained casters</h3>\n<p>Unordained divine casters, runecasters and Name casters owe nothing to either side and gain no Hated foe bonus. Zealots on either side may still treat them as enemies, and an unordained priest of an Asgardian or Child-of-the-End god is often assumed to belong to that god's priesthood.</p>"
+   },
+   "sort": 1000000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "xCL9HgFn845rxGEJ",
+   "_key": "!journal.pages!yUjAKh8H0p7NEggv.xCL9HgFn845rxGEJ",
+   "name": "Wounds, dying and recovery",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Hit points work as in PF1e, with one addition: serious hits leave <strong>Wounds</strong>, lasting injuries that heal slowly and change how a character fights. Strain sickness is a separate track and is not healed by healing magic.</p>\n<h3>Hit point thresholds</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>HP</th>\n<th>State</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Above 0</td>\n<td>Fighting</td>\n<td>No effect</td>\n</tr>\n<tr>\n<td>Exactly 0</td>\n<td>Disabled</td>\n<td>One move or standard action per turn; doing anything strenuous drops you to −1</td>\n</tr>\n<tr>\n<td>Below 0</td>\n<td>Dying</td>\n<td>Unconscious. At the start of each turn, Con check DC 10 (−1 per negative HP): success stabilises, failure loses 1 HP</td>\n</tr>\n<tr>\n<td>Negative Con score</td>\n<td>Dead</td>\n<td>Only tier 5+ magic (Balder's Return, Valkyrie's choosing) brings you back</td>\n</tr>\n</tbody>\n</table>\n<p>A dying character can be stabilised with a DC 15 Heal check, any healing, or a Glory spend by the dying character (Stand fast must be spent before falling; a stabilising spend costs 1 Glory and can be done while unconscious).</p>\n<h3>Wounds</h3>\n<p>You take a Wound when you suffer a critical hit or fall below 0 HP. Roll a d8, or the GM picks one that fits the blow.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>d8</th>\n<th>Wound</th>\n<th>Effect until healed</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Cracked ribs</td>\n<td>−2 on Fort saves and Concentration checks</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Gashed sword arm</td>\n<td>−2 on melee attacks with that arm</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Broken shield hand</td>\n<td>Cannot use a shield</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Hamstrung</td>\n<td>Speed halved, no charging</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Blow to the head</td>\n<td>−2 on Will saves and Int-based checks; Name casters +1 Strain at the start of each fight</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Deep bleeding</td>\n<td>1 damage at the start of each turn in combat until treated (DC 15 Heal)</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Lost eye or ear</td>\n<td>−2 Perception; permanent unless healed by tier 6+ magic</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Scar of honour</td>\n<td>No penalty; +1 Glory at the start of each session while the story is told</td>\n</tr>\n</tbody>\n</table>\n<p>A Wound heals after a week of rest, a DC 20 Heal check with a day's care, or any healing spell of tier 3 or higher (Idunn's liturgies of renewal heal Wounds at tier 2).</p>\n<h3>Recovering</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Source</th>\n<th>Recovers</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Night's rest</td>\n<td>HP equal to level; Strain resets to 0 (magic system)</td>\n</tr>\n<tr>\n<td>Full day of bed rest</td>\n<td>HP equal to 2 × level</td>\n</tr>\n<tr>\n<td>Liturgy or Form of healing</td>\n<td>As the spell; does not lower Strain</td>\n</tr>\n<tr>\n<td>Meditation (10 min)</td>\n<td>Strain only: −Wis mod (minimum −1)</td>\n</tr>\n<tr>\n<td>Shields</td>\n<td>Replaced, not repaired. A splintered linden shield is firewood</td>\n</tr>\n</tbody>\n</table>\n<h3>After death</h3>\n<p>The dead go where the post-Ragnarök cosmology sends them (see Open questions). Any character who dies is a matter for the priesthoods: the Council wants the brave for whatever remains of Valhalla, Hel's priests claim everyone else, and the Wanderers claim all of them belong to the Tree.</p>"
+   },
+   "sort": 1100000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "YpzzbgtWIPT41WWY",
+   "_key": "!journal.pages!yUjAKh8H0p7NEggv.YpzzbgtWIPT41WWY",
+   "name": "Conditions",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Conditions follow PF1e, trimmed to the ones this system and the magic system use. Fear stacks upward: shaken becomes frightened, frightened becomes panicked.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Condition</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Blinded</td>\n<td>−2 AC, loses Dex to AC, 50% miss chance on attacks, cannot shield block</td>\n</tr>\n<tr>\n<td>Confused</td>\n<td>Acts randomly each turn (d4: act normally, babble, harm self, attack nearest); used by Strain delirium</td>\n</tr>\n<tr>\n<td>Dazed</td>\n<td>No actions for the duration, but no AC penalty</td>\n</tr>\n<tr>\n<td>Disabled</td>\n<td>At 0 HP; see Wounds, dying and recovery</td>\n</tr>\n<tr>\n<td>Dying</td>\n<td>Below 0 HP and unconscious</td>\n</tr>\n<tr>\n<td>Exhausted</td>\n<td>−6 Str and Dex, half speed, cannot run or charge; becomes fatigued after 1 hour of rest</td>\n</tr>\n<tr>\n<td>Fatigued</td>\n<td>−2 Str and Dex, cannot run or charge; becomes exhausted if it would be fatigued again</td>\n</tr>\n<tr>\n<td>Flat-footed</td>\n<td>Loses Dex to AC, cannot shield block or make attacks of opportunity</td>\n</tr>\n<tr>\n<td>Frightened</td>\n<td>−2 on attacks, saves, skill and ability checks; must flee if able; Name casters +1 Strain per spell</td>\n</tr>\n<tr>\n<td>Grappled</td>\n<td>Cannot move, −2 on attacks and CMB except to escape, −4 Dex; Name casters +1 Strain per spell</td>\n</tr>\n<tr>\n<td>Panicked</td>\n<td>As frightened, drops held items and flees</td>\n</tr>\n<tr>\n<td>Pinned</td>\n<td>Flat-footed, −4 AC, can only try to escape; can still cast (no gestures needed)</td>\n</tr>\n<tr>\n<td>Prone</td>\n<td>−4 melee attacks; +4 AC against ranged, −4 AC against melee; standing is a move action and provokes</td>\n</tr>\n<tr>\n<td>Shaken</td>\n<td>−2 on attacks, saves, skill and ability checks</td>\n</tr>\n<tr>\n<td>Sickened</td>\n<td>−2 on attacks, damage, saves, skill and ability checks</td>\n</tr>\n<tr>\n<td>Staggered</td>\n<td>One move or standard action per turn</td>\n</tr>\n<tr>\n<td>Stunned</td>\n<td>Drops held items, no actions, −2 AC, loses Dex to AC</td>\n</tr>\n<tr>\n<td>Shield splintered</td>\n<td>Shield gives no AC; drop it as a free action and draw another as a move action</td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 1200000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "gYQLtJt4XuTZvBcv",
+   "_key": "!journal.pages!yUjAKh8H0p7NEggv.gYQLtJt4XuTZvBcv",
+   "name": "Example round",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Three 5th-level heroes meet a priestess of Fenrir and three raiders on a forest road outside Dawn. It shows boasts, Hated foe, a stave, a Surge, a critical, a shield block and a Wound in play.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Character</th>\n<th>Key numbers</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Sigrun, Oathsworn of Tyr (Asgardian Council)</td>\n<td>AC 17 (byrnie +4, round shield +2, Dex +1); spear +9 (BAB +5, Str +3, masterwork +1), 1d8+3, 20/×3</td>\n</tr>\n<tr>\n<td>Ketil, Runecarver</td>\n<td>Holds a Fire-stave: Fire + Area + On breaking + Wider, 6d6, Reflex DC 16</td>\n</tr>\n<tr>\n<td>Ása, Namespeaker (Frost, Stone)</td>\n<td>28 HP, Strain 3 (headache) from earlier in the day</td>\n</tr>\n<tr>\n<td>Hródna, Gyðja of Fenrir (Children of the End)</td>\n<td>AC 15, 34 HP</td>\n</tr>\n<tr>\n<td>Three raiders</td>\n<td>AC 14, 11 HP each, hand axes +5</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Before the fight.</strong> Sigrun sees Fenrir's wolf-mark on the priestess (Perception DC 10, easy). Sworn enemies attack on sight. She boasts by Tyr: \"The wolf-priestess falls to my spear.\" That is now an oath.</p>\n<p><strong>Initiative.</strong> Ketil 18, raider A 15, Hródna 13, Ása 11, Sigrun 9, raiders B and C 6.</p>\n<ol>\n<li><strong>Ketil</strong> breaks the Fire-stave (standard action) and throws the pieces among the raiders. All three take 6d6 = 21; raider C makes the Reflex save for 10. Raiders A and B fall. Ketil's warband was armed before the fight; his slot was spent at dawn.</li>\n<li><strong>Raider A</strong> is down, so skips.</li>\n<li><strong>Hródna</strong> casts a 2nd-tier liturgy of Fenrir on Ása: 15 damage. As an ordained enemy of the Council she would get Hated foe against Sigrun, but Ása is unordained, so no bonus. Ása drops to 13 HP, below half.</li>\n<li><strong>Ása</strong> casts Frost-bite (a known Form) at Hródna. Strain: +1 for the Form, +1 for casting below half HP, now 5. She rolls the Surge die: 4, which is under her Strain, so the spell Surges. The d12 gives 3, <strong>Bleed</strong>: her other Name, Stone, colours the spell, and Hródna is struck by frost-rimed gravel for 11 damage and must save or be knocked prone (GM's ruling). She fails and falls prone. Ása's headache gets worse but she is not yet in fever.</li>\n<li><strong>Sigrun</strong> charges the prone priestess: +2 for the charge, +4 against a prone target, +1 Hated foe. She rolls 17 + 9 + 7 = 33 against AC 15, beating it by 18: a <strong>critical hit</strong>. (1d8+3) × 3 = 24 damage. Hródna drops to −1 and is dying, and takes a Wound (d8: 4, hamstrung).</li>\n<li><strong>Raider C</strong> swings at Sigrun: 15 + 5 = 20 against AC 15 (17 − 2 from the charge). Sigrun uses her immediate action to shield block: 8 damage − 5 Block = 3 to her; the shield takes 3, under its hardness, so it holds.</li>\n</ol>\n<p><strong>After the round.</strong> Sigrun's boast is fulfilled (+2 Glory) and her critical against a dangerous foe earns +1 more, bringing her to 4. The oath was sworn by Tyr, so the GM grants +1 Favor. Now the party must decide what to do with a dying priestess of Fenrir: healing her costs a Council follower 1 Favor, and leaving her is not what Tyr's justice would want either.</p>"
+   },
+   "sort": 1300000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "pxscwtlf9ixR42yK",
+   "_key": "!journal.pages!yUjAKh8H0p7NEggv.pxscwtlf9ixR42yK",
+   "name": "Open questions",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<ul>\n<li>Where do the dead go after Ragnarök? Does Valhalla still stand, and does Hel now take everyone? This sets how resurrection and Glory feel.</li>\n<li>Pure martial classes (berserker, shield-maiden, huskarl, archer) need full design around Glory.</li>\n<li>Should Glory be shared across the party (a warband's fame) instead of per character?</li>\n<li>Are armour DR and shield blocks together too much defence at high levels? Check in playtest against tier 6+ damage.</li>\n<li>Mass combat: does the shield wall scale up into a warband-versus-warband system for the book's battles?</li>\n<li>How do creatures from the Nine Worlds (draugr, jötnar, trolls) use DR and which materials bypass it?</li>\n<li>Playtest targets: average fight length (aim 3–5 rounds), how often Wounds happen per session, and whether parley ends too many fights.</li>\n</ul>"
+   },
+   "sort": 1400000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  }
+ ],
+ "folder": null,
+ "sort": 400000,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

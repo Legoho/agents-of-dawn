@@ -1,0 +1,29 @@
+{
+ "_id": "XgvYW7UWzrDkZl2T",
+ "_key": "!items!XgvYW7UWzrDkZl2T",
+ "name": "Draft horse",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 40 gp</p><p><strong>Speed:</strong> 40 ft</p>"
+  },
+  "price": 40.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "uLdgjMCDMZ9c1s7k",
+ "sort": 277,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Mounts and animals"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

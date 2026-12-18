@@ -1,0 +1,29 @@
+{
+ "_id": "qTpP4zcg44g5JPgY",
+ "_key": "!items!qTpP4zcg44g5JPgY",
+ "name": "Spade or shovel",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp</p><p><strong>Weight:</strong> 8 lb</p>"
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 8.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 117,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

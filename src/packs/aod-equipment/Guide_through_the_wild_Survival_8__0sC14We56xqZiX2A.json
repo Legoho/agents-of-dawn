@@ -1,0 +1,29 @@
+{
+ "_id": "0sC14We56xqZiX2A",
+ "_key": "!items!0sC14We56xqZiX2A",
+ "name": "Guide through the wild (Survival 8+)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 gp per day</p>"
+  },
+  "price": 1.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 262,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

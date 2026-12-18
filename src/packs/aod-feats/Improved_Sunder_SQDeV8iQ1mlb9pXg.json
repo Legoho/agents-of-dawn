@@ -1,0 +1,27 @@
+{
+ "_id": "SQDeV8iQ1mlb9pXg",
+ "_key": "!items!SQDeV8iQ1mlb9pXg",
+ "name": "Improved Sunder",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Maneuvers</em></p><p><strong>Prerequisites:</strong> Str 13, Hard Blow</p><p><strong>Benefit:</strong> As above</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 860,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Maneuvers"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

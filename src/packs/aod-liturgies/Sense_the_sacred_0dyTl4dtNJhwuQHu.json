@@ -1,0 +1,29 @@
+{
+ "_id": "0dyTl4dtNJhwuQHu",
+ "_key": "!items!0dyTl4dtNJhwuQHu",
+ "name": "Sense the sacred",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Detect magic of any tradition in a 60-ft cone, and its tradition [detect magic]</p><p><strong>Lists:</strong> G W · S0</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 0
+ },
+ "folder": "voGpCvK7NfUHbeyq",
+ "sort": 7,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · S0",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

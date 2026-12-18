@@ -1,0 +1,30 @@
+{
+ "_id": "kQ3OimGAUr4KWYvn",
+ "_key": "!items!kQ3OimGAUr4KWYvn",
+ "name": "Whaling harpoon",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 15 gp</p><p><strong>Damage:</strong> 1d10</p><p><strong>Crit:</strong> ×3</p><p><strong>Range:</strong> 20 ft</p><p><strong>Weight:</strong> 10 lb</p><p><strong>Type:</strong> P</p><p><strong>Traits:</strong> Line attached; a hit lodges and the target is tethered (grapple to pull)</p>"
+  },
+  "subType": "exotic",
+  "price": 15.0,
+  "weight": {
+   "value": 10.0
+  }
+ },
+ "folder": "BuSsUBhE77LFfwM2",
+ "sort": 29,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Exotic weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

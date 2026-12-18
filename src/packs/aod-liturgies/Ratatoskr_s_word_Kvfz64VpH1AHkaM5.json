@@ -1,0 +1,28 @@
+{
+ "_id": "Kvfz64VpH1AHkaM5",
+ "_key": "!items!Kvfz64VpH1AHkaM5",
+ "name": "Ratatoskr's word",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Yggdrasil (the World Ash).</em></p><p><strong>Effect:</strong> Send a message of 25 words to anyone the caster has met, anywhere on Midgard</p>"
+  },
+  "level": 1
+ },
+ "folder": "hryc2bdQz3cEiSED",
+ "sort": 206,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "yggdrasil",
+   "priesthood": "tree"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

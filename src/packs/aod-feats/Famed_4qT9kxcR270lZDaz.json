@@ -1,0 +1,27 @@
+{
+ "_id": "4qT9kxcR270lZDaz",
+ "_key": "!items!4qT9kxcR270lZDaz",
+ "name": "Famed",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Glory and fame</em></p><p><strong>Prerequisites:</strong> Cha 13</p><p><strong>Benefit:</strong> You start each session with 2 Glory instead of 1</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 220,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Glory and fame"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

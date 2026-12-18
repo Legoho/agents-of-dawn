@@ -1,0 +1,27 @@
+{
+ "_id": "P92sLv9pK0dLyEZL",
+ "_key": "!items!P92sLv9pK0dLyEZL",
+ "name": "Skill Focus",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Skills and lore</em></p><p><strong>Benefit:</strong> +3 on one skill (+6 at 10 ranks)</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 100,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Skills and lore"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

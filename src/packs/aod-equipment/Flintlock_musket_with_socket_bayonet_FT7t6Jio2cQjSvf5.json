@@ -1,0 +1,32 @@
+{
+ "_id": "FT7t6Jio2cQjSvf5",
+ "_key": "!items!FT7t6Jio2cQjSvf5",
+ "name": "Flintlock musket with socket bayonet",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>900 gp; 1d12 (shot) / 1d8 (bayonet); ×4 / ×3; range 60 ft; 11 lb. Bayonet gives Brace. Tech: Tier 2 (Rune-engines, gunpowder) · Engineering DC 22 · powder</p><p><em>Built and sold normally where the local tier is at least the listed tier; elsewhere see the tier gate.</em></p>"
+  },
+  "price": 900.0,
+  "weight": {
+   "value": 11.0
+  },
+  "subType": "exotic"
+ },
+ "folder": "GYSkNfBQuKb7jtz3",
+ "sort": 38,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made weapons",
+   "tech": "Tier 2 (Rune-engines, gunpowder) · Engineering DC 22 · powder",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

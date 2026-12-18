@@ -1,0 +1,31 @@
+{
+ "_id": "CSENnctMRA9ksjKB",
+ "_key": "!items!CSENnctMRA9ksjKB",
+ "name": "Antiseptic kit (distilled spirit, boiled linen)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>50 gp; 3 lb; 10 uses. +2 on Medicine to treat Wounds; a treated Wound can't fester. Tech: Tier 1 (Forge-dawn, distillation) · Medicine DC 15 · none</p>"
+  },
+  "price": 50.0,
+  "weight": {
+   "value": 3.0
+  }
+ },
+ "folder": "4FFaP5dzCgX0GlgT",
+ "sort": 191,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made kits",
+   "tech": "Tier 1 (Forge-dawn, distillation) · Medicine DC 15 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

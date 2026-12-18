@@ -1,0 +1,31 @@
+{
+ "_id": "wqvcxyjWt7MKzoTv",
+ "_key": "!items!wqvcxyjWt7MKzoTv",
+ "name": "Rune-cell motorcar",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>12,000 gp. 80 ft; carries 4; 100 miles per set of cells. Tech: Tier 3 (Lightning-age) · Engineering DC 28 with Electronics · rune-cells</p>"
+  },
+  "price": 12000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "p4lRmlZtz95BtL65",
+ "sort": 298,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Land vehicles",
+   "tech": "Tier 3 (Lightning-age) · Engineering DC 28 with Electronics · rune-cells",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

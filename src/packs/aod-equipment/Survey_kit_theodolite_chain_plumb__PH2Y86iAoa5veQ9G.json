@@ -1,0 +1,31 @@
+{
+ "_id": "PH2Y86iAoa5veQ9G",
+ "_key": "!items!PH2Y86iAoa5veQ9G",
+ "name": "Survey kit (theodolite, chain, plumb)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>250 gp; 15 lb. +2 Engineering for building and earthworks; +2 Survival to map. Tech: Tier 1 (Forge-dawn) · Engineering DC 20 · none</p>"
+  },
+  "price": 250.0,
+  "weight": {
+   "value": 15.0
+  }
+ },
+ "folder": "4FFaP5dzCgX0GlgT",
+ "sort": 195,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made kits",
+   "tech": "Tier 1 (Forge-dawn) · Engineering DC 20 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

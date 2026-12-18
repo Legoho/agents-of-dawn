@@ -1,0 +1,16 @@
+{
+ "_id": "wJjADTJM5jPsSMPW",
+ "_key": "!folders!wJjADTJM5jPsSMPW",
+ "name": "Common liturgies — tier 1",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 1,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

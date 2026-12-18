@@ -1,0 +1,27 @@
+{
+ "_id": "EcpJoqWSQ3E0o9E8",
+ "_key": "!items!EcpJoqWSQ3E0o9E8",
+ "name": "Sea-Legs",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Body and grit</em></p><p><strong>Benefit:</strong> No penalties on a moving deck; +2 on Swim and Profession (sailor). Casting on a ship in a storm uses DC 10 + tier, not 15 + tier</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 70,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Body and grit"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

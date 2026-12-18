@@ -1,0 +1,29 @@
+{
+ "_id": "gz8MrWHHv4FRQxBH",
+ "_key": "!items!gz8MrWHHv4FRQxBH",
+ "name": "Root-snare",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Plants entangle creatures in a 40-ft area (Reflex negates) [entangle]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 1
+ },
+ "folder": "wJjADTJM5jPsSMPW",
+ "sort": 18,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

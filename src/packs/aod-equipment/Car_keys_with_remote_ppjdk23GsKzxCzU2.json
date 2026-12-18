@@ -1,0 +1,31 @@
+{
+ "_id": "ppjdk23GsKzxCzU2",
+ "_key": "!items!ppjdk23GsKzxCzU2",
+ "name": "Car keys with remote",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>5 gp. Opens nothing; the remote's battery is an Earth part. Copy: never</p>"
+  },
+  "price": 5.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ojBd6gQfdrmq6pAs",
+ "sort": 326,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Pocket relics",
+   "tech": null,
+   "copy": "never"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

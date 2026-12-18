@@ -1,0 +1,29 @@
+{
+ "_id": "OfWmFX3XCg67OoGo",
+ "_key": "!items!OfWmFX3XCg67OoGo",
+ "name": "Arrows (20)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 gp</p><p><strong>Weight:</strong> 3 lb</p><p><strong>Notes:</strong> Broadheads; bodkins +1 gp, Armour-breaker</p>"
+  },
+  "price": 1.0,
+  "weight": {
+   "value": 3.0
+  }
+ },
+ "folder": "vLugInkU5rgIcZLw",
+ "sort": 47,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ammunition"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

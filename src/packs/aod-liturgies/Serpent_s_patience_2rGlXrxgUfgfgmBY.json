@@ -1,0 +1,28 @@
+{
+ "_id": "2rGlXrxgUfgfgmBY",
+ "_key": "!items!2rGlXrxgUfgfgmBY",
+ "name": "Serpent's patience",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Jörmungandr (the World-Serpent).</em></p><p><strong>Effect:</strong> After a full round of doing nothing, +2 on the caster's next roll</p>"
+  },
+  "level": 0
+ },
+ "folder": "32K59GydU3CyEei6",
+ "sort": 180,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "jormungandr",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "kqngpfjQff2q5dZn",
+ "_key": "!items!kqngpfjQff2q5dZn",
+ "name": "Bicycle (iron-framed, solid tyres)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>80 gp; 35 lb. Double overland speed on roads. Tech: Tier 1 (Forge-dawn, precision gears) · Engineering DC 18 · muscle</p>"
+  },
+  "price": 80.0,
+  "weight": {
+   "value": 35.0
+  }
+ },
+ "folder": "p4lRmlZtz95BtL65",
+ "sort": 293,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Land vehicles",
+   "tech": "Tier 1 (Forge-dawn, precision gears) · Engineering DC 18 · muscle",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

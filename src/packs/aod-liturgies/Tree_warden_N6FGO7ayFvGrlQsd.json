@@ -1,0 +1,29 @@
+{
+ "_id": "N6FGO7ayFvGrlQsd",
+ "_key": "!items!N6FGO7ayFvGrlQsd",
+ "name": "Tree-warden",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Turn an oak into a guardian that wakes on a command word [liveoak]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 6
+ },
+ "folder": "AGG1X9NhtsLOyY5M",
+ "sort": 97,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

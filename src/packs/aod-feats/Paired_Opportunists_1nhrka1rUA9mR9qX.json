@@ -1,0 +1,27 @@
+{
+ "_id": "1nhrka1rUA9mR9qX",
+ "_key": "!items!1nhrka1rUA9mR9qX",
+ "name": "Paired Opportunists",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Warband</em></p><p><strong>Benefit:</strong> +4 on attacks of opportunity against a foe you and an adjacent partner both threaten; a foe provoking from your partner also provokes from you</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1390,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Warband"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

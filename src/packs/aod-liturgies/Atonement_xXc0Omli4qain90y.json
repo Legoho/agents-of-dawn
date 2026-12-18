@@ -1,0 +1,29 @@
+{
+ "_id": "xXc0Omli4qain90y",
+ "_key": "!items!xXc0Omli4qain90y",
+ "name": "Atonement",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Restore up to 2 Favor lost to a broken oath or taboo; needs a blot worth 500 gp [atonement]</p><p><strong>Lists:</strong> G W</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 5
+ },
+ "folder": "4aUvQKzL76HKV55W",
+ "sort": 74,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

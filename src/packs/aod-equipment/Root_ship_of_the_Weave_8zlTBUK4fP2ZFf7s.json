@@ -1,0 +1,31 @@
+{
+ "_id": "8zlTBUK4fP2ZFf7s",
+ "_key": "!items!8zlTBUK4fP2ZFf7s",
+ "name": "Root-ship of the Weave",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>not sold. A vessel grown along Yggdrasil's roots that can sail between realms where the roots touch; each is a campaign's worth of work. Tech: Tier 4 (Weave of Yggdrasil, Weave link) · Computers DC 35 with Rites · the Weave</p>"
+  },
+  "price": 0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 315,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats",
+   "tech": "Tier 4 (Weave of Yggdrasil, Weave link) · Computers DC 35 with Rites · the Weave",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

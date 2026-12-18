@@ -1,0 +1,27 @@
+{
+ "_id": "dNX0x1gTqtm48C8l",
+ "_key": "!items!dNX0x1gTqtm48C8l",
+ "name": "Quick Shield",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Shields</em></p><p><strong>Prerequisites:</strong> Shield proficiency</p><p><strong>Benefit:</strong> Draw a new shield as a free action after one splinters</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 630,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Shields"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

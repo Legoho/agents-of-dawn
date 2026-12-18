@@ -1,0 +1,27 @@
+{
+ "_id": "zkvEM1IEzWa1N89P",
+ "_key": "!items!zkvEM1IEzWa1N89P",
+ "name": "Zealous Liturgy",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Metamagic feat</em></p><p><strong>Increase:</strong> +1</p><p><strong>Effect:</strong> Against a Hated foe, +2 save DC and the target cannot spend Glory to reroll the save</p><p><strong>Tradition:</strong> Divine only, ordained Council or Children of the End</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "y5KaBvKbskHhDFXH",
+ "sort": 1210,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "metamagic",
+   "group": ""
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

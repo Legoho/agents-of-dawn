@@ -1,0 +1,31 @@
+{
+ "_id": "rNueLciZAwbvXvp5",
+ "_key": "!items!rNueLciZAwbvXvp5",
+ "name": "MP3 player and earphones",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>300 gp. Music from home; +1 Will against despair effects for a hopper who listens nightly. Copy: Tier 4</p><p><em>Electronics run until their battery is empty. After that they need power: a hopper's charger with a Tier 3 generator, a rune-cell wired in with Electronics (DC 15, improvised −2), or a solar charger if someone carried one.</em></p>"
+  },
+  "price": 300.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "9XOeMtIDnaw7saMF",
+ "sort": 334,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Electronic relics",
+   "tech": null,
+   "copy": "Tier 4"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

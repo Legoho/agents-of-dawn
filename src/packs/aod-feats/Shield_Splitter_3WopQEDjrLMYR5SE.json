@@ -1,0 +1,27 @@
+{
+ "_id": "3WopQEDjrLMYR5SE",
+ "_key": "!items!3WopQEDjrLMYR5SE",
+ "name": "Shield-Splitter",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Shields</em></p><p><strong>Prerequisites:</strong> Hard Blow, BAB +6</p><p><strong>Benefit:</strong> Your sunders against shields ignore hardness</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 670,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Shields"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

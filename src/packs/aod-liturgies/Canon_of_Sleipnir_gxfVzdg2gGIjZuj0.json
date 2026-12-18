@@ -1,0 +1,16 @@
+{
+ "_id": "gxfVzdg2gGIjZuj0",
+ "_key": "!folders!gxfVzdg2gGIjZuj0",
+ "name": "Canon of Sleipnir",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 112,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

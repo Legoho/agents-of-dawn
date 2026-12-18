@@ -1,0 +1,31 @@
+{
+ "_id": "8hdQebnVzrRydmh4",
+ "_key": "!items!8hdQebnVzrRydmh4",
+ "name": "Field medic's bag",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>1,000 gp. Proper kit for Medicine (10 uses); the Field Medic background's signature relic. Copy: Tier 2 for most of it; Tier 3 for the drugs inside</p>"
+  },
+  "price": 1000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "mqY61dGp3cTZhdrA",
+ "sort": 341,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Medical relics",
+   "tech": null,
+   "copy": "Tier 2 for most of it; Tier 3 for the drugs inside"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

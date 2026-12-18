@@ -1,0 +1,31 @@
+{
+ "_id": "dPzI1fGeBri2GMKe",
+ "_key": "!items!dPzI1fGeBri2GMKe",
+ "name": "Tinned rations (1 week)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>10 gp; 10 lb. Keep for years. Tech: Tier 2 (Rune-engines) · Science DC 15 · none</p>"
+  },
+  "price": 10.0,
+  "weight": {
+   "value": 10.0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 147,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 2 (Rune-engines) · Science DC 15 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

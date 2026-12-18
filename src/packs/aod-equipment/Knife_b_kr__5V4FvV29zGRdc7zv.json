@@ -1,0 +1,30 @@
+{
+ "_id": "5V4FvV29zGRdc7zv",
+ "_key": "!items!5V4FvV29zGRdc7zv",
+ "name": "Knife (bákr)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 gp</p><p><strong>Damage:</strong> 1d3</p><p><strong>Crit:</strong> 19–20/×2</p><p><strong>Range:</strong> 10 ft</p><p><strong>Weight:</strong> 0.5 lb</p><p><strong>Type:</strong> P or S</p><p><strong>Traits:</strong> Light, Concealable, Thrown</p>"
+  },
+  "subType": "simple",
+  "price": 1.0,
+  "weight": {
+   "value": 0.5
+  }
+ },
+ "folder": "XtIpcSyrodOyicaH",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Simple weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

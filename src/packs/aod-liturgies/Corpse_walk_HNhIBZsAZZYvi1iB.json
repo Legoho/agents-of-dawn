@@ -1,0 +1,28 @@
+{
+ "_id": "HNhIBZsAZZYvi1iB",
+ "_key": "!items!HNhIBZsAZZYvi1iB",
+ "name": "Corpse-walk",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Hel (Queen of the Dishonoured Dead).</em></p><p><strong>Effect:</strong> Raise one corpse as a draugr servant for a day</p>"
+  },
+  "level": 4
+ },
+ "folder": "hbPlBOFbub0vb00a",
+ "sort": 187,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "hel",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

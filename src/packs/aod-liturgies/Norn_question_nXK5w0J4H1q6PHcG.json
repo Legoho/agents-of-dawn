@@ -1,0 +1,29 @@
+{
+ "_id": "nXK5w0J4H1q6PHcG",
+ "_key": "!items!nXK5w0J4H1q6PHcG",
+ "name": "Norn-question",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Learn whether an action in the next half hour brings weal, woe, both or neither [augury]</p><p><strong>Lists:</strong> G W · S2</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 2
+ },
+ "folder": "IL98nTKCnhekPSBl",
+ "sort": 36,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · S2",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

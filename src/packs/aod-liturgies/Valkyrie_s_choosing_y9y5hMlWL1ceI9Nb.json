@@ -1,0 +1,28 @@
+{
+ "_id": "y9y5hMlWL1ceI9Nb",
+ "_key": "!items!y9y5hMlWL1ceI9Nb",
+ "name": "Valkyrie's choosing",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Odin (the Hanged One).</em></p><p><strong>Effect:</strong> Mark one ally; if they fall, they rise at once</p>"
+  },
+  "level": 6
+ },
+ "folder": "OYCyPAADD9a9XVWy",
+ "sort": 130,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "odin",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

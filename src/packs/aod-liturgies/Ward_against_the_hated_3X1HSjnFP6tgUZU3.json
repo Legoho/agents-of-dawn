@@ -1,0 +1,29 @@
+{
+ "_id": "3X1HSjnFP6tgUZU3",
+ "_key": "!items!3X1HSjnFP6tgUZU3",
+ "name": "Ward against the hated",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> +2 AC and saves against members of the enemy priesthood for 1 min / level; Wanderers name one faction [protection from evil]</p><p><strong>Lists:</strong> G W · O1</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 1
+ },
+ "folder": "wJjADTJM5jPsSMPW",
+ "sort": 22,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · O1",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

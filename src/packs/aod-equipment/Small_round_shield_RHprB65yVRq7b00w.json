@@ -1,0 +1,34 @@
+{
+ "_id": "RHprB65yVRq7b00w",
+ "_key": "!items!RHprB65yVRq7b00w",
+ "name": "Small round shield",
+ "type": "equipment",
+ "img": "icons/equipment/chest/breastplate-scale-grey.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 3 gp</p><p><strong>AC:</strong> +1</p><p><strong>Hardness:</strong> 4</p><p><strong>Shield HP:</strong> 15</p><p><strong>Block:</strong> 4</p><p><strong>ACP:</strong> 0</p><p><strong>Weight:</strong> 5 lb</p>"
+  },
+  "subType": "shield",
+  "armor": {
+   "value": 1,
+   "acp": 0
+  },
+  "price": 3.0,
+  "weight": {
+   "value": 5.0
+  }
+ },
+ "folder": "3f3Xj6ED5x1HLchj",
+ "sort": 78,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Shields"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

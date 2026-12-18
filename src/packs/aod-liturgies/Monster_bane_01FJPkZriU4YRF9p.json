@@ -1,0 +1,28 @@
+{
+ "_id": "01FJPkZriU4YRF9p",
+ "_key": "!items!01FJPkZriU4YRF9p",
+ "name": "Monster-bane",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Thor (Midgard's Warder).</em></p><p><strong>Effect:</strong> One Large or larger creature takes 15d6 and is knocked prone (Reflex half, no prone)</p>"
+  },
+  "level": 7
+ },
+ "folder": "cbAukGaBobAF3YPR",
+ "sort": 136,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "thor",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

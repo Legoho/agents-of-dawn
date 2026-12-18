@@ -1,0 +1,32 @@
+{
+ "_id": "gkTwlD0n1DvJX6FA",
+ "_key": "!items!gkTwlD0n1DvJX6FA",
+ "name": "Breech-loading revolver",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>2,500 gp; 2d6; ×3; range 40 ft; 3 lb; six shots, reload a full round with a speed-loader. Needs machine tools as well as gunpowder: build as a prototype until both are established. Tech: Tier 3 (Lightning-age) · Engineering DC 25 · cartridges</p><p><em>Built and sold normally where the local tier is at least the listed tier; elsewhere see the tier gate.</em></p>"
+  },
+  "price": 2500.0,
+  "weight": {
+   "value": 3.0
+  },
+  "subType": "exotic"
+ },
+ "folder": "GYSkNfBQuKb7jtz3",
+ "sort": 42,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made weapons",
+   "tech": "Tier 3 (Lightning-age) · Engineering DC 25 · cartridges",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

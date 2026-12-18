@@ -1,0 +1,31 @@
+{
+ "_id": "0hfywMAp4tCbISgc",
+ "_key": "!items!0hfywMAp4tCbISgc",
+ "name": "Disposable lighter",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>50 gp. Lights a fire as a move action; about 1,000 lights. Copy: Tier 1 (matches); Tier 2 for a refillable lighter</p>"
+  },
+  "price": 50.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ojBd6gQfdrmq6pAs",
+ "sort": 316,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Pocket relics",
+   "tech": null,
+   "copy": "Tier 1 (matches); Tier 2 for a refillable lighter"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

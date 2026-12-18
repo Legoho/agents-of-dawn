@@ -1,0 +1,27 @@
+{
+ "_id": "7qUW9uZFOnvgK9at",
+ "_key": "!items!7qUW9uZFOnvgK9at",
+ "name": "Rotate the Wall",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Shield wall and the line</em></p><p><strong>Prerequisites:</strong> BAB +1</p><p><strong>Benefit:</strong> Swap places with an adjacent partner as a move action without provoking. The wall does not break</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1330,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Shield wall and the line"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

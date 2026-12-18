@@ -1,0 +1,29 @@
+{
+ "_id": "9FX8Q9gRxiv19Kre",
+ "_key": "!items!9FX8Q9gRxiv19Kre",
+ "name": "Vambraces (leather)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 gp</p><p><strong>Weight:</strong> 2 lb</p><p><strong>Effect:</strong> +1 CMD against disarm</p>"
+  },
+  "price": 5.0,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "ZFzzIcRMgt1vC6sm",
+ "sort": 68,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Armour"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

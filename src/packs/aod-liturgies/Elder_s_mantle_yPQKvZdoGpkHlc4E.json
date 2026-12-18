@@ -1,0 +1,29 @@
+{
+ "_id": "yPQKvZdoGpkHlc4E",
+ "_key": "!items!yPQKvZdoGpkHlc4E",
+ "name": "Elder's mantle",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Resist 10 against one of fire, cold, lightning, acid or thunder for 10 min / level [resist energy]</p><p><strong>Lists:</strong> G W · O2 · S2</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 2
+ },
+ "folder": "IL98nTKCnhekPSBl",
+ "sort": 29,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · O2 · S2",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

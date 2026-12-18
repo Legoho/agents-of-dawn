@@ -1,0 +1,29 @@
+{
+ "_id": "wA1Bw7XJ9i3145mQ",
+ "_key": "!items!wA1Bw7XJ9i3145mQ",
+ "name": "Healing of the host",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Heal 10 / CL (max 250) on one creature / level in 30 ft [mass heal]</p><p><strong>Lists:</strong> G W</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 9
+ },
+ "folder": "3rFBx1BXClErYQgM",
+ "sort": 121,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

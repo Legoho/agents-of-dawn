@@ -1,0 +1,29 @@
+{
+ "_id": "QmHdjz0ot3KiT04l",
+ "_key": "!items!QmHdjz0ot3KiT04l",
+ "name": "War horse (trained)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 200 gp</p><p><strong>Speed:</strong> 50 ft</p><p><strong>Notes:</strong> Fights beside its rider; doesn't panic at steel</p>"
+  },
+  "price": 200.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "uLdgjMCDMZ9c1s7k",
+ "sort": 276,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Mounts and animals"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

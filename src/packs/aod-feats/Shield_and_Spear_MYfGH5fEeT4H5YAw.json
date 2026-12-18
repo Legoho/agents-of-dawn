@@ -1,0 +1,27 @@
+{
+ "_id": "MYfGH5fEeT4H5YAw",
+ "_key": "!items!MYfGH5fEeT4H5YAw",
+ "name": "Shield and Spear",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Shield wall and the line</em></p><p><strong>Prerequisites:</strong> BAB +1</p><p><strong>Benefit:</strong> When an adjacent partner has raised a shield, your reach attacks against foes they threaten gain +2, and they gain +1 AC</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1340,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Shield wall and the line"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

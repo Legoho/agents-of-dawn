@@ -1,0 +1,27 @@
+{
+ "_id": "fDnU7Tl5UoN2r9CH",
+ "_key": "!items!fDnU7Tl5UoN2r9CH",
+ "name": "Many-Tongued Counter",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Any caster</em></p><p><strong>Prerequisites:</strong> Any caster, Spellcraft 5 ranks</p><p><strong>Benefit:</strong> Countering a spell of another tradition takes −2 instead of −4</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 490,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Any caster"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

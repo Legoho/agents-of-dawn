@@ -1,0 +1,29 @@
+{
+ "_id": "k3diaHEfDCKOzEYI",
+ "_key": "!items!k3diaHEfDCKOzEYI",
+ "name": "Sack",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 sp</p><p><strong>Weight:</strong> 0.5 lb</p>"
+  },
+  "price": 0.1,
+  "weight": {
+   "value": 0.5
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 131,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "7KNjDssyZ55ri5bj",
+ "_key": "!items!7KNjDssyZ55ri5bj",
+ "name": "Harm",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Touch deals 10 / CL (max 150) [harm]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> Children</p>"
+  },
+  "level": 6
+ },
+ "folder": "AGG1X9NhtsLOyY5M",
+ "sort": 92,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "children",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

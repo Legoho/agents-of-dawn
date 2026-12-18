@@ -1,0 +1,32 @@
+{
+ "_id": "VmHvb5H0GFRxdsd2",
+ "_key": "!items!VmHvb5H0GFRxdsd2",
+ "name": "Rune-fired rifle (technomagical)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>2,000 gp; 1d12; ×4; range 100 ft; 9 lb. A carved spark-rune replaces flint: fires in rain, no misfires; a Bug turns a shot into a dud. Usable in a Tier 1 region: the spark-rune bridges the missing tier. Tech: Tier 2 (Rune-engines, gunpowder) · Engineering DC 20 + a Rune Carver's bridge (1,000 gp, CL 3) · powder</p><p><em>Built and sold normally where the local tier is at least the listed tier; elsewhere see the tier gate.</em></p>"
+  },
+  "price": 2000.0,
+  "weight": {
+   "value": 9.0
+  },
+  "subType": "exotic"
+ },
+ "folder": "GYSkNfBQuKb7jtz3",
+ "sort": 41,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made weapons",
+   "tech": "Tier 2 (Rune-engines, gunpowder) · Engineering DC 20 + a Rune Carver's bridge (1,000 gp, CL 3) · powder",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

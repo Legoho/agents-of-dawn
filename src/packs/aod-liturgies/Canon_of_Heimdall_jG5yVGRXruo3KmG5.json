@@ -1,0 +1,16 @@
+{
+ "_id": "jG5yVGRXruo3KmG5",
+ "_key": "!folders!jG5yVGRXruo3KmG5",
+ "name": "Canon of Heimdall",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 104,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

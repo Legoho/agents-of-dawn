@@ -1,0 +1,30 @@
+{
+ "_id": "dQqURoh5M2j9D4De",
+ "_key": "!items!dQqURoh5M2j9D4De",
+ "name": "Whale-bone sword",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 25 gp</p><p><strong>Damage:</strong> 1d8</p><p><strong>Crit:</strong> 19–20/×2</p><p><strong>Weight:</strong> 3 lb</p><p><strong>Type:</strong> S</p><p><strong>Traits:</strong> Doesn't rust; floats; brittle (hardness 6)</p>"
+  },
+  "subType": "exotic",
+  "price": 25.0,
+  "weight": {
+   "value": 3.0
+  }
+ },
+ "folder": "BuSsUBhE77LFfwM2",
+ "sort": 25,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Exotic weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "j2CMX2zTy2rROJoO",
+ "_key": "!items!j2CMX2zTy2rROJoO",
+ "name": "Náströnd's tide",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Hel (Queen of the Dishonoured Dead).</em></p><p><strong>Effect:</strong> The dead within a mile rise for one night as an army under the caster</p>"
+  },
+  "level": 9
+ },
+ "folder": "hbPlBOFbub0vb00a",
+ "sort": 189,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "hel",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

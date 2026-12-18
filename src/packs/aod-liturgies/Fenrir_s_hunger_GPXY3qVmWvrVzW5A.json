@@ -1,0 +1,28 @@
+{
+ "_id": "GPXY3qVmWvrVzW5A",
+ "_key": "!items!GPXY3qVmWvrVzW5A",
+ "name": "Fenrir's hunger",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Fenrir (the Bound Wolf).</em></p><p><strong>Effect:</strong> A city's food spoils and every creature in it starves</p>"
+  },
+  "level": 8
+ },
+ "folder": "FLoXK8Jo2P79YBB9",
+ "sort": 179,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "fenrir",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "VjjBhshVabyjW7cg",
+ "_key": "!items!VjjBhshVabyjW7cg",
+ "name": "The good year",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Sif (the Golden-Haired).</em></p><p><strong>Effect:</strong> Harvests double across 10 miles, and famine cannot touch the region for a year</p>"
+  },
+  "level": 8
+ },
+ "folder": "MLGNFX1ZwYMQuxdL",
+ "sort": 157,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "sif",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

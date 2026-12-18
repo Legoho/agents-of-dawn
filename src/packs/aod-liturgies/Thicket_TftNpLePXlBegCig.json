@@ -1,0 +1,29 @@
+{
+ "_id": "TftNpLePXlBegCig",
+ "_key": "!items!TftNpLePXlBegCig",
+ "name": "Thicket",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Plants in a 100-ft radius become overgrown and impassable [plant growth]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 3
+ },
+ "folder": "iG0B9rJo8uAVtY5s",
+ "sort": 55,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

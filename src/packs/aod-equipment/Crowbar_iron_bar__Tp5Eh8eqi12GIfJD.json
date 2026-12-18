@@ -1,0 +1,29 @@
+{
+ "_id": "Tp5Eh8eqi12GIfJD",
+ "_key": "!items!Tp5Eh8eqi12GIfJD",
+ "name": "Crowbar (iron bar)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp</p><p><strong>Weight:</strong> 5 lb</p><p><strong>Notes:</strong> +2 Strength to force</p>"
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 5.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 118,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

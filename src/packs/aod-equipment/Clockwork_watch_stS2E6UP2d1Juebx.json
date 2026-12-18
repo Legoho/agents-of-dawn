@@ -1,0 +1,31 @@
+{
+ "_id": "stS2E6UP2d1Juebx",
+ "_key": "!items!stS2E6UP2d1Juebx",
+ "name": "Clockwork watch",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>200 gp. Tells the hour; +1 Tactics to coordinate a timed action. Tech: Tier 1 (Forge-dawn, clockwork) · Engineering DC 20 · spring, wound daily</p>"
+  },
+  "price": 200.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 141,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 1 (Forge-dawn, clockwork) · Engineering DC 20 · spring, wound daily",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

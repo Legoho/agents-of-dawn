@@ -1,0 +1,32 @@
+{
+ "_id": "uK1dtfYtgEZ3Qi1c",
+ "_key": "!items!uK1dtfYtgEZ3Qi1c",
+ "name": "Black-powder bomb",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>50 gp; 3d6 bludgeoning and fire, 10-ft burst; Reflex DC 15 half. Splitting against shields and doors. Tech: Tier 2 (Rune-engines, gunpowder) · Science DC 20 · powder</p><p><em>Built and sold normally where the local tier is at least the listed tier; elsewhere see the tier gate.</em></p>"
+  },
+  "price": 50.0,
+  "weight": {
+   "value": 0
+  },
+  "subType": "exotic"
+ },
+ "folder": "GYSkNfBQuKb7jtz3",
+ "sort": 39,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made weapons",
+   "tech": "Tier 2 (Rune-engines, gunpowder) · Science DC 20 · powder",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

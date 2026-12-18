@@ -1,0 +1,31 @@
+{
+ "_id": "qwZS4M8J0d8qMSvB",
+ "_key": "!items!qwZS4M8J0d8qMSvB",
+ "name": "Rudder-hung cog with compass binnacle",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>6,000 gp. Crew 12; 40 tons; 6 mph sail; +2 Seafaring in open sea. Tech: Tier 1 (Forge-dawn) · Craft (shipwright) DC 22 with Engineering 1+ rank · wind</p>"
+  },
+  "price": 6000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 308,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats",
+   "tech": "Tier 1 (Forge-dawn) · Craft (shipwright) DC 22 with Engineering 1+ rank · wind",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

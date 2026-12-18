@@ -1,0 +1,31 @@
+{
+ "_id": "ChgfOs2qkYgCrVoh",
+ "_key": "!items!ChgfOs2qkYgCrVoh",
+ "name": "Paperback book",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>5–500 gp, by subject. A textbook gives +2 on blueprint checks in its field; a novel is just a treasure. Copy: Tier 2 (printing press)</p>"
+  },
+  "price": 500.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ojBd6gQfdrmq6pAs",
+ "sort": 321,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Pocket relics",
+   "tech": null,
+   "copy": "Tier 2 (printing press)"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

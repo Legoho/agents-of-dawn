@@ -1,0 +1,28 @@
+{
+ "_id": "9gEpFsIECl5RR5On",
+ "_key": "!items!9gEpFsIECl5RR5On",
+ "name": "Long road",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Sleipnir (the Eight-Legged).</em></p><p><strong>Effect:</strong> A group of up to 8 travels three times as fast for a day</p>"
+  },
+  "level": 3
+ },
+ "folder": "gxfVzdg2gGIjZuj0",
+ "sort": 192,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "sleipnir",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

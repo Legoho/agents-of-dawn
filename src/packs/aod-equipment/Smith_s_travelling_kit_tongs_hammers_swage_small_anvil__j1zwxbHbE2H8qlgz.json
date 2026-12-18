@@ -1,0 +1,29 @@
+{
+ "_id": "j1zwxbHbE2H8qlgz",
+ "_key": "!items!j1zwxbHbE2H8qlgz",
+ "name": "Smith's travelling kit (tongs, hammers, swage, small anvil)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 30 gp</p><p><strong>Weight:</strong> 40 lb</p><p><strong>Notes:</strong> Proper kit for Craft (smithing) repairs in the field</p>"
+  },
+  "price": 30.0,
+  "weight": {
+   "value": 40.0
+  }
+ },
+ "folder": "ofdCsJnXwjxomwo2",
+ "sort": 155,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Craft and trade tools"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "3XCmIKTFEyTyTE1G",
+ "_key": "!items!3XCmIKTFEyTyTE1G",
+ "name": "Memory-hall",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Bragi (the Gods' Skald).</em></p><p><strong>Effect:</strong> Listeners see an event the caster witnessed as a vision, exactly as it happened</p>"
+  },
+  "level": 4
+ },
+ "folder": "JlQ080ccG9vHAWXI",
+ "sort": 166,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "bragi",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "zruopEz0a9RdJxkz",
+ "_key": "!items!zruopEz0a9RdJxkz",
+ "name": "Antibiotics (one course)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>500 gp. Cures a festering Wound or bacterial disease outright. Copy: Tier 3 (penicillin)</p>"
+  },
+  "price": 500.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "mqY61dGp3cTZhdrA",
+ "sort": 338,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Medical relics",
+   "tech": null,
+   "copy": "Tier 3 (penicillin)"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

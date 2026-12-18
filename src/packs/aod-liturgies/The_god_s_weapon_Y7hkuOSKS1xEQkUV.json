@@ -1,0 +1,29 @@
+{
+ "_id": "Y7hkuOSKS1xEQkUV",
+ "_key": "!items!Y7hkuOSKS1xEQkUV",
+ "name": "The god's weapon",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> A floating copy of the patron's weapon attacks for 1 round / level [spiritual weapon]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> Council, Children</p>"
+  },
+  "level": 2
+ },
+ "folder": "IL98nTKCnhekPSBl",
+ "sort": 39,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "council, children",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

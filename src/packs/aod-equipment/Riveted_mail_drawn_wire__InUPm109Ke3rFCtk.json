@@ -1,0 +1,31 @@
+{
+ "_id": "InUPm109Ke3rFCtk",
+ "_key": "!items!InUPm109Ke3rFCtk",
+ "name": "Riveted mail (drawn wire)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>180 gp; Medium; +5 AC; Max Dex +4; ACP −2; DR 1; 25 ft; 22 lb. Machine-drawn wire, lighter for the same cover. Tech: Tier 1 (Forge-dawn, crucible steel) · Engineering DC 15 · water wheel at the wire-mill</p>"
+  },
+  "price": 180.0,
+  "weight": {
+   "value": 22.0
+  }
+ },
+ "folder": "sOr8YFjHwSbXZB96",
+ "sort": 70,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made armour",
+   "tech": "Tier 1 (Forge-dawn, crucible steel) · Engineering DC 15 · water wheel at the wire-mill",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "lM5cvB3SqoBNZdF2",
+ "_key": "!items!lM5cvB3SqoBNZdF2",
+ "name": "Extra Fury Power",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Class support</em></p><p><strong>Prerequisites:</strong> Fury powers</p><p><strong>Benefit:</strong> Gain one fury power you qualify for</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 510,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Class support"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "_id": "pyaX0iJcfEnHWmYN",
+ "_key": "!folders!pyaX0iJcfEnHWmYN",
+ "name": "Adventuring gear — Dawn-made gear",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 136,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

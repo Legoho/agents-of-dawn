@@ -1,0 +1,29 @@
+{
+ "_id": "ZwLJA4OJ8DTGgfkE",
+ "_key": "!items!ZwLJA4OJ8DTGgfkE",
+ "name": "Rune-knife set (three gouges, a scribe, a hone)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 gp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> Needed to carve; without it, improvised (−2 Inscription)</p>"
+  },
+  "price": 5.0,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "qLg3nELMCuC0xVG4",
+ "sort": 169,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Rune magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

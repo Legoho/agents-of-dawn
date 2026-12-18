@@ -1,0 +1,28 @@
+{
+ "_id": "Z9lkywcZm4FPMIxb",
+ "_key": "!items!Z9lkywcZm4FPMIxb",
+ "name": "Cold hand",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Hel (Queen of the Dishonoured Dead).</em></p><p><strong>Effect:</strong> Touch for 3d6 cold; the target is fatigued (Fort negates fatigue)</p>"
+  },
+  "level": 2
+ },
+ "folder": "hbPlBOFbub0vb00a",
+ "sort": 186,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "hel",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

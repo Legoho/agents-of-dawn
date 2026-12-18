@@ -1,0 +1,28 @@
+{
+ "_id": "NjYj5IGv9N3p2Yih",
+ "_key": "!items!NjYj5IGv9N3p2Yih",
+ "name": "Iðunn's orchard",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Idunn (Keeper of the Apples).</em></p><p><strong>Effect:</strong> For one day, allies in 100 ft heal fully at the end of each of their turns and cannot die from damage</p>"
+  },
+  "level": 9
+ },
+ "folder": "MdtXOCV8LO4RDZBU",
+ "sort": 163,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "idunn",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

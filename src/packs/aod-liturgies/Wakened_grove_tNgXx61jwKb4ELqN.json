@@ -1,0 +1,29 @@
+{
+ "_id": "tNgXx61jwKb4ELqN",
+ "_key": "!items!tNgXx61jwKb4ELqN",
+ "name": "Wakened grove",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Up to one tree / 3 CL fight for the caster for 1 round / level [animate plants]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 7
+ },
+ "folder": "Et2VX0Ro1g8Du3O2",
+ "sort": 106,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

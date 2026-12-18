@@ -1,0 +1,16 @@
+{
+ "_id": "FLoXK8Jo2P79YBB9",
+ "_key": "!folders!FLoXK8Jo2P79YBB9",
+ "name": "Canon of Fenrir",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 109,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

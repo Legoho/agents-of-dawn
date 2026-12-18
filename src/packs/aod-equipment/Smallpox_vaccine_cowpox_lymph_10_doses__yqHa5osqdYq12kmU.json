@@ -1,0 +1,31 @@
+{
+ "_id": "yqHa5osqdYq12kmU",
+ "_key": "!items!yqHa5osqdYq12kmU",
+ "name": "Smallpox vaccine (cowpox lymph, 10 doses)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>20 gp. Immunity to the pox; a breakthrough that changes whole jarldoms. Tech: Tier 2 (Rune-engines) · Medicine DC 20 · none</p>"
+  },
+  "price": 20.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "njiwSlA35fj6AuUf",
+ "sort": 224,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made medicine and chemistry",
+   "tech": "Tier 2 (Rune-engines) · Medicine DC 20 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

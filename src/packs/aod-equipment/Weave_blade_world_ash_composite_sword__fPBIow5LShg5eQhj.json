@@ -1,0 +1,32 @@
+{
+ "_id": "fPBIow5LShg5eQhj",
+ "_key": "!items!fPBIow5LShg5eQhj",
+ "name": "Weave-blade (world-ash composite sword)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>8,000 gp; 1d10; 19–20/×2; 2 lb. Grown in Yggdrasil's network; counts as a rune item for Runelore and can hold one rune program. Tech: Tier 4 (Weave of Yggdrasil, Weave link) · Computers DC 30 with Runelore or Rites · the Weave</p><p><em>Built and sold normally where the local tier is at least the listed tier; elsewhere see the tier gate.</em></p>"
+  },
+  "price": 8000.0,
+  "weight": {
+   "value": 2.0
+  },
+  "subType": "exotic"
+ },
+ "folder": "GYSkNfBQuKb7jtz3",
+ "sort": 45,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made weapons",
+   "tech": "Tier 4 (Weave of Yggdrasil, Weave link) · Computers DC 30 with Runelore or Rites · the Weave",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "OvRQOZozZ5Fiektq",
+ "_key": "!items!OvRQOZozZ5Fiektq",
+ "name": "Bedroll of fleece",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 sp</p><p><strong>Weight:</strong> 5 lb</p>"
+  },
+  "price": 0.1,
+  "weight": {
+   "value": 5.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 91,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

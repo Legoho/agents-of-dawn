@@ -1,0 +1,31 @@
+{
+ "_id": "w1tZGy0oO47nGTQi",
+ "_key": "!items!w1tZGy0oO47nGTQi",
+ "name": "Field telephone and wire spool (1 mile)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>600 gp; 25 lb. Tech: Tier 3 (Lightning-age, rune-circuit wiring) · Electronics DC 20 · battery or rune-cell</p>"
+  },
+  "price": 600.0,
+  "weight": {
+   "value": 25.0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 151,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 3 (Lightning-age, rune-circuit wiring) · Electronics DC 20 · battery or rune-cell",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

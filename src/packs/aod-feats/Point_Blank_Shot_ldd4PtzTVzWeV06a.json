@@ -1,0 +1,27 @@
+{
+ "_id": "ldd4PtzTVzWeV06a",
+ "_key": "!items!ldd4PtzTVzWeV06a",
+ "name": "Point-Blank Shot",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Ranged and thrown</em></p><p><strong>Benefit:</strong> +1 on ranged attacks and damage within 30 ft</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 920,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Ranged and thrown"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

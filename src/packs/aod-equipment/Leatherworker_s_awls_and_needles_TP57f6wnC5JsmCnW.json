@@ -1,0 +1,29 @@
+{
+ "_id": "TP57f6wnC5JsmCnW",
+ "_key": "!items!TP57f6wnC5JsmCnW",
+ "name": "Leatherworker's awls and needles",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 3 gp</p><p><strong>Weight:</strong> 2 lb</p><p><strong>Notes:</strong> Proper kit for Craft (leatherwork)</p>"
+  },
+  "price": 3.0,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "ofdCsJnXwjxomwo2",
+ "sort": 162,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Craft and trade tools"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

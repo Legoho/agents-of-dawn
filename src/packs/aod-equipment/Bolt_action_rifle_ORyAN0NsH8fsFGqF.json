@@ -1,0 +1,32 @@
+{
+ "_id": "ORyAN0NsH8fsFGqF",
+ "_key": "!items!ORyAN0NsH8fsFGqF",
+ "name": "Bolt-action rifle",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>3,000 gp; 2d8; ×3; range 150 ft; 9 lb; five-round clip. As the revolver. Tech: Tier 3 (Lightning-age) · Engineering DC 25 · cartridges</p><p><em>Built and sold normally where the local tier is at least the listed tier; elsewhere see the tier gate.</em></p>"
+  },
+  "price": 3000.0,
+  "weight": {
+   "value": 9.0
+  },
+  "subType": "exotic"
+ },
+ "folder": "GYSkNfBQuKb7jtz3",
+ "sort": 43,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made weapons",
+   "tech": "Tier 3 (Lightning-age) · Engineering DC 25 · cartridges",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

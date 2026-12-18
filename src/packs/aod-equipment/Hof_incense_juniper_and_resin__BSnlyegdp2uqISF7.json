@@ -1,0 +1,29 @@
+{
+ "_id": "BSnlyegdp2uqISF7",
+ "_key": "!items!BSnlyegdp2uqISF7",
+ "name": "Hof incense (juniper and resin)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 sp</p>"
+  },
+  "price": 0.1,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "x4CCfm9dLm4SJHOx",
+ "sort": 189,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Divine magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

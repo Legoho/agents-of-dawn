@@ -1,0 +1,32 @@
+{
+ "_id": "KVn49aQJKXr7qPFn",
+ "_key": "!items!KVn49aQJKXr7qPFn",
+ "name": "Crank-crossbow (heavy)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>250 gp; 1d10; 19–20/×2; range 120 ft; 10 lb; P. Reload as a move action with the crank. Tech: Tier 1 (Forge-dawn, clockwork) · Engineering DC 18 · muscle</p><p><em>Built and sold normally where the local tier is at least the listed tier; elsewhere see the tier gate.</em></p>"
+  },
+  "price": 250.0,
+  "weight": {
+   "value": 10.0
+  },
+  "subType": "exotic"
+ },
+ "folder": "GYSkNfBQuKb7jtz3",
+ "sort": 31,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made weapons",
+   "tech": "Tier 1 (Forge-dawn, clockwork) · Engineering DC 18 · muscle",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

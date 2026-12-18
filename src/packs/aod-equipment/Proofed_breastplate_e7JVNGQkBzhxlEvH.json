@@ -1,0 +1,31 @@
+{
+ "_id": "e7JVNGQkBzhxlEvH",
+ "_key": "!items!e7JVNGQkBzhxlEvH",
+ "name": "Proofed breastplate",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>900 gp; Medium; +6 AC; Max Dex +2; ACP −4; DR 2, or DR 5 against firearms; 25 ft; 30 lb. Each one is test-fired before sale. Tech: Tier 2 (Rune-engines, steam forge-hammer) · Engineering DC 20 · steam</p>"
+  },
+  "price": 900.0,
+  "weight": {
+   "value": 30.0
+  }
+ },
+ "folder": "sOr8YFjHwSbXZB96",
+ "sort": 73,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made armour",
+   "tech": "Tier 2 (Rune-engines, steam forge-hammer) · Engineering DC 20 · steam",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

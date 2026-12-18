@@ -1,0 +1,29 @@
+{
+ "_id": "AQ0wMSxMHeTtvG65",
+ "_key": "!items!AQ0wMSxMHeTtvG65",
+ "name": "Birch-tar salve",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 3 sp</p><p><strong>Notes:</strong> Heals 1 hp extra per night of rest; seals a burn</p>"
+  },
+  "price": 0.3,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "BIN7MmF4P8EZ6Vw6",
+ "sort": 206,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age remedies and substances"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

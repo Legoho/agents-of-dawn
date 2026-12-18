@@ -1,0 +1,26 @@
+{
+ "_id": "iRGDm7y6yq5djk7s",
+ "_key": "!items!iRGDm7y6yq5djk7s",
+ "name": "Huldufólk",
+ "type": "race",
+ "img": "icons/environment/people/group.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>7 race points, Small.</em></p><p>Huldufólk are the hidden folk who live inside rocks and hills and are seen only when they choose to be. They come from Icelandic folklore rather than the Eddas. In most of those tales they are human-sized; here they are Small, so the game has a second Small race.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Fey; low-light vision included</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Small / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Dex, +2 Cha, –2 Con</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Huldumál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Stealth</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Stonecunning</td>\n<td>+2 Perception vs stonework; automatic check within 10 ft.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Unseen <em>(gift)</em></td>\n<td>1/day: become invisible for 1 round per level (tier 2)</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>7</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Namespeaker. Alternate reward: +1/2 on Bluff checks per level.</p>"
+  },
+  "size": "sm"
+ },
+ "folder": null,
+ "sort": 14000,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "rp": 7
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

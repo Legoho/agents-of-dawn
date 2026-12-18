@@ -1,0 +1,28 @@
+{
+ "_id": "3V9FQPaVW2t7setW",
+ "_key": "!items!3V9FQPaVW2t7setW",
+ "name": "Mistletoe-sight",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Balder (the Shining).</em></p><p><strong>Effect:</strong> Know whether one food, drink or plant is poisoned</p>"
+  },
+  "level": 0
+ },
+ "folder": "Ja3Ms90CHtVBrNdK",
+ "sort": 169,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "balder",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

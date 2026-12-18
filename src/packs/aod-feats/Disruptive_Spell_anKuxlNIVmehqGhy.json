@@ -1,0 +1,27 @@
+{
+ "_id": "anKuxlNIVmehqGhy",
+ "_key": "!items!anKuxlNIVmehqGhy",
+ "name": "Disruptive Spell",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Metamagic feat</em></p><p><strong>Increase:</strong> +1</p><p><strong>Effect:</strong> Creatures harmed by the spell take −4 on Concentration, Inscription and Petition checks for 1 round</p><p><strong>Tradition:</strong> All</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "y5KaBvKbskHhDFXH",
+ "sort": 1190,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "metamagic",
+   "group": ""
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

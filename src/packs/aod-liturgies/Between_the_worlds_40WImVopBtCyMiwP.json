@@ -1,0 +1,28 @@
+{
+ "_id": "40WImVopBtCyMiwP",
+ "_key": "!items!40WImVopBtCyMiwP",
+ "name": "Between the worlds",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Sleipnir (the Eight-Legged).</em></p><p><strong>Effect:</strong> Carry up to 8 creatures through the roots to any of the Nine Worlds; never to Earth</p>"
+  },
+  "level": 9
+ },
+ "folder": "gxfVzdg2gGIjZuj0",
+ "sort": 194,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "sleipnir",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

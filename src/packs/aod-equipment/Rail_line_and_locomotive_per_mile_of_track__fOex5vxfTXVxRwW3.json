@@ -1,0 +1,31 @@
+{
+ "_id": "fOex5vxfTXVxRwW3",
+ "_key": "!items!fOex5vxfTXVxRwW3",
+ "name": "Rail line and locomotive (per mile of track)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>20,000 gp per mile; 5,000 gp locomotive. 60 ft; carries 50 tons. Tech: Tier 2 (Rune-engines, steam and machine tools) · Engineering DC 25 · steam</p>"
+  },
+  "price": 20000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "p4lRmlZtz95BtL65",
+ "sort": 296,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Land vehicles",
+   "tech": "Tier 2 (Rune-engines, steam and machine tools) · Engineering DC 25 · steam",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

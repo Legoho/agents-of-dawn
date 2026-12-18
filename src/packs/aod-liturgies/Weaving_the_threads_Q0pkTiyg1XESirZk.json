@@ -1,0 +1,28 @@
+{
+ "_id": "Q0pkTiyg1XESirZk",
+ "_key": "!items!Q0pkTiyg1XESirZk",
+ "name": "Weaving the threads",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Frigg (the Silent Seer).</em></p><p><strong>Effect:</strong> Undo one event of the last round: one roll is made again, and the second result stands</p>"
+  },
+  "level": 8
+ },
+ "folder": "QBVrDj6op5dnwcdg",
+ "sort": 142,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "frigg",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

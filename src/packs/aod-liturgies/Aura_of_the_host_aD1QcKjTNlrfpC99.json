@@ -1,0 +1,29 @@
+{
+ "_id": "aD1QcKjTNlrfpC99",
+ "_key": "!items!aD1QcKjTNlrfpC99",
+ "name": "Aura of the host",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Allies in 20 ft gain +4 AC and saves and spell resistance 25 against the enemy priesthood [holy aura / unholy aura]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> Council, Children</p>"
+  },
+  "level": 8
+ },
+ "folder": "iCtmItSs7TxBAG9I",
+ "sort": 109,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "council, children",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

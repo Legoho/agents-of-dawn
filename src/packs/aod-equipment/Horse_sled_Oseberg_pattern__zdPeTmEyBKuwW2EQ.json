@@ -1,0 +1,29 @@
+{
+ "_id": "zdPeTmEyBKuwW2EQ",
+ "_key": "!items!zdPeTmEyBKuwW2EQ",
+ "name": "Horse sled (Oseberg pattern)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 40 gp</p><p><strong>Speed:</strong> 40 ft on snow</p><p><strong>Notes:</strong> 800 lb load; carved and status-bearing</p>"
+  },
+  "price": 40.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "p4lRmlZtz95BtL65",
+ "sort": 290,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Land vehicles"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

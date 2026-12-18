@@ -1,0 +1,28 @@
+{
+ "_id": "k1HuUZUkEKoMapQS",
+ "_key": "!items!k1HuUZUkEKoMapQS",
+ "name": "Last breath",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Hel (Queen of the Dishonoured Dead).</em></p><p><strong>Effect:</strong> Learn how a corpse died</p>"
+  },
+  "level": 0
+ },
+ "folder": "hbPlBOFbub0vb00a",
+ "sort": 185,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "hel",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

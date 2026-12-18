@@ -1,0 +1,27 @@
+{
+ "_id": "a9VOvugZBDwQ1SHT",
+ "_key": "!items!a9VOvugZBDwQ1SHT",
+ "name": "Field Medic",
+ "type": "feat",
+ "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Earthborn background</em></p><p>An ER nurse, paramedic or army medic who was on shift when they were taken. In Midgard they are the person who stops the bleeding after every fight, and the first to notice that Strain fever behaves like no infection they ever trained for.</p>\n<ul>\n<li><strong>Triage:</strong> once per fight, as a move action, stabilise a dying ally without a check. With the medical bag, a successful Medicine check also removes the shaken or sickened condition.</li>\n<li><strong>Hooks:</strong> a jarl's dying son is brought to them and the household Goði has already failed; a Namespeaker begs them to find a cure for Strain, which Medicine can't give.</li>\n</ul>"
+  },
+  "subType": "trait"
+ },
+ "folder": "IwOT0032qMa4Pns9",
+ "sort": 0,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "background": "field-medic",
+   "era": "earthborn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

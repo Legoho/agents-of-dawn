@@ -1,0 +1,29 @@
+{
+ "_id": "1Y9mw3njvwNEEF92",
+ "_key": "!items!1Y9mw3njvwNEEF92",
+ "name": "Bearing dial (wooden)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 10 gp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> +1 Seafaring to hold a course</p>"
+  },
+  "price": 10.0,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 134,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

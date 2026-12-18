@@ -1,0 +1,29 @@
+{
+ "_id": "zWfRj1Gcy292V0hk",
+ "_key": "!items!zWfRj1Gcy292V0hk",
+ "name": "Sure road",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Know the shortest physical way to one place, for 10 min / level [find the path]</p><p><strong>Lists:</strong> G W · S6</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 6
+ },
+ "folder": "AGG1X9NhtsLOyY5M",
+ "sort": 96,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · S6",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

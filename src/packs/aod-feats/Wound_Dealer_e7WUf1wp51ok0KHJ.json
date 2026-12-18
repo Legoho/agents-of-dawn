@@ -1,0 +1,27 @@
+{
+ "_id": "e7WUf1wp51ok0KHJ",
+ "_key": "!items!e7WUf1wp51ok0KHJ",
+ "name": "Wound-Dealer",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Glory, Wounds and Hated foe</em></p><p><strong>Prerequisites:</strong> BAB +6</p><p><strong>Benefit:</strong> When your critical hit gives a Wound, roll the d8 twice and choose</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 1130,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Glory, Wounds and Hated foe"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

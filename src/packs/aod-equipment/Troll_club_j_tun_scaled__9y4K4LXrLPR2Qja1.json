@@ -1,0 +1,30 @@
+{
+ "_id": "9y4K4LXrLPR2Qja1",
+ "_key": "!items!9y4K4LXrLPR2Qja1",
+ "name": "Troll-club (jötun-scaled)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 30 gp</p><p><strong>Damage:</strong> 2d8</p><p><strong>Crit:</strong> ×3</p><p><strong>Weight:</strong> 30 lb</p><p><strong>Type:</strong> B</p><p><strong>Traits:</strong> Large creatures or Str 18+ in two hands; Armour-breaker</p>"
+  },
+  "subType": "exotic",
+  "price": 30.0,
+  "weight": {
+   "value": 30.0
+  }
+ },
+ "folder": "BuSsUBhE77LFfwM2",
+ "sort": 26,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Exotic weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

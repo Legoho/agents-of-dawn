@@ -1,0 +1,31 @@
+{
+ "_id": "L8HcsLsgXTVS46gX",
+ "_key": "!items!L8HcsLsgXTVS46gX",
+ "name": "Coat of plates",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>400 gp; Heavy; +7 AC; Max Dex +2; ACP −5; DR 2; 20 ft; 40 lb. Tech: Tier 1 (Forge-dawn, crucible steel) · Engineering DC 18 · none</p>"
+  },
+  "price": 400.0,
+  "weight": {
+   "value": 40.0
+  }
+ },
+ "folder": "sOr8YFjHwSbXZB96",
+ "sort": 71,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made armour",
+   "tech": "Tier 1 (Forge-dawn, crucible steel) · Engineering DC 18 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

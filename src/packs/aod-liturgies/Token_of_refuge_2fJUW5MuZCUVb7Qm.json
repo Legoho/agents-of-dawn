@@ -1,0 +1,29 @@
+{
+ "_id": "2fJUW5MuZCUVb7Qm",
+ "_key": "!items!2fJUW5MuZCUVb7Qm",
+ "name": "Token of refuge",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> A token that carries whoever breaks it to the caster's side [refuge]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 7
+ },
+ "folder": "Et2VX0Ro1g8Du3O2",
+ "sort": 105,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

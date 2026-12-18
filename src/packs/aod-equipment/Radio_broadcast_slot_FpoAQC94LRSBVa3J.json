@@ -1,0 +1,29 @@
+{
+ "_id": "FpoAQC94LRSBVa3J",
+ "_key": "!items!FpoAQC94LRSBVa3J",
+ "name": "Radio broadcast slot",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 20 gp</p><p><strong>Notes:</strong> Tech: Tier 3 (Lightning-age, radio)</p>"
+  },
+  "price": 20.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 272,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

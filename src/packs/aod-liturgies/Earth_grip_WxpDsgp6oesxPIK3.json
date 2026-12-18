@@ -1,0 +1,28 @@
+{
+ "_id": "WxpDsgp6oesxPIK3",
+ "_key": "!items!WxpDsgp6oesxPIK3",
+ "name": "Earth-grip",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Sif (the Golden-Haired).</em></p><p><strong>Effect:</strong> Grain and roots hold all foes in a 40-ft area (Reflex negates, entangled)</p>"
+  },
+  "level": 4
+ },
+ "folder": "MLGNFX1ZwYMQuxdL",
+ "sort": 155,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "sif",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

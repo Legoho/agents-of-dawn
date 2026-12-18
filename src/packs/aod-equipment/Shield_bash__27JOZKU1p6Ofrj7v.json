@@ -1,0 +1,30 @@
+{
+ "_id": "27JOZKU1p6Ofrj7v",
+ "_key": "!items!27JOZKU1p6Ofrj7v",
+ "name": "Shield (bash)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> as shield</p><p><strong>Damage:</strong> 1d4</p><p><strong>Crit:</strong> ×2</p><p><strong>Type:</strong> B</p><p><strong>Traits:</strong> See Shields</p>"
+  },
+  "subType": "martial",
+  "price": 0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "VS3P3EqMZ06Il4f6",
+ "sort": 24,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Martial weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

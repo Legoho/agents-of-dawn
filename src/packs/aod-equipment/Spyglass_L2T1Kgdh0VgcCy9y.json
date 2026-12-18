@@ -1,0 +1,31 @@
+{
+ "_id": "L2T1Kgdh0VgcCy9y",
+ "_key": "!items!L2T1Kgdh0VgcCy9y",
+ "name": "Spyglass",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>100 gp; 1 lb. Halves Perception distance penalties. Tech: Tier 1 (Forge-dawn) · Engineering DC 15 · none</p>"
+  },
+  "price": 100.0,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 138,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 1 (Forge-dawn) · Engineering DC 15 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

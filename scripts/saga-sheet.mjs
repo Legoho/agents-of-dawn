@@ -33,8 +33,8 @@ export class SagaSheet extends HandlebarsApplicationMixin(ApplicationV2) {
     window: { title: "Saga sheet", icon: "fa-solid fa-book-skull", resizable: true },
     position: { width: 760, height: 820 },
     actions: {
-      tab: SagaSheet.#onTab,
-      run: SagaSheet.#onRun,
+      aodTab: SagaSheet.#onTab,
+      run: SagaSheet.#onRunSafe,
     },
   };
 
@@ -190,6 +190,15 @@ export class SagaSheet extends HandlebarsApplicationMixin(ApplicationV2) {
   static #onTab(event, target) {
     this.tab = target.dataset.tab;
     this.render();
+  }
+
+  /** Wraps every button so a failure shows up as a notification, not a dead click. */
+  static async #onRunSafe(event, target) {
+    try { return await SagaSheet.#onRun.call(this, event, target); }
+    catch (err) {
+      console.error(`${MODULE_ID} | Saga sheet action "${target?.dataset?.op}" failed`, err);
+      ui.notifications.error(`Agents of Dawn: "${target?.dataset?.op}" failed: ${err.message}`);
+    }
   }
 
   /** All buttons use data-action="run" data-op="…" plus optional data-* arguments. */

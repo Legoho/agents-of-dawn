@@ -1,0 +1,27 @@
+{
+ "_id": "pKj1IVQ4bParyd4r",
+ "_key": "!items!pKj1IVQ4bParyd4r",
+ "name": "Shield-Bite",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Shields</em></p><p><strong>Prerequisites:</strong> Iron Rim, BAB +4</p><p><strong>Benefit:</strong> When you shield block a melee attack and the shield takes no damage, the attacker's weapon sticks in the linden: they must spend a move action to free it or let it go</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 650,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Shields"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

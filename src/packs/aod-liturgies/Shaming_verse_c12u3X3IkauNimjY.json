@@ -1,0 +1,28 @@
+{
+ "_id": "c12u3X3IkauNimjY",
+ "_key": "!items!c12u3X3IkauNimjY",
+ "name": "Shaming verse",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Bragi (the Gods' Skald).</em></p><p><strong>Effect:</strong> One foe loses all Glory and is staggered 1 round / level (Will half)</p>"
+  },
+  "level": 6
+ },
+ "folder": "JlQ080ccG9vHAWXI",
+ "sort": 167,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "bragi",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

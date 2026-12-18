@@ -1,0 +1,16 @@
+{
+ "_id": "g0PJpfzYsQNjrBAw",
+ "_key": "!folders!g0PJpfzYsQNjrBAw",
+ "name": "Teamwork",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 131,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

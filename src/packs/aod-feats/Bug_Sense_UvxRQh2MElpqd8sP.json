@@ -1,0 +1,27 @@
+{
+ "_id": "UvxRQh2MElpqd8sP",
+ "_key": "!items!UvxRQh2MElpqd8sP",
+ "name": "Bug-Sense",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Runic</em></p><p><strong>Prerequisites:</strong> Runic caster</p><p><strong>Benefit:</strong> When you fail an Inscription check by 1–4, you know which Bug the stave holds and may break it harmlessly as a free action</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 280,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Runic"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

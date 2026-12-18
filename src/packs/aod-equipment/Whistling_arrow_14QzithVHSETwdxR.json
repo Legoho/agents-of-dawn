@@ -1,0 +1,29 @@
+{
+ "_id": "14QzithVHSETwdxR",
+ "_key": "!items!14QzithVHSETwdxR",
+ "name": "Whistling arrow",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 sp</p><p><strong>Notes:</strong> Signals up to a mile</p>"
+  },
+  "price": 0.5,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "vLugInkU5rgIcZLw",
+ "sort": 49,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ammunition"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

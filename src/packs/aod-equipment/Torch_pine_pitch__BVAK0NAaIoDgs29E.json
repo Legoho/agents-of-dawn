@@ -1,0 +1,29 @@
+{
+ "_id": "BVAK0NAaIoDgs29E",
+ "_key": "!items!BVAK0NAaIoDgs29E",
+ "name": "Torch (pine-pitch)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 cp</p><p><strong>Weight:</strong> 1 lb</p>"
+  },
+  "price": 0.01,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 99,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

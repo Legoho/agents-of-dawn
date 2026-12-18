@@ -1,0 +1,41 @@
+{
+ "_id": "gCLKBKAHs1xnrBhh",
+ "_key": "!items!gCLKBKAHs1xnrBhh",
+ "name": "Skald",
+ "type": "class",
+ "img": "icons/sundries/books/book-embossed-blue.webp",
+ "system": {
+  "description": {
+   "value": "<p>The Skald is the warband's poet: it chants allies into battle-fury, mocks enemies with níð-verses, and turns a fight into a saga. It is the one class that hands out Glory mid-battle and the only one whose sagas let Glory outlast the session. Like the PF1e skald it mixes inspiration, rage-sharing and tier 6 magic.</p>\n<p><strong>Hit die</strong> d8. <strong>Skills</strong> 4 + Int per level (Acrobatics, Bluff, Diplomacy, Intimidate, Knowledge (all), Linguistics, Perception, Perform, Sense Motive, Swim). <strong>Proficiency</strong> simple weapons, seax and spear, light armour, shields. <strong>Casting</strong> divine (Cha) if ordained, Name magic (Wis) if unordained; partial caster (tier 6). The Skald is a pure Cha/Wis class; the Wis-and-steel role belongs to the Seiðr-seer.</p>\n<table>\n<thead>\n<tr>\n<th>Level</th>\n<th>BAB</th>\n<th>Fort</th>\n<th>Ref</th>\n<th>Will</th>\n<th>Features</th>\n<th>Slots, tier 0 / 1 / 2 …</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>+0</td>\n<td>+2</td>\n<td>+0</td>\n<td>+2</td>\n<td>Song-tradition, saga-song, battle-chant, saga-keeper, lore</td>\n<td>3 / 1</td>\n</tr>\n<tr>\n<td>2</td>\n<td>+1</td>\n<td>+3</td>\n<td>+0</td>\n<td>+3</td>\n<td>Well-versed</td>\n<td>4 / 2</td>\n</tr>\n<tr>\n<td>3</td>\n<td>+2</td>\n<td>+3</td>\n<td>+1</td>\n<td>+3</td>\n<td>Fury verse</td>\n<td>4 / 3</td>\n</tr>\n<tr>\n<td>4</td>\n<td>+3</td>\n<td>+4</td>\n<td>+1</td>\n<td>+4</td>\n<td>Song of the march</td>\n<td>5 / 3 / 1</td>\n</tr>\n<tr>\n<td>5</td>\n<td>+3</td>\n<td>+4</td>\n<td>+1</td>\n<td>+4</td>\n<td>Glory-giver</td>\n<td>5 / 4 / 2</td>\n</tr>\n<tr>\n<td>6</td>\n<td>+4</td>\n<td>+5</td>\n<td>+2</td>\n<td>+5</td>\n<td>Fury verse, shield-song</td>\n<td>5 / 4 / 3</td>\n</tr>\n<tr>\n<td>7</td>\n<td>+5</td>\n<td>+5</td>\n<td>+2</td>\n<td>+5</td>\n<td>Saga-song as a move action, saga-tokens</td>\n<td>5 / 4 / 3 / 1</td>\n</tr>\n<tr>\n<td>8</td>\n<td>+6/+1</td>\n<td>+6</td>\n<td>+2</td>\n<td>+6</td>\n<td>Battle-chant +2, kenning</td>\n<td>5 / 4 / 4 / 2</td>\n</tr>\n<tr>\n<td>9</td>\n<td>+6/+1</td>\n<td>+6</td>\n<td>+3</td>\n<td>+6</td>\n<td>Fury verse, níð</td>\n<td>5 / 5 / 4 / 3</td>\n</tr>\n<tr>\n<td>10</td>\n<td>+7/+2</td>\n<td>+7</td>\n<td>+3</td>\n<td>+7</td>\n<td>Valkyrie's verse</td>\n<td>5 / 5 / 4 / 3 / 1</td>\n</tr>\n<tr>\n<td>11</td>\n<td>+8/+3</td>\n<td>+7</td>\n<td>+3</td>\n<td>+7</td>\n<td>Saga-keeper +2</td>\n<td>5 / 5 / 4 / 4 / 2</td>\n</tr>\n<tr>\n<td>12</td>\n<td>+9/+4</td>\n<td>+8</td>\n<td>+4</td>\n<td>+8</td>\n<td>Fury verse</td>\n<td>5 / 5 / 5 / 4 / 3</td>\n</tr>\n<tr>\n<td>13</td>\n<td>+9/+4</td>\n<td>+8</td>\n<td>+4</td>\n<td>+8</td>\n<td>Saga-song as a swift action</td>\n<td>5 / 5 / 5 / 4 / 3 / 1</td>\n</tr>\n<tr>\n<td>14</td>\n<td>+10/+5</td>\n<td>+9</td>\n<td>+4</td>\n<td>+9</td>\n<td>Dirge of the End</td>\n<td>5 / 5 / 5 / 4 / 4 / 2</td>\n</tr>\n<tr>\n<td>15</td>\n<td>+11/+6/+1</td>\n<td>+9</td>\n<td>+5</td>\n<td>+9</td>\n<td>Fury verse</td>\n<td>5 / 5 / 5 / 5 / 4 / 3</td>\n</tr>\n<tr>\n<td>16</td>\n<td>+12/+7/+2</td>\n<td>+10</td>\n<td>+5</td>\n<td>+10</td>\n<td>Battle-chant +3</td>\n<td>5 / 5 / 5 / 5 / 4 / 3 / 1</td>\n</tr>\n<tr>\n<td>17</td>\n<td>+12/+7/+2</td>\n<td>+10</td>\n<td>+5</td>\n<td>+10</td>\n<td>Greater níð</td>\n<td>5 / 5 / 5 / 5 / 4 / 4 / 2</td>\n</tr>\n<tr>\n<td>18</td>\n<td>+13/+8/+3</td>\n<td>+11</td>\n<td>+6</td>\n<td>+11</td>\n<td>Fury verse</td>\n<td>5 / 5 / 5 / 5 / 5 / 4 / 3</td>\n</tr>\n<tr>\n<td>19</td>\n<td>+14/+9/+4</td>\n<td>+11</td>\n<td>+6</td>\n<td>+11</td>\n<td>—</td>\n<td>5 / 5 / 5 / 5 / 5 / 5 / 4</td>\n</tr>\n<tr>\n<td>20</td>\n<td>+15/+10/+5</td>\n<td>+12</td>\n<td>+6</td>\n<td>+12</td>\n<td>Undying saga</td>\n<td>5 / 5 / 5 / 5 / 5 / 5 / 5</td>\n</tr>\n</tbody>\n</table>\n<h3>Class features</h3>\n<p><strong>Song-tradition (1st).</strong> Whether you are ordained decides your magic. Your songs always use Charisma.</p>\n<ul>\n<li><em>Hymn (ordained, divine magic, Charisma).</em> You are ordained by a priesthood, usually as a skald of Bragi, with all its enmities. You receive Boons and liturgies from your god's canon and may petition at −2.</li>\n<li><em>Galdr (unordained, Name magic, Wisdom).</em> You owe no priesthood anything. You cast spontaneous Forms as a Namespeaker, with Strain and Surges, starting with Wind and Mind and gaining a third Name at 9th. You know 2 Forms of each tier when you gain it, +1 every even level.</li>\n</ul>\n<p><strong>Saga-song (1st).</strong> You can sing for 4 + Cha mod rounds per day, +2 per level after 1st. Starting a song is a standard action (a move action from 7th, a swift action from 13th); keeping it going is free. Allies within 60 ft who hear it benefit. Save DCs are 10 + 1/2 level + Cha mod. Songs:</p>\n<table>\n<thead>\n<tr>\n<th>Song</th>\n<th>Level</th>\n<th>Effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Battle-chant</td>\n<td>1</td>\n<td>Allies gain +1 attack, damage and Will saves (+2 at 8th, +3 at 16th). From 3rd, allies under the chant also count as having one teamwork feat you have (two at 9th, three at 15th); changing the choice is a move action</td>\n</tr>\n<tr>\n<td>Song of the march</td>\n<td>4</td>\n<td>Out of combat, 1 round per hour: the warband marches 50% farther and is not fatigued by it</td>\n</tr>\n<tr>\n<td>Glory-giver</td>\n<td>5</td>\n<td>Spend 3 rounds of song: one ally gains 1 Glory (once per ally per fight)</td>\n</tr>\n<tr>\n<td>Shield-song</td>\n<td>6</td>\n<td>Allies in a shield wall gain +1 more AC and can lock shields as a free action</td>\n</tr>\n<tr>\n<td>Níð</td>\n<td>9</td>\n<td>One foe makes a Will save or is shaken while you sing and loses 1 Glory; frightened instead from 17th</td>\n</tr>\n<tr>\n<td>Valkyrie's verse</td>\n<td>10</td>\n<td>Allies under battle-chant can Stand fast once per fight with no Glory</td>\n</tr>\n<tr>\n<td>Dirge of the End</td>\n<td>14</td>\n<td>Foes within 30 ft take −2 on attacks and saves</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Saga-keeper (1st).</strong> After a battle, you may compose its saga during downtime, as in the combat doc: each hero you name keeps +1 Glory into the next session (+2 from 11th). Only a Skald can do this.</p>\n<p><strong>Lore (1st).</strong> Add 1/2 level to all Knowledge checks, and you can try them untrained.</p>\n<p><strong>Well-versed (2nd).</strong> +4 on saves against sound- and language-based effects, including níð from other skalds.</p>\n<p><strong>Fury verse (3rd).</strong> At 3rd level and every three levels after, choose one Berserker fury power of your level or lower. Allies under your battle-chant gain it as if they were in the berserkergang, without its limits.</p>\n<p><strong>Saga-tokens (7th).</strong> You can carve one deed of one named hero into a token (a bone plaque, a rune-stick, an arm-ring), at 100 gp × your level. The token gives its hero +2 on rolls that repeat the deed it tells (the bear-slayer against bears, the bridge-holder when holding a narrow place), and once per session it stores 1 Glory the hero can spend. An ordained skald's token is a hymn and follows the divine item rules. An unordained skald's token is galdr and behaves like a Named thing: it gains 1 Strain per use and can Surge. A token works only for the hero named in it, and you can have as many out as your Cha mod (minimum 1).</p>\n<p><strong>Kenning (8th).</strong> Once per day, cast a Form or liturgy you do not know from one of your Names or your god's canon, of a tier up to 1/3 your level.</p>\n<p><strong>Undying saga (20th).</strong> Your sagas give each named hero +3 Glory into the next session. Once per session, the whole warband may spend Glory from one shared pool for a single round.</p>"
+  },
+  "subType": "base",
+  "hd": 8,
+  "bab": "med",
+  "skillsPerLevel": 4,
+  "savingThrows": {
+   "fort": {
+    "value": "high"
+   },
+   "ref": {
+    "value": "low"
+   },
+   "will": {
+    "value": "high"
+   }
+  },
+  "level": 1
+ },
+ "folder": null,
+ "sort": 8000,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "aodClass": "skald"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

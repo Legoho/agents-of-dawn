@@ -1,0 +1,27 @@
+{
+ "_id": "K9E8zebiAUBnepGd",
+ "_key": "!items!K9E8zebiAUBnepGd",
+ "name": "Jarl's Fosterling",
+ "type": "feat",
+ "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Saga-born background</em></p><p>Sent as a child to be raised in another jarl's house, as a pledge of peace between two families. They grew up between two homes and belong fully to neither, but they know how power is spoken.</p>\n<ul>\n<li><strong>Fosterage Bond:</strong> both their birth-house and their foster-house will give them hospitality, and once per book (or campaign arc) one of them will lend real aid: a ship, a dozen warriors or a word at the Thing.</li>\n<li><strong>Hooks:</strong> the two houses go to war and both expect their loyalty; a foster-sibling is outlawed and comes to them for shelter.</li>\n</ul>"
+  },
+  "subType": "trait"
+ },
+ "folder": "TwKpkDTvdsKKLuXI",
+ "sort": 70,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "background": "jarl-s-fosterling",
+   "era": "sagaborn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

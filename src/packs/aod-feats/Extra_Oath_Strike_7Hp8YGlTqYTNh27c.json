@@ -1,0 +1,27 @@
+{
+ "_id": "7Hp8YGlTqYTNh27c",
+ "_key": "!items!7Hp8YGlTqYTNh27c",
+ "name": "Extra Oath-Strike",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Class support</em></p><p><strong>Prerequisites:</strong> Oath-strike</p><p><strong>Benefit:</strong> +1 use of oath-strike per day</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 550,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Class support"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

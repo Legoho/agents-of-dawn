@@ -1,0 +1,29 @@
+{
+ "_id": "4sy34J9aTRGo5rBI",
+ "_key": "!items!4sy34J9aTRGo5rBI",
+ "name": "Nothing hidden",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Learn exactly where one creature or object is, anywhere on Midgard [discern location]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 8
+ },
+ "folder": "iCtmItSs7TxBAG9I",
+ "sort": 115,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

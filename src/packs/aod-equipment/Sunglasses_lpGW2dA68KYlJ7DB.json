@@ -1,0 +1,31 @@
+{
+ "_id": "lpGW2dA68KYlJ7DB",
+ "_key": "!items!lpGW2dA68KYlJ7DB",
+ "name": "Sunglasses",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>20 gp. Immune to dazzle effects and snow-blindness. Copy: Tier 1 (tinted glass); Tier 3 for polarised lenses</p>"
+  },
+  "price": 20.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ojBd6gQfdrmq6pAs",
+ "sort": 325,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Pocket relics",
+   "tech": null,
+   "copy": "Tier 1 (tinted glass); Tier 3 for polarised lenses"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

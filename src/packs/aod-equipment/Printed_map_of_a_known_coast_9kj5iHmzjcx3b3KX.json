@@ -1,0 +1,31 @@
+{
+ "_id": "9kj5iHmzjcx3b3KX",
+ "_key": "!items!9kj5iHmzjcx3b3KX",
+ "name": "Printed map of a known coast",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>15 gp. +2 Seafaring or Survival on the mapped route. Tech: Tier 2 (Rune-engines, printing press) · bought, not built · none</p>"
+  },
+  "price": 15.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 143,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 2 (Rune-engines, printing press) · bought, not built · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

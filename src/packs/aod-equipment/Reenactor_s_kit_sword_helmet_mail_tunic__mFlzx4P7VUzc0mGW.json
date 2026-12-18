@@ -1,0 +1,31 @@
+{
+ "_id": "mFlzx4P7VUzc0mGW",
+ "_key": "!items!mFlzx4P7VUzc0mGW",
+ "name": "Reenactor's kit (sword, helmet, mail, tunic)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>as the saga-age equivalents. Modern steel: hardness +2. The Reenactor background's signature relic. Copy: Tier 1 (crucible steel)</p>"
+  },
+  "price": 0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "a2lB7RRSgClswxwP",
+ "sort": 347,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing and gear relics",
+   "tech": null,
+   "copy": "Tier 1 (crucible steel)"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

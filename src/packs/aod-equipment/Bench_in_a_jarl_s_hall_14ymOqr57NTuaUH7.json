@@ -1,0 +1,29 @@
+{
+ "_id": "14ymOqr57NTuaUH7",
+ "_key": "!items!14ymOqr57NTuaUH7",
+ "name": "Bench in a jarl's hall",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost per night:</strong> 2 sp</p><p><strong>Notes:</strong> Near the door: low status; near the high seat: earned</p>"
+  },
+  "price": 0.2,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "DNjbKDvN16pglgIB",
+ "sort": 255,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Lodging"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

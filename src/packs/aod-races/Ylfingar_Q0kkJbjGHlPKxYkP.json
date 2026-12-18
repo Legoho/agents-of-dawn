@@ -1,0 +1,26 @@
+{
+ "_id": "Q0kkJbjGHlPKxYkP",
+ "_key": "!items!Q0kkJbjGHlPKxYkP",
+ "name": "Ylfingar",
+ "type": "race",
+ "img": "icons/environment/people/group.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>9 race points.</em></p><p>Ylfingar are the wolf-blooded, a human line that can take on a wolf's shape (hamr) for a short time. The Ylfingar were the dynasty of Helgi Hundingsbane. In Völsunga saga, Sigmund and Sinfjötli put on wolf-skins and could not take them off until the spell ran out. The wolf-coat Berserker fits them naturally, and Fenrir's priests court them.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (human, shapechanger)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Str, +2 Wis, –2 Cha</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Wolf-hamr <em>(adapted change shape)</em></td>\n<td>1/day, standard action, up to 1 minute per level: bite 1d6, +2 Survival to track by scent. You can't speak words, so no Name or divine casting</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Ferocity (1/day)</td>\n<td>Once per day, keep acting for 1 round after dropping below 0 hp</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Survival</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Sprinter</td>\n<td>+10 ft. speed when charging, running or withdrawing</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Low-light vision</td>\n<td>See twice as far in dim light</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p>Wolf-hamr is priced against the ARG skinwalker's limited change shape, not the full 6-RP Change shape.</p>\n<p><strong>Favored class:</strong> Berserker. Alternate reward: +1/2 on Survival checks per level.</p>"
+  },
+  "size": "med"
+ },
+ "folder": null,
+ "sort": 9000,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "rp": 9
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

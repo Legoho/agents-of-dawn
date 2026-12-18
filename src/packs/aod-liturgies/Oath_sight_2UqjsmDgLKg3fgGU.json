@@ -1,0 +1,28 @@
+{
+ "_id": "2UqjsmDgLKg3fgGU",
+ "_key": "!items!2UqjsmDgLKg3fgGU",
+ "name": "Oath-sight",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Tyr (the One-Handed).</em></p><p><strong>Effect:</strong> Know whether a sworn statement is true</p>"
+  },
+  "level": 2
+ },
+ "folder": "MTeR3PYEaM0J5wNq",
+ "sort": 144,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "tyr",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

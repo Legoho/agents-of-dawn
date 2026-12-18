@@ -1,0 +1,29 @@
+{
+ "_id": "r1da83JgA5hLCYzz",
+ "_key": "!items!r1da83JgA5hLCYzz",
+ "name": "Lawspeaker's advice",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 gp</p><p><strong>Notes:</strong> Recites the law that applies; +2 Lore (Law) at the Thing</p>"
+  },
+  "price": 5.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 264,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

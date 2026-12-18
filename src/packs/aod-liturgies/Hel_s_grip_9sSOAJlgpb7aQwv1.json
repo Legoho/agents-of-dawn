@@ -1,0 +1,29 @@
+{
+ "_id": "9sSOAJlgpb7aQwv1",
+ "_key": "!items!9sSOAJlgpb7aQwv1",
+ "name": "Hel's grip",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> One creature per round implodes (Fort negates) for 4 rounds [implosion]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> Children</p>"
+  },
+  "level": 9
+ },
+ "folder": "3rFBx1BXClErYQgM",
+ "sort": 122,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "children",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

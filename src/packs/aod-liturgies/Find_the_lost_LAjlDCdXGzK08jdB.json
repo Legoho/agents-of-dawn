@@ -1,0 +1,29 @@
+{
+ "_id": "LAjlDCdXGzK08jdB",
+ "_key": "!items!LAjlDCdXGzK08jdB",
+ "name": "Find the lost",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Know the direction of one object or kind of object within 400 ft + 40 ft / level [locate object]</p><p><strong>Lists:</strong> G W · S2</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 3
+ },
+ "folder": "iG0B9rJo8uAVtY5s",
+ "sort": 47,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · S2",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

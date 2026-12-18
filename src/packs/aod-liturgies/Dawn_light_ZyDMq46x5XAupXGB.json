@@ -1,0 +1,28 @@
+{
+ "_id": "ZyDMq46x5XAupXGB",
+ "_key": "!items!ZyDMq46x5XAupXGB",
+ "name": "Dawn-light",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Balder (the Shining).</em></p><p><strong>Effect:</strong> A burst of sunlight in 60 ft; undead take 10d8 and the living are healed the same</p>"
+  },
+  "level": 7
+ },
+ "folder": "Ja3Ms90CHtVBrNdK",
+ "sort": 173,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "balder",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

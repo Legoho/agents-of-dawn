@@ -1,0 +1,31 @@
+{
+ "_id": "wA0YYFbhE2sGqXrL",
+ "_key": "!items!wA0YYFbhE2sGqXrL",
+ "name": "Wristwatch (quartz)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>100 gp. Tells exact time for about 3 years until the battery dies; then a dead watch, worth an Earth part. Copy: Tier 1 for a clockwork watch; Tier 3 for an electric one</p>"
+  },
+  "price": 100.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ojBd6gQfdrmq6pAs",
+ "sort": 318,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Pocket relics",
+   "tech": null,
+   "copy": "Tier 1 for a clockwork watch; Tier 3 for an electric one"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

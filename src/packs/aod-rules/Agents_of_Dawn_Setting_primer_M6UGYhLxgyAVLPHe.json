@@ -1,0 +1,204 @@
+{
+ "_id": "M6UGYhLxgyAVLPHe",
+ "_key": "!journal!M6UGYhLxgyAVLPHe",
+ "name": "Agents of Dawn — Setting primer",
+ "pages": [
+  {
+   "_id": "GAA4121jrwAgyVac",
+   "_key": "!journal.pages!M6UGYhLxgyAVLPHe.GAA4121jrwAgyVac",
+   "name": "At a glance",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Agents of Dawn is dark Norse myth after the end of the world: Ragnarök has been burning for thousands of years, and ordinary people from Earth are being dropped into the middle of it.</p>\n<p><em>“In the wake of gods united we stand, divided we fall.”</em></p>\n<ul>\n<li><strong>Where:</strong> Midgard, a broken world of shattered continents around the dying roots of Yggdrasil.</li>\n<li><strong>When:</strong> deep into the Long Ragnarök. Years are counted from Loki’s betrayal (LB).</li>\n<li><strong>Who you play:</strong> hoppers taken from Earth in 2010, or Saga-born natives of Midgard. Everyone is human; magic, gods and monsters are real.</li>\n<li><strong>What you do:</strong> survive, found and grow a safe haven for the people still arriving, pick a side in a war of gods, and dig up what Ragnarök buried.</li>\n<li><strong>Tone:</strong> grimdark, mythic and brutal, but with room for found family, stubborn hope and gallows humour. The gods treat mortals as chess pieces; the heroes refuse to stay pieces.</li>\n<li><strong>Rules feel:</strong> d20, built from PF1e and 3.5 with PF2e degrees of success. The dice decide; characters can die suddenly.</li>\n</ul>\n<h3>Themes</h3>\n<ul>\n<li><strong>Leadership in crisis.</strong> Every choice about food, walls, exile or mercy costs someone something.</li>\n<li><strong>Faith as a bargain.</strong> Gods answer, but always on their own terms and for a Price.</li>\n<li><strong>Strangers in a myth.</strong> Modern people with 2010 knowledge in a saga-age world, rebuilding technology one hopper at a time.</li>\n<li><strong>Moral ambiguity.</strong> Neither side of the divine war is simply right; even the undead may be the best neighbours you have.</li>\n</ul>"
+   },
+   "sort": 200000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "W5nLB6RcGhxAQWZR",
+   "_key": "!journal.pages!M6UGYhLxgyAVLPHe.W5nLB6RcGhxAQWZR",
+   "name": "The Long Ragnarök",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Ragnarök did not end the world in a single battle. It began when Loki vanished, and it has ground on for thousands of years since.</p>\n<p><strong>The binding.</strong> Loki insulted every god at Ægir’s feast. In answer, the gods turned his son Váli into a wolf; Váli killed his brother Nari, and Loki was bound with Nari’s entrails. His children have never forgiven the Aesir for killing a child over an insult.</p>\n<p><strong>The betrayal.</strong> Later, Loki disappeared from his bonds. The Children of the End blame the Aesir; the Aesir believe Loki is hiding and pulling his children’s strings. Because he vanished first, Balder was never killed and still lives. Where Loki lay is now a crack in reality that something is trying to seep through. Midgard counts its years from this moment: <strong>LB, Loki’s betrayal</strong>.</p>\n<p><strong>The war.</strong> Loki’s children refused to bow to Asgard’s rule any longer and rebelled; many of them believe Odin imprisoned their father. Hel struck first, and her undead hordes ravaged the countryside of Austan Stórr Eyland, the eastern continent. Fenrir led his orcish hordes to Vestan Stórr Eyland in the west. Jörmungandr coiled three times around the World Tree, dropping the world’s seas by hundreds of metres and raising new archipelagos and peninsulas; his children besiege the elves sworn to defend Yggdrasil. Battles between gods and giants turned plains to desert, petrified forests and left temples floating in the sky. Bifröst lies in ruins, and Ragnarök is still not over.</p>\n<p><strong>The Pact.</strong> Afraid of the missing Trickster and his children, the Asgardian Council turned to an old friend: Lucifer, Loki’s blood brother. The Norse gods could spread their faith in the far north of Earth; in return, Lucifer could send his own agents into Midgard when he chose. Lucifer calls it a trade: one million souls lent to Asgard, the same number promised back after the war, and a place for his Father in Midgard’s pantheon once the fighting ends. His brother Michael demanded to join the negotiations; Lucifer shut the portal in his face. The Pact is the only reason anyone can cross between Earth and Midgard.</p>\n<p><strong>The Sending.</strong> In 2010, Lucifer took about one million people from all over Earth, without warning or consent. He delivers them to Midgard five at a time, once a week, always to the same spot. At that rate the Sending lasts about 3,800 years. The first five founded Dawn at the landing point.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Era</th>\n<th>What happened</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Before the war</td>\n<td>Asgard rules; mortal kingdoms thrive; the wizard academy of Theralesil trains casters</td>\n</tr>\n<tr>\n<td>The binding</td>\n<td>Loki bound with Nari’s entrails after the feast at Ægir’s hall</td>\n</tr>\n<tr>\n<td>Year 0 LB</td>\n<td>Loki vanishes from his bonds; the Long Ragnarök begins</td>\n</tr>\n<tr>\n<td>Early war</td>\n<td>Hel’s undead ravage the east, Fenrir’s orcs take the west, Jörmungandr drains the seas and besieges the World Tree</td>\n</tr>\n<tr>\n<td>Millennia LB</td>\n<td>Divine war wrecks Midgard; the Red Desert, Myth Akh’Aegis and the floating ruins are made</td>\n</tr>\n<tr>\n<td>The Pact</td>\n<td>Asgard trades with Lucifer for Earth’s people</td>\n</tr>\n<tr>\n<td>Earth, 2010</td>\n<td>The Sending: one million people taken</td>\n</tr>\n<tr>\n<td>First week of the Sending</td>\n<td>The first five land in the Woods and found Dawn</td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 300000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "VwVaWY6lTfXtiIhU",
+   "_key": "!journal.pages!M6UGYhLxgyAVLPHe.VwVaWY6lTfXtiIhU",
+   "name": "Look and feel of Midgard",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Midgard is a world where history broke and still bleeds: gritty, semi-realistic high fantasy with Nordic bones.</p>\n<ul>\n<li><strong>Skies:</strong> often bruised with unnatural colour. Divine storms sweep whole regions without warning.</li>\n<li><strong>Land:</strong> dead and petrified forests, fossilised battlefields, weathered statues of gods, and shards of ancient temples floating overhead. Some forests are vast beyond anything on Earth.</li>\n<li><strong>Light:</strong> stark contrasts, long shadows, filtered daylight and the flicker of divine remnants.</li>\n<li><strong>Palette:</strong> steel, ash, earth, blood, and a ghostly ethereal glow.</li>\n<li><strong>Sound:</strong> low chanting, howling wind, distant roars, war drums and horns of mourning. Divine presence announces itself as sudden silence, a low hum or a breath like a choir.</li>\n<li><strong>Violence:</strong> grounded and brutal — steel on bone, frozen limbs cracking. Divine wrath sounds like an earthquake, not fireworks.</li>\n</ul>\n<h3>Signs that a god is near</h3>\n<p>GMs can use these cues at the table.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Power</th>\n<th>Sign</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Thor</td>\n<td>Thunder cracks close by, even under a clear sky</td>\n</tr>\n<tr>\n<td>Hel</td>\n<td>Shadows thicken and pool, colour drains from faces</td>\n</tr>\n<tr>\n<td>Yggdrasil</td>\n<td>Time slips; roots stir underfoot</td>\n</tr>\n<tr>\n<td>Jörmungandr</td>\n<td>Tidal omens, salt on the wind far inland</td>\n</tr>\n<tr>\n<td>Any god</td>\n<td>Ambient noise drops away, then a low hum</td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 400000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "YEwkrLUE0lYMiV1R",
+   "_key": "!journal.pages!M6UGYhLxgyAVLPHe.YEwkrLUE0lYMiV1R",
+   "name": "Regions of Midgard",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Midgard is three landmasses split by two seas, with the wounded World Tree at the centre. Each region is shaped as much by which gods hold sway there as by its terrain.</p>\n<p>&#91;image: Map of Midgard: the western Lands of Loki's followers, Yggdrasil and Myth Akh'Aegis at the centre, and the eastern continent with the Red Desert, Sephior Mountains, Dunval'duum, Dawn, Theralesil and the Dividing Woods]</p>\n<ul>\n<li><strong>West — Vestan Stórr Eyland:</strong> the Lands of Loki’s followers. A whole continent held mainly by followers of Loki’s children, overrun early in the war by Fenrir’s orcish hordes. Largely unknown to the people of Dawn.</li>\n<li><strong>Centre:</strong> the island of Yggdrasil and Myth Akh’Aegis, ringed by islets raised when Jörmungandr drained the seas. The elves sworn to the World Tree hold out under siege. The Crystal Seas lie to the west, the Dividing Ocean to the east.</li>\n<li><strong>East — Austan Stórr Eyland:</strong> the continent where Dawn stands, ravaged early in the war by Hel’s undead. The Red Desert covers the north, the Sephior Mountains the far east, and the Dividing Woods, Dunval’duum and Theralesil the south.</li>\n</ul>\n<p>Travel between regions is gated by mountains, seas and corrupted forests. Many routes open only with the right allies, a god’s favour or a relic.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Region</th>\n<th>Character</th>\n<th>Peoples</th>\n<th>Gods held strongest</th>\n<th>Party level</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Dividing Woods</td>\n<td>Ancient forest, blighted and haunted</td>\n<td>Exiled druids, displaced clans, hermits, the undead of Nouxxror</td>\n<td>Yggdrasil; old shrines of the silent Vanir</td>\n<td>1–3</td>\n</tr>\n<tr>\n<td>Dawn</td>\n<td>Hoppers’ town in a forest valley</td>\n<td>Hoppers, lake-seers, wood-wardens, storm-callers</td>\n<td>Odin, Heimdall, Yggdrasil</td>\n<td>3–20 (home base)</td>\n</tr>\n<tr>\n<td>Dunval’duum</td>\n<td>Dwarven under-empire, relic mines</td>\n<td>Dvergar, rune-keepers, relic scavengers</td>\n<td>Odin, Bragi, Tyr</td>\n<td>4–6</td>\n</tr>\n<tr>\n<td>Theralesil</td>\n<td>Fertile plains turned battleground</td>\n<td>Human war clans, fallen paladins, a failing kingdom</td>\n<td>Thor, Sif, Balder</td>\n<td>5–8</td>\n</tr>\n<tr>\n<td>Red Desert</td>\n<td>Cursed wasteland of divine bones</td>\n<td>Flame cults, soul-binders, dream-poisoners</td>\n<td>Surtr’s cults, Hel, Fenrir</td>\n<td>7–10</td>\n</tr>\n<tr>\n<td>Sephior Mountains</td>\n<td>Frozen highlands near the Astral</td>\n<td>Silent monks, retired Valkyries, frost warriors</td>\n<td>Tyr, Heimdall, Sleipnir</td>\n<td>9–12</td>\n</tr>\n<tr>\n<td>Velakor Amcron</td>\n<td>Sand-buried ruin city in the Red Desert</td>\n<td>Buried scholars, scavenger kings</td>\n<td>Hel, Nari and Váli, Bragi</td>\n<td>11–13</td>\n</tr>\n<tr>\n<td>Crystal Seas</td>\n<td>Haunted waters between continents</td>\n<td>Oceanic tribes, kraken cults, drowned lore-keepers</td>\n<td>Jörmungandr, Fenrir</td>\n<td>12–15</td>\n</tr>\n<tr>\n<td>Myth Akh’Aegis</td>\n<td>Divine rift around Yggdrasil’s roots</td>\n<td>God-forged constructs, Yggdrasil cults, besieged elves</td>\n<td>Yggdrasil, the Norns</td>\n<td>15–18</td>\n</tr>\n<tr>\n<td>Divine realms</td>\n<td>Fenrir’s Domain, Hel’s Mirror and others</td>\n<td>Gods and their hosts</td>\n<td>Varies</td>\n<td>18–20</td>\n</tr>\n</tbody>\n</table>\n<h3>Dividing Woods</h3>\n<p>A thick, ancient forest that once lived in harmony and is now split and blighted in places. Lost souls and spirits patrol it, and most factions avoid it. It forms the border between the dwarves of Dunval’duum and the human lands. The Woods hold starter ruins, minor relics, massacre sites and the undead city of Nouxxror.</p>\n<h3>Dawn</h3>\n<p>The northernmost reach of the Dividing Woods: a forest valley ringed by mountains, around the lake where every hopper lands. A small hill rises to the north, and wolves hunt the surrounding woods. Dawn is a forest town haunted by wood spirits and arrival omens, and outsiders fear its unpredictable seers and stranger newcomers. See <em>Dawn and the hoppers</em> below.</p>\n<h3>Dunval’duum</h3>\n<p>Mountains and valleys over a dwarven under-empire of divine forges and ancient relic mines. Tremors and magical anomalies are frequent. The dwarves are pragmatic: they trade relics for protection and are often beset by raiders and cults. This is where to learn the deepest smithing and runecraft.</p>\n<h3>Theralesil</h3>\n<p>Rolling hills and farmland shattered by divine incursions. A barely functioning human kingdom survives beside the ruins of an ancient Asgardian stronghold. Many here have turned bitter toward the gods and formed renegade churches. Before the war, Theralesil’s wizard academy was famous; Kára Draugheiðr trained there. Rich in resources and fought over by every faction.</p>\n<h3>Red Desert</h3>\n<p>A searing land of wind-swept ruins, divine bones and sun-charred madness. The last great battle between giants and gods made it a no-man’s land of curses. Its harshness breeds radical beliefs, and Surtr’s cults and Hel’s flame-born roam it. Water and supplies are scarce.</p>\n<h3>Velakor Amcron</h3>\n<p>A ruin city half-buried in the Red Desert. Its scholars and scavenger kings dig for lost god-tech, keep their findings secret, and are rumoured to broker deals with every side. Adventures here lean on espionage and puzzles.</p>\n<h3>Sephior Mountains</h3>\n<p>Isolated, divine-touched highlands of forgotten monasteries, old Valkyrie sanctuaries and secrets buried in ice. Some say the peaks touch the Astral; others say they hide the gates to Hel’s palace. Temples here train mortals to serve as god-guardians, and the watch-posts overlook half the continent.</p>\n<h3>Crystal Seas</h3>\n<p>The waters between the western continent and the World Tree. Oceanic tribes resist every land-bound god and worship ancient leviathans. Ghost ships sail here, and major relics lie beneath the waves.</p>\n<h3>Myth Akh’Aegis</h3>\n<p>The heart of the world: a divine rift grown around Yggdrasil’s roots, where fragments of all the realms intersect. The city of Myth Akh’Aegis sits atop and inside this scar. It was the site of a failed attempt at god-engineering, and its constructs and shattered god-minds still guard it. Yggdrasil’s influence distorts time nearby. It is warded, unstable and a nexus of portals.</p>"
+   },
+   "sort": 500000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "kiozwlhZtrTMLgxH",
+   "_key": "!journal.pages!M6UGYhLxgyAVLPHe.kiozwlhZtrTMLgxH",
+   "name": "Powers and priesthoods",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Three priesthoods control all divine magic on Midgard. Two are at war; the third walks between them.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Priesthood</th>\n<th>Gods</th>\n<th>Aim</th>\n<th>View of mortals</th>\n<th>Stance</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Asgardian Council</td>\n<td>Odin, Thor, Frigg, Tyr, Heimdall, Sif, Idunn, Bragi, Balder</td>\n<td>Delay the End and restore the old divine order</td>\n<td>Protective but authoritative: mortals are subjects</td>\n<td>Attacks the Children on sight</td>\n</tr>\n<tr>\n<td>Children of the End</td>\n<td>Fenrir, Jörmungandr, Hel, Sleipnir, Nari, Váli</td>\n<td>Bring the End that is owed, topple the Aesir and build a new world</td>\n<td>Tools or allies of chaos</td>\n<td>Attacks the Council on sight</td>\n</tr>\n<tr>\n<td>Wanderers of the World Tree</td>\n<td>Yggdrasil itself</td>\n<td>Guard the balance between realms; heirs of Ratatoskr</td>\n<td>Hermits, guides and watchers</td>\n<td>Hailed as go-betweens, though zealots on both sides may attack them</td>\n</tr>\n</tbody>\n</table>\n<h3>Asgardian Council</h3>\n<ul>\n<li><strong>Odin</strong> (raven and spear): king of the gods, schemer, guide of seers.</li>\n<li><strong>Frigg</strong> (spindle and star): silent weaver of fates.</li>\n<li><strong>Thor</strong> (Mjölnir): guardian of mortal settlements.</li>\n<li><strong>Tyr</strong> (one-handed scale): law and sacrifice, revered by Oathsworn.</li>\n<li><strong>Heimdall</strong> (horn and watchtower): watches Bifröst’s ruins. His priests sound a horn in Dawn at each weekly arrival.</li>\n<li><strong>Sif</strong> (golden sheaf or blade): leads the Valkyries, patron of elite warriors.</li>\n<li><strong>Idunn</strong> (golden apple): keeps the gods’ fading vitality.</li>\n<li><strong>Bragi</strong> (harp or rune-scroll): the immortal bard, patron of scholars.</li>\n<li><strong>Balder</strong> (white sun or rose): hope and rebirth. Alive because Loki vanished before his death; rarely seen.</li>\n</ul>\n<h3>Children of the End</h3>\n<ul>\n<li><strong>Fenrir</strong> (broken chain and fang): rage and war, worshipped as a war-god in the desert.</li>\n<li><strong>Jörmungandr</strong> (ouroboros): encircles Midgard; his serpent-cults wait for the coil to close and unmake the age.</li>\n<li><strong>Hel</strong> (split face or veil): ruler of the forgotten dead and offerer of forbidden pacts. Semi-autonomous: she keeps a cold truce with the Council, trades with some and is trusted by none.</li>\n<li><strong>Sleipnir</strong> (eight-legged horse): travel, secrets and astral roads between realms. His priests forbid horse-flesh.</li>\n<li><strong>Nari and Váli</strong> (twin broken masks): vengeance, innocence and tragedy. Nari’s priests guard the crack where Loki lay. Nari against Fenrir is the Children’s own quarrel.</li>\n</ul>\n<h3>Powers outside the priesthoods</h3>\n<ul>\n<li><strong>The Norns</strong> (loom, thread, shears): not gods but arbiters of cosmic law. No one dares attack them; oracles receive rare guidance.</li>\n<li><strong>Surtr</strong> (flaming sword): sleeps beneath the world. Only mad cults seek his will, and his waking would threaten every side.</li>\n<li><strong>The Void</strong> (empty circle): nothingness, worshipped by nihilists and mad seers.</li>\n<li><strong>The Vanir</strong> (Freyja, Njörd and kin): silent for now. No petitions, no ordination, only old shrines.</li>\n<li><strong>Loki</strong> answers no one. <strong>Lucifer</strong> answers no prayer on Midgard, and Earth faiths’ prayers reach nothing there.</li>\n<li><strong>Yggdrasil</strong> is alive and slowly dying, gnawed by Níðhöggr. It names its Prices through omens.</li>\n</ul>\n<h3>How magic feels</h3>\n<p>Magic is the essence of Yggdrasil, and everyone on Midgard can touch it in some way. No tradition is feared or outlawed, though by custom learning magic is mostly left to women. <strong>Runic magic</strong> is carved like programs and executes literally. <strong>Name magic</strong> works through true names and visualisation, and leaves casters sick with Strain. <strong>Divine magic</strong> is asked for; the god decides. Because true-name magic is so widespread, nearly anyone who learns a person’s true name can gain power over them, so true names are guarded closely.</p>"
+   },
+   "sort": 600000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "ocAiaAaG4NnZJdf3",
+   "_key": "!journal.pages!M6UGYhLxgyAVLPHe.ocAiaAaG4NnZJdf3",
+   "name": "Dawn and the hoppers",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Dawn is the city of the people taken from Earth: a frontier settlement that grows by five newcomers every week, forever behind on food, walls and beds.</p>\n<h3>The arrival</h3>\n<ul>\n<li>Hoppers wake in a clearing by the lake with only what they had on them when taken in 2010. No one ages in transit: a person taken in 2010 arrives with 2010 knowledge, whatever century it is on Midgard.</li>\n<li>People taken together can land centuries apart. A hopper may arrive to find a friend long dead, or their own grandchild’s statue in the square.</li>\n<li>Every hopper is human.</li>\n<li><strong>Memories are blurred.</strong> Hoppers keep their general knowledge of Earth, but most cannot recall their own name, and the faces and lives of the people they loved come back only in snippets. Only Odin or Lucifer can give those memories back whole.</li>\n<li>Each hopper takes a new name. Their forgotten Earth name is their true name, which makes losing it a protection as much as a wound.</li>\n<li>Lucifer greeted the first five in person. He froze them in place with a word, told them they came from Earth to help end Ragnarök, warned that more would follow every week and must be cared for, and vanished in a puff of smoke. Today Heimdall’s priests sound a horn at each weekly arrival, and Dawn’s people go down to the lake to meet the newcomers.</li>\n</ul>\n<h3>The city</h3>\n<ul>\n<li><strong>Purpose:</strong> a safe haven for every hopper still to come, and the base from which hoppers take their side in Ragnarök. Its founders swore they would not stay the gods’ playthings.</li>\n<li><strong>Growth:</strong> it began as a palisade, a moat and a watchtower raised in a single day. New buildings, trades and districts unlock as the population grows. Crises are constant: hunger, plague, divine omens, raids, and cults among the settlers.</li>\n<li><strong>Faith:</strong> all three priesthoods want Dawn. Neglecting the gods brings their wrath; favouring one side angers the other.</li>\n<li><strong>Technology:</strong> know-how arrives one hopper at a time and is never newer than 2010. Dawn always leads Midgard in technology, but every breakthrough needs workshops, trained hands and power.</li>\n<li><strong>Neighbours:</strong> the undead city of Nouxxror lies close by in the Woods; the dwarves of Dunval’duum and the humans of Theralesil are the nearest powers.</li>\n</ul>\n<h3>Dawn’s people</h3>\n<ul>\n<li><strong>Lake-seers</strong> read omens in the arrival lake; some claim its ripples foretell who the next five will be.</li>\n<li><strong>Wood-wardens</strong> patrol the haunted Woods and meet the dead of Nouxxror at the border.</li>\n<li><strong>Storm-callers</strong> draw on the storms that roll down from the peaks above the valley.</li>\n<li><strong>Gods:</strong> Odin, who has watched the hoppers since the first night; Heimdall, whose horn greets every arrival; and Yggdrasil, whose Wanderers keep the forest’s balance.</li>\n</ul>\n<h3>The first five</h3>\n<p>The current fiction, <em>Founding of Dawn</em>, follows the five pioneers who founded the town. None of them remembered their name, so they chose new ones on the first morning. That night, wolves attacked the camp, and Odin claimed one of the five.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Name</th>\n<th>Body in the fiction</th>\n<th>Character</th>\n<th>Notes</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Lagiel</td>\n<td>Half-dragon woman, elf-like, red-haired, winged, about 1.85 m</td>\n<td>Calm, alert peacemaker with a scholar’s memory for myth and religion</td>\n<td>On Earth she was Lucia, a researcher and habitual game master with a younger sister, Angela; she remembers none of it. Odin called her “young wizard” and promised to send her a teacher</td>\n</tr>\n<tr>\n<td>Kyleena</td>\n<td>Half-dragon woman with great swept-back horns, wingspan about 5 m</td>\n<td>Eager, self-appointed leader</td>\n<td>Vowed the hoppers would build a fortress and challenge the gods. First to fly: she can hover, but landing is another matter</td>\n</tr>\n<tr>\n<td>Vrassin</td>\n<td>Orc woman</td>\n<td>Values all life; forgives easily</td>\n<td>Healed a dying wolf with Odin’s power. Now Odin’s blessed: she must serve him all her life and become his Valkyrie at death, the first orc Valkyrie since Greta the Undying Melör. Wears armour fused from wolf bones; the healed wolf is her divine beast</td>\n</tr>\n<tr>\n<td>Eshrean</td>\n<td>Human man with a scar across his face</td>\n<td>Bitter, careless of his own life, furious at the gods</td>\n<td>A hard hitter; quick to mock, slow to admit he cares</td>\n</tr>\n<tr>\n<td>Astelar</td>\n<td>Elf man</td>\n<td>Shy and soft-spoken</td>\n<td>Remembers Earth facts and practical engineering, from wooden joints to where to build a fort</td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 700000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "isTWWx37G7sVGvyN",
+   "_key": "!journal.pages!M6UGYhLxgyAVLPHe.isTWWx37G7sVGvyN",
+   "name": "Notable figures",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>The people below are the setting’s first anchors: the being who brought the hoppers, and the undead who will be their first neighbours.</p>\n<h3>Lucifer</h3>\n<p>Loki’s blood brother and the architect of the Pact. Handsome and dark-haired, with burning red eyes, he dresses in a suit so dark blue it looks black and lounges like a bored panther. He watches over the damned souls of Earth and claims he cares for humans more than his Father does. He sees the Sending as a loan of souls to be repaid after the war, with a place in Midgard’s pantheon for his Father as the bonus. On Midgard he answers no prayers, appears only when it suits him, and leaves in a puff of smoke.</p>\n<h3>Michael</h3>\n<p>Lucifer’s blond, quick-tempered brother. He insists the Father made humanity and cares for it, and he stormed in to stop Lucifer trading in human souls. Lucifer offered to take him to the negotiations on Midgard, then shut the portal in his face. He has no known presence on Midgard, yet.</p>\n<h3>Odin</h3>\n<p>The All-father speaks through ravens and black storms from the heavens. He saved Vrassin on the first night and took her as his own: her blessing binds her to serve him for life and join his Valkyries at death. He was amused by Lagiel’s defiance, named her a young wizard and promised her a teacher, certain she will follow him in the end. Only he and Lucifer can give hoppers back their memories.</p>\n<h3>Kára Draugheiðr</h3>\n<p>A lich and Hel’s weapon. Long before Ragnarök she trained at Theralesil’s wizard academy and hungered for godhood. Knowing she would die before reaching it, she prayed to Hel for four years for the secret of lichdom. Hel granted it, but the ritual bound her as a fanatic; she could no longer even think of rising above her goddess.</p>\n<ul>\n<li><strong>Now:</strong> she sleeps for centuries, waking only when Hel unleashes her. Her last attack destroyed a hamlet in the Dividing Woods and raised its people, who then broke free of her. That rebellion planted a seed of rebellion in Kára too.</li>\n<li><strong>In battle:</strong> a summoner and debuffer who raises hordes of skeletons and hurls hold, sleep and bane at her foes.</li>\n<li><strong>Two faces:</strong> obedient and lawful while bound to Hel; ruthless and ambitious once free, set on destroying Hel and becoming the next goddess of death.</li>\n<li><strong>Redemption:</strong> a secret quest for a potion of rebirth can return her to a mortal teenager, free of Hel but stripped of most of her power. It is only open to a party on the Council’s side that wins her over with Diplomacy.</li>\n</ul>\n<h3>Yera Ingrid Astrid</h3>\n<p>A great witch and the priestess of a hamlet in the heart of the Dividing Woods. When Kára slaughtered and raised her people, Yera wrestled control of herself and them away from the lich. With no cleric strong enough to reverse the curse, she and her people stayed undead.</p>\n<p>Yera now rules the undead city of <strong>Nouxxror</strong> with the rank of Major. She is gaunt and tall, with crimson hair, a staff and a grimoire full of rituals. She stands firmly with the Asgardian Council and hates Hel. Strangers are judged under a zone of truth; those found false may not leave.</p>\n<h3>Nouxxror and its people</h3>\n<p>Nouxxror stands in ruins near the hoppers’ lake. It is home to every kind of undead: skeletons, zombies, ghouls, ghosts, vampires, wisps and spectres. Its people fight their raised kin, still under Hel’s sway, almost daily to keep them from overrunning the nearby human kingdom. Most living folk shun them, so they treat strangers warily: blindfolded and bound until judged.</p>\n<ul>\n<li><strong>Kieran</strong>, captain of the guard, a skeleton.</li>\n<li><strong>Aren</strong>, a skeleton guard, curious and kind to strangers.</li>\n<li><strong>Father Estan</strong>, the city’s priest, who casts the zone of truth.</li>\n<li><strong>Rank and file:</strong> skeleton archers, ghoul warriors, zombie clerics and ghost scouts.</li>\n</ul>\n<p><strong>How undead work:</strong> a necromancer inscribes a rune of tether on the body, which holds the soul in its bones by drawing in negative energy. Undead feel cold, as if they breathe. Crowd too many into one place and the negative energy thins; flood an area with positive energy and they suffocate or burn.</p>\n<h3>Hel’s raised host</h3>\n<p>What Hel’s necromancers field when they come for the Woods: skeleton soldiers, shambling corpses, zombie alchemists, ghoul commanders and revenant siege-breakers.</p>"
+   },
+   "sort": 800000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "YENviuwsUCfX4YAS",
+   "_key": "!journal.pages!M6UGYhLxgyAVLPHe.YENviuwsUCfX4YAS",
+   "name": "Campaign frame",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>A full Agents of Dawn saga runs in three acts, from a muddy clearing to the gates of the gods. Play is open: the party explores and builds at its own pace while world events push the story forward.</p>\n<ol>\n<li><strong>Act I — Arrival (levels 1–4).</strong> Land in the Woods, survive, make peace or war with Nouxxror, and found or secure Dawn. Choose a side: the Asgardian Council or the Children of the End.</li>\n<li><strong>Act II — Expansion (levels 5–16).</strong> New hoppers keep arriving. Grow Dawn, found other settlements, win allies in Dunval’duum and Theralesil, and push into the Red Desert, the Sephior Mountains and the seas.</li>\n<li><strong>Act III — Ascension (levels 17–20).</strong> Reach Myth Akh’Aegis, face the enemy faction and the gods themselves, and decide what the world becomes after the End.</li>\n</ol>\n<p>More acts can sit between II and III. Choices along the way decide which allies, spells and buildings are open, who survives, and how the saga ends.</p>\n<h3>Kinds of adventure</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Kind</th>\n<th>What drives it</th>\n<th>Examples</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Main story</td>\n<td>The divine war and the cosmic purpose of the Sending</td>\n<td>Found the first city of Earth; investigate the divine ruins</td>\n</tr>\n<tr>\n<td>Priesthood</td>\n<td>Serving or opposing a side</td>\n<td>Swear fealty to Odin’s remnants; sabotage Hel’s war effort</td>\n</tr>\n<tr>\n<td>Personal</td>\n<td>A character’s past and bonds</td>\n<td>Atone for a companion’s past in Valfjall; free Kára from Hel</td>\n</tr>\n<tr>\n<td>Settlement</td>\n<td>Dawn’s growth and troubles</td>\n<td>Solve the food shortage; uncover the cult among the settlers</td>\n</tr>\n<tr>\n<td>Wilds</td>\n<td>Things met on the road</td>\n<td>Defend against a giant raid; find a relic in the woods</td>\n</tr>\n</tbody>\n</table>\n<h3>Kinds of challenge</h3>\n<ul>\n<li><strong>Tactical fights:</strong> flanking, morale, elevation, weather and divine anomalies. Some fights can end in surrender or a deal.</li>\n<li><strong>Hard choices:</strong> exile or redeem a traitor; win a god’s aid without giving up your ideals. No answer is free.</li>\n<li><strong>Running a city:</strong> food, morale, faith and security never balance for long. A guild demands its own forge; low worship brings divine punishment.</li>\n<li><strong>Mythic riddles:</strong> reassemble a shattered prophecy; work out which of three settlers is possessed by a trickster spirit; survive trapped ruins.</li>\n</ul>\n<h3>Divine favour</h3>\n<p>Every god keeps score. Offerings, quests and deeds raise Favor; blasphemy, killing a god’s servants and ignored rites lower it. High Favor brings signs, miracles and guidance. Low Favor brings omens first, then shunning, darker encounters and divine agents at the door.</p>"
+   },
+   "sort": 900000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "s4M961g4OOgPMU1S",
+   "_key": "!journal.pages!M6UGYhLxgyAVLPHe.s4M961g4OOgPMU1S",
+   "name": "GM notes: sources and open questions",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>This primer combines the current Agents of Dawn rules docs, the current fiction <em>Founding of Dawn</em> (2024), the Ragnarök game design document (June 2025) and the older <em>Agents of Dawn</em> draft (2023). Where they disagree, the rules docs win, then <em>Founding of Dawn</em>, then the design document, then the older draft.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Topic</th>\n<th>Sources say</th>\n<th>Primer uses</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Calendar</td>\n<td>Design doc: year 2678 After Ragnarök. Older draft: 6579 LB</td>\n<td>LB reckoning; current year left open</td>\n</tr>\n<tr>\n<td>The deal</td>\n<td>Design doc: God and Asgard. <em>Founding of Dawn</em>: Lucifer lends a million souls, to be returned after the war</td>\n<td>Lucifer’s Pact, with the fiction’s terms</td>\n</tr>\n<tr>\n<td>Lucifer’s brother</td>\n<td>Older draft: Gabriel. <em>Founding of Dawn</em>: Michael</td>\n<td>Michael</td>\n</tr>\n<tr>\n<td>Hoppers’ bodies</td>\n<td>Rules: all human. <em>Founding of Dawn</em>: half-dragons, an orc, an elf and a human</td>\n<td>All human, pending your call</td>\n</tr>\n<tr>\n<td>Arrival kit</td>\n<td>Rules: what they had on them. <em>Founding of Dawn</em>: rough linen clothes only</td>\n<td>What they had on them, pending your call</td>\n</tr>\n<tr>\n<td>Memories</td>\n<td>Design doc and fiction: lost or blurred</td>\n<td>Blurred; only Odin or Lucifer can restore them</td>\n</tr>\n<tr>\n<td>Undead city</td>\n<td>Design doc: Skogrheimr. Older draft: Nouxxror</td>\n<td>Skogrheimr was the living hamlet; Nouxxror is its undead name</td>\n</tr>\n<tr>\n<td>Dawn’s culture</td>\n<td>Design doc: seafaring, under Njörd, Forseti and Jörmungandr</td>\n<td>Rewritten for a forest town under Odin, Heimdall and Yggdrasil</td>\n</tr>\n<tr>\n<td>Factions</td>\n<td>Design doc: seven, incl. Silent Realm, Order of the Loom, Serpents of the Deep, Flame Below</td>\n<td>Three priesthoods; the rest folded in as cults or outside powers</td>\n</tr>\n</tbody>\n</table>\n<h3>Open questions</h3>\n<ul>\n<li>What year LB is “now” at the table, and how long has Dawn stood? At five a week, about 260 hoppers arrive per year.</li>\n<li><em>Founding of Dawn</em> remakes the first five as half-dragons, an orc, an elf and a human. The rules say all hoppers are human, and the race list has no orcs or half-dragons. Which holds, and does Lucifer remake every hopper or only the first five?</li>\n<li>Do hoppers arrive with what they had on them, or only in rough linen?</li>\n<li>Lucifer says learning magic on Midgard is mostly left to women. Keep this as a custom, and does it apply to all three traditions?</li>\n<li>Who returns the million souls after the war, and is that the Pact’s real price?</li>\n<li>Nouxxror’s Kieran, Aren and Father Estan, the rune of tether, and Kára’s redemption quest come from the older draft and design doc. Keep them?</li>\n<li>Who was Greta the Undying Melör, the last orc Valkyrie?</li>\n<li>What is Valfjall, named in the design doc’s companion quest?</li>\n<li>Beyond Loki’s children’s followers and Fenrir’s orcs, who lives in Vestan Stórr Eyland? (Planned later.)</li>\n</ul>\n<h3>Sources</h3>\n<ul>\n<li><a href=\"https://www.royalroad.com/fiction/85041/founding-of-dawn\">Founding of Dawn — Royal Road</a>: <a href=\"https://www.royalroad.com/fiction/85041/founding-of-dawn/chapter/1598700/prologue\">Prologue</a>, <a href=\"https://www.royalroad.com/fiction/85041/founding-of-dawn/chapter/1612665/chapter-1-dawn\">Chapter 1 — Dawn</a></li>\n<li>Ragnarök Game Design Document, Szirmai-Szili Álmos, 2025-06-08 (uploaded PDF)</li>\n<li><a href=\"https://www.royalroad.com/fiction/20202/agents-of-dawn\">Agents of Dawn (older draft) — Royal Road</a>: <a href=\"https://www.royalroad.com/fiction/20202/agents-of-dawnunder-rewrite/chapter/1167162/prologue\">Prologue</a>, <a href=\"https://www.royalroad.com/fiction/20202/agents-of-dawnunder-rewrite/chapter/1184749/lagiel-lenorychapter-11\">Chapter 1.1</a>, <a href=\"https://www.royalroad.com/fiction/20202/agents-of-dawnunder-rewrite/chapter/1193948/lagiel-lenorychapter-12\">Chapter 1.2</a></li>\n<li>Agents of Dawn project notes and rules docs (Gods, Magic system, Races, Skills)</li>\n</ul>"
+   },
+   "sort": 1000000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  }
+ ],
+ "folder": null,
+ "sort": 100000,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

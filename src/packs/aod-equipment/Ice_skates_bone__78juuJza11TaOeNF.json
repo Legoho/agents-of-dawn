@@ -1,0 +1,29 @@
+{
+ "_id": "78juuJza11TaOeNF",
+ "_key": "!items!78juuJza11TaOeNF",
+ "name": "Ice skates (bone)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 sp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> Speed 40 ft on ice; Acrobatics to stop</p>"
+  },
+  "price": 0.5,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 108,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

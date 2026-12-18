@@ -1,0 +1,29 @@
+{
+ "_id": "mrfoaswpmRAhFb80",
+ "_key": "!items!mrfoaswpmRAhFb80",
+ "name": "Wound-curse III",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Touch deals 3d8 + CL (max +15) [inflict serious wounds]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> Children</p>"
+  },
+  "level": 3
+ },
+ "folder": "iG0B9rJo8uAVtY5s",
+ "sort": 57,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "children",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

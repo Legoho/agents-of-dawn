@@ -1,0 +1,29 @@
+{
+ "_id": "eOGq6Sn4hOYrPkWv",
+ "_key": "!items!eOGq6Sn4hOYrPkWv",
+ "name": "Winter-cloak",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Comfortable in cold or heat down to −50 °F and up to 140 °F for a day [endure elements]</p><p><strong>Lists:</strong> G W · O1</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 1
+ },
+ "folder": "wJjADTJM5jPsSMPW",
+ "sort": 23,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · O1",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

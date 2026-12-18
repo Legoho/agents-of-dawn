@@ -1,0 +1,29 @@
+{
+ "_id": "GgJ0JIpgdG32hvaU",
+ "_key": "!items!GgJ0JIpgdG32hvaU",
+ "name": "Oarsman for a voyage",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp per week</p><p><strong>Notes:</strong> Plus a share of plunder</p>"
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 260,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

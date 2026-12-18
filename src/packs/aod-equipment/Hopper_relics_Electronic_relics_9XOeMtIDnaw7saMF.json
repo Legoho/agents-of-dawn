@@ -1,0 +1,16 @@
+{
+ "_id": "9XOeMtIDnaw7saMF",
+ "_key": "!folders!9XOeMtIDnaw7saMF",
+ "name": "Hopper relics — Electronic relics",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 327,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

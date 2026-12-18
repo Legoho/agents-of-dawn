@@ -1,0 +1,31 @@
+{
+ "_id": "1E6HBiobXfixwork",
+ "_key": "!items!1E6HBiobXfixwork",
+ "name": "Steam wagon",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>3,000 gp. 40 ft; carries 3 tons; burns a day's coal or wood. Tech: Tier 2 (Rune-engines, steam) · Engineering DC 22 · steam</p>"
+  },
+  "price": 3000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "p4lRmlZtz95BtL65",
+ "sort": 294,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Land vehicles",
+   "tech": "Tier 2 (Rune-engines, steam) · Engineering DC 22 · steam",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "pzwRPs033jIoNSy3",
+ "_key": "!items!pzwRPs033jIoNSy3",
+ "name": "Shield Slam",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Shields</em></p><p><strong>Prerequisites:</strong> Shield-Bash Mastery, Improved Bull Rush, BAB +6</p><p><strong>Benefit:</strong> When your shield bash hits, make a free bull rush against that foe without provoking</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 660,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Shields"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

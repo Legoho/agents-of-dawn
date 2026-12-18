@@ -1,0 +1,27 @@
+{
+ "_id": "CrHt0s0I3T6SFfwW",
+ "_key": "!items!CrHt0s0I3T6SFfwW",
+ "name": "Lawspeaker",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Skills and lore</em></p><p><strong>Prerequisites:</strong> Int 13</p><p><strong>Benefit:</strong> +2 on Diplomacy and Knowledge (local, nobility); you can recite the law of any Thing you have attended. At a Thing or a trial, once per session, reroll one Diplomacy check</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 160,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Skills and lore"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

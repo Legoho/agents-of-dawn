@@ -1,0 +1,29 @@
+{
+ "_id": "ji52gMjXU4BCiWOR",
+ "_key": "!items!ji52gMjXU4BCiWOR",
+ "name": "Wergild for a slain freeman",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 100–200 gp</p><p><strong>Notes:</strong> Paid at the Thing to end a feud; triple for a jarl's man</p>"
+  },
+  "price": 200.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 267,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

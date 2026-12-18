@@ -1,0 +1,29 @@
+{
+ "_id": "e1i2uQA16tgGP3TL",
+ "_key": "!items!e1i2uQA16tgGP3TL",
+ "name": "Wholly returned",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Raise one creature dead up to 10 years / level with no body needed; Hel names a Price [true resurrection]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> Council</p>"
+  },
+  "level": 9
+ },
+ "folder": "3rFBx1BXClErYQgM",
+ "sort": 126,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "council",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

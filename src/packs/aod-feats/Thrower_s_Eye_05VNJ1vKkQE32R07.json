@@ -1,0 +1,27 @@
+{
+ "_id": "05VNJ1vKkQE32R07",
+ "_key": "!items!05VNJ1vKkQE32R07",
+ "name": "Thrower's Eye",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Casters together</em></p><p><strong>Prerequisites:</strong> Runic caster or BAB +1</p><p><strong>Benefit:</strong> When a partner can see the target, your rune-stones and thrown weapons gain +2 to hit, and a missed stone scatters only 1 square</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1460,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Casters together"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

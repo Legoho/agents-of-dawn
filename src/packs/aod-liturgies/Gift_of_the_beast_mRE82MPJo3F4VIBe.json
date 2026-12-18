@@ -1,0 +1,29 @@
+{
+ "_id": "mRE82MPJo3F4VIBe",
+ "_key": "!items!mRE82MPJo3F4VIBe",
+ "name": "Gift of the beast",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> +4 Strength, Dexterity or Constitution for 1 min / level [bull's strength etc.]</p><p><strong>Lists:</strong> G W · O2 · S2</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 2
+ },
+ "folder": "IL98nTKCnhekPSBl",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · O2 · S2",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

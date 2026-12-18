@@ -1,0 +1,27 @@
+{
+ "_id": "bEm0kWJzNPzXehgf",
+ "_key": "!items!bEm0kWJzNPzXehgf",
+ "name": "Quick Recipes",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Runic</em></p><p><strong>Prerequisites:</strong> Runic caster, CL 5</p><p><strong>Benefit:</strong> Testing a new recipe for the runebook takes half a day and half the material cost</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 320,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Runic"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

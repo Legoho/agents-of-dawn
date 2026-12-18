@@ -1,0 +1,28 @@
+{
+ "_id": "R8t9Towc0oS9hVci",
+ "_key": "!items!R8t9Towc0oS9hVci",
+ "name": "Thunder-clap",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Thor (Midgard's Warder).</em></p><p><strong>Effect:</strong> A peal of thunder heard a mile away; creatures in 10 ft are deafened 1 round (Fort negates)</p>"
+  },
+  "level": 0
+ },
+ "folder": "cbAukGaBobAF3YPR",
+ "sort": 132,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "thor",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

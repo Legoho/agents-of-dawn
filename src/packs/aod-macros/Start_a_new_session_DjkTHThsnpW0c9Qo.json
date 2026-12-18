@@ -1,0 +1,21 @@
+{
+ "_id": "DjkTHThsnpW0c9Qo",
+ "_key": "!macros!DjkTHThsnpW0c9Qo",
+ "name": "Start a new session",
+ "type": "script",
+ "img": "icons/sundries/flags/banner-flag-white.webp",
+ "command": "// GM: reset every player character's Glory to 1 (+1 for a Scar of honour).\ngame.agentsOfDawn.newSession();",
+ "scope": "global",
+ "folder": null,
+ "sort": 2000,
+ "author": null,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

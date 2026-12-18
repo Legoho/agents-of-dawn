@@ -1,0 +1,29 @@
+{
+ "_id": "bYi2SP2SKF4XbwN4",
+ "_key": "!items!bYi2SP2SKF4XbwN4",
+ "name": "Blessing of the host",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Allies in 50 ft gain +1 on attacks and on saves against fear [bless]</p><p><strong>Lists:</strong> G · O1 · S1</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 1
+ },
+ "folder": "wJjADTJM5jPsSMPW",
+ "sort": 11,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G · O1 · S1",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

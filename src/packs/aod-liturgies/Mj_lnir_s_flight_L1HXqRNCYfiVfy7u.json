@@ -1,0 +1,28 @@
+{
+ "_id": "L1HXqRNCYfiVfy7u",
+ "_key": "!items!L1HXqRNCYfiVfy7u",
+ "name": "Mjölnir's flight",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Thor (Midgard's Warder).</em></p><p><strong>Effect:</strong> A thrown hammer of lightning deals 10d6 to one target and returns</p>"
+  },
+  "level": 5
+ },
+ "folder": "cbAukGaBobAF3YPR",
+ "sort": 135,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "thor",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

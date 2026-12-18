@@ -1,0 +1,28 @@
+{
+ "_id": "6R9Mxmlzj3JdBIjQ",
+ "_key": "!items!6R9Mxmlzj3JdBIjQ",
+ "name": "Breidablik's peace",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Balder (the Shining).</em></p><p><strong>Effect:</strong> No one in 30 ft can attack for 1 round / level (Will negates; attacking ends it for that creature)</p>"
+  },
+  "level": 4
+ },
+ "folder": "Ja3Ms90CHtVBrNdK",
+ "sort": 171,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "balder",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

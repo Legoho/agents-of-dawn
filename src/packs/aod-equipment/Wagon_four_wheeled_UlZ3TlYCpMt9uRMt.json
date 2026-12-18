@@ -1,0 +1,29 @@
+{
+ "_id": "UlZ3TlYCpMt9uRMt",
+ "_key": "!items!UlZ3TlYCpMt9uRMt",
+ "name": "Wagon, four-wheeled",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 35 gp</p><p><strong>Speed:</strong> 30 ft</p><p><strong>Notes:</strong> 2,000 lb load</p>"
+  },
+  "price": 35.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "p4lRmlZtz95BtL65",
+ "sort": 291,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Land vehicles"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

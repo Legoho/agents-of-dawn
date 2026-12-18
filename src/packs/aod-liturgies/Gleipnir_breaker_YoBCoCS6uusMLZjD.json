@@ -1,0 +1,28 @@
+{
+ "_id": "YoBCoCS6uusMLZjD",
+ "_key": "!items!YoBCoCS6uusMLZjD",
+ "name": "Gleipnir-breaker",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Fenrir (the Bound Wolf).</em></p><p><strong>Effect:</strong> Every chain, lock and binding in 60 ft breaks; magical bindings need a CL check</p>"
+  },
+  "level": 5
+ },
+ "folder": "FLoXK8Jo2P79YBB9",
+ "sort": 178,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "fenrir",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

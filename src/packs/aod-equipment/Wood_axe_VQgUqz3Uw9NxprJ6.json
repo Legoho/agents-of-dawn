@@ -1,0 +1,30 @@
+{
+ "_id": "VQgUqz3Uw9NxprJ6",
+ "_key": "!items!VQgUqz3Uw9NxprJ6",
+ "name": "Wood-axe",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 3 gp</p><p><strong>Damage:</strong> 1d6</p><p><strong>Crit:</strong> ×3</p><p><strong>Weight:</strong> 4 lb</p><p><strong>Type:</strong> S</p><p><strong>Traits:</strong> Splitting</p>"
+  },
+  "subType": "simple",
+  "price": 3.0,
+  "weight": {
+   "value": 4.0
+  }
+ },
+ "folder": "XtIpcSyrodOyicaH",
+ "sort": 3,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Simple weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

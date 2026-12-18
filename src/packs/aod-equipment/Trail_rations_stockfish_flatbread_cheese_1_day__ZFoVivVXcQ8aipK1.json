@@ -1,0 +1,29 @@
+{
+ "_id": "ZFoVivVXcQ8aipK1",
+ "_key": "!items!ZFoVivVXcQ8aipK1",
+ "name": "Trail rations (stockfish, flatbread, cheese, 1 day)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 sp</p><p><strong>Notes:</strong> Keeps a month</p>"
+  },
+  "price": 0.5,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "Lc3DAxBS8aFbFAim",
+ "sort": 244,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Food and drink"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

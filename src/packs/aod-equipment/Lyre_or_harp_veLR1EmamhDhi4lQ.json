@@ -1,0 +1,29 @@
+{
+ "_id": "veLR1EmamhDhi4lQ",
+ "_key": "!items!veLR1EmamhDhi4lQ",
+ "name": "Lyre or harp",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 20 gp</p><p><strong>Weight:</strong> 3 lb</p><p><strong>Notes:</strong> Proper kit for Perform (string)</p>"
+  },
+  "price": 20.0,
+  "weight": {
+   "value": 3.0
+  }
+ },
+ "folder": "ofdCsJnXwjxomwo2",
+ "sort": 167,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Craft and trade tools"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

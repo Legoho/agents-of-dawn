@@ -1,0 +1,16 @@
+{
+ "_id": "ofdCsJnXwjxomwo2",
+ "_key": "!folders!ofdCsJnXwjxomwo2",
+ "name": "Tools, kits and magic supplies — Craft and trade tools",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 155,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

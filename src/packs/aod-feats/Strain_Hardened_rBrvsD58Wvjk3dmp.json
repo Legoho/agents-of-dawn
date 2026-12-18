@@ -1,0 +1,27 @@
+{
+ "_id": "rBrvsD58Wvjk3dmp",
+ "_key": "!items!rBrvsD58Wvjk3dmp",
+ "name": "Strain-Hardened",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Name</em></p><p><strong>Prerequisites:</strong> Con 13, Name caster</p><p><strong>Benefit:</strong> Each stage of Strain sickness starts 1 Strain later (headache at 4, fever at 7, high fever at 10, delirium at 13). The Surge die is unchanged</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 350,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Name"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

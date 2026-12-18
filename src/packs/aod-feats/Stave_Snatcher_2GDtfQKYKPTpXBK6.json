@@ -1,0 +1,27 @@
+{
+ "_id": "2GDtfQKYKPTpXBK6",
+ "_key": "!items!2GDtfQKYKPTpXBK6",
+ "name": "Stave-Snatcher",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Fighting casters</em></p><p><strong>Prerequisites:</strong> Improved Seize, BAB +4</p><p><strong>Benefit:</strong> Once per round, when you hit a creature in melee, make a free seize against a stave, stone or tablet it carries</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 1040,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Fighting casters"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

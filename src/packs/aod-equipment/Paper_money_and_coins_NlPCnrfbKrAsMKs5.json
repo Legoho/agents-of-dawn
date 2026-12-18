@@ -1,0 +1,31 @@
+{
+ "_id": "NlPCnrfbKrAsMKs5",
+ "_key": "!items!NlPCnrfbKrAsMKs5",
+ "name": "Paper money and coins",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>1 gp a handful, as curiosities. Coins melt as metal. Copy: none needed</p>"
+  },
+  "price": 1.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ojBd6gQfdrmq6pAs",
+ "sort": 322,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Pocket relics",
+   "tech": null,
+   "copy": "none needed"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

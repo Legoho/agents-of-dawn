@@ -1,0 +1,29 @@
+{
+ "_id": "2eT9mb2vp5c5Kr1S",
+ "_key": "!items!2eT9mb2vp5c5Kr1S",
+ "name": "War hound (elkhound or wolfhound)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 75 gp</p><p><strong>Speed:</strong> 40 ft</p><p><strong>Notes:</strong> Fights; trip attack</p>"
+  },
+  "price": 75.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "uLdgjMCDMZ9c1s7k",
+ "sort": 281,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Mounts and animals"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

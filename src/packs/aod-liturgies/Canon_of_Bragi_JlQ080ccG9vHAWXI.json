@@ -1,0 +1,16 @@
+{
+ "_id": "JlQ080ccG9vHAWXI",
+ "_key": "!folders!JlQ080ccG9vHAWXI",
+ "name": "Canon of Bragi",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 107,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "AWP0FaeWdMCb15bv",
+ "_key": "!items!AWP0FaeWdMCb15bv",
+ "name": "Coils of the deep",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Jörmungandr (the World-Serpent).</em></p><p><strong>Effect:</strong> A ring 60 ft across; no one can leave it without a Strength check against the save DC</p>"
+  },
+  "level": 4
+ },
+ "folder": "32K59GydU3CyEei6",
+ "sort": 182,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "jormungandr",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

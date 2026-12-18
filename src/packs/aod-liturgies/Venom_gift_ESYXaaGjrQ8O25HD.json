@@ -1,0 +1,28 @@
+{
+ "_id": "ESYXaaGjrQ8O25HD",
+ "_key": "!items!ESYXaaGjrQ8O25HD",
+ "name": "Venom-gift",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Jörmungandr (the World-Serpent).</em></p><p><strong>Effect:</strong> One weapon is poisoned for 3 hits (Fort or 1d3 Con)</p>"
+  },
+  "level": 2
+ },
+ "folder": "32K59GydU3CyEei6",
+ "sort": 181,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "jormungandr",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

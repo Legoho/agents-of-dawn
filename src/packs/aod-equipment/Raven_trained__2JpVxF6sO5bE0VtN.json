@@ -1,0 +1,29 @@
+{
+ "_id": "2JpVxF6sO5bE0VtN",
+ "_key": "!items!2JpVxF6sO5bE0VtN",
+ "name": "Raven (trained)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 50 gp</p><p><strong>Speed:</strong> fly 40 ft</p><p><strong>Notes:</strong> Carries short messages between two known places; Council priests prize them</p>"
+  },
+  "price": 50.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "uLdgjMCDMZ9c1s7k",
+ "sort": 283,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Mounts and animals"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

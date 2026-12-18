@@ -1,0 +1,31 @@
+{
+ "_id": "ntxhTaqOEQd037q9",
+ "_key": "!items!ntxhTaqOEQd037q9",
+ "name": "Laudanum (1 dose)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>10 gp. Ignore Wound penalties for 4 hours; Fort DC 12 or fatigued. Addictive after 3 doses in a week. Tech: Tier 1 (Forge-dawn, distillation) · Science DC 18 · fire</p>"
+  },
+  "price": 10.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "njiwSlA35fj6AuUf",
+ "sort": 219,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made medicine and chemistry",
+   "tech": "Tier 1 (Forge-dawn, distillation) · Science DC 18 · fire",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

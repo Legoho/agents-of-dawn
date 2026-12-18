@@ -1,0 +1,31 @@
+{
+ "_id": "TZqu0lK8uRMG8sZp",
+ "_key": "!items!TZqu0lK8uRMG8sZp",
+ "name": "Weave-sap tonic",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>200 gp. Heals 1d8 hp and removes the fatigued condition; drawn from the World Tree's own roots. Tech: Tier 4 (Weave of Yggdrasil) · Rites DC 25 with Science 1+ rank · the Weave</p>"
+  },
+  "price": 200.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "njiwSlA35fj6AuUf",
+ "sort": 230,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made medicine and chemistry",
+   "tech": "Tier 4 (Weave of Yggdrasil) · Rites DC 25 with Science 1+ rank · the Weave",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

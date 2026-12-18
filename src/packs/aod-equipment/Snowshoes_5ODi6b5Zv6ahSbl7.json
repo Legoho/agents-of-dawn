@@ -1,0 +1,29 @@
+{
+ "_id": "5ODi6b5Zv6ahSbl7",
+ "_key": "!items!5ODi6b5Zv6ahSbl7",
+ "name": "Snowshoes",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 gp</p><p><strong>Weight:</strong> 4 lb</p><p><strong>Notes:</strong> Ignore deep-snow difficult terrain</p>"
+  },
+  "price": 1.0,
+  "weight": {
+   "value": 4.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 107,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "xELLps1LCVdoHou7",
+ "_key": "!items!xELLps1LCVdoHou7",
+ "name": "Weapon Focus",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Weapons and style</em></p><p><strong>Prerequisites:</strong> Proficiency with the weapon, BAB +1</p><p><strong>Benefit:</strong> +1 on attacks with one weapon</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 680,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Weapons and style"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

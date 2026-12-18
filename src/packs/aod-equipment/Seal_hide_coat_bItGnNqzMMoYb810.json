@@ -1,0 +1,35 @@
+{
+ "_id": "bItGnNqzMMoYb810",
+ "_key": "!items!bItGnNqzMMoYb810",
+ "name": "Seal-hide coat",
+ "type": "equipment",
+ "img": "icons/equipment/chest/breastplate-scale-grey.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 20 gp</p><p><strong>Category:</strong> Light</p><p><strong>AC:</strong> +2</p><p><strong>Max Dex:</strong> +6</p><p><strong>ACP:</strong> −1</p><p><strong>Speed:</strong> 30 ft</p><p><strong>Weight:</strong> 12 lb</p>"
+  },
+  "subType": "armor",
+  "armor": {
+   "value": 2,
+   "dex": 6,
+   "acp": 1
+  },
+  "price": 20.0,
+  "weight": {
+   "value": 12.0
+  }
+ },
+ "folder": "ZFzzIcRMgt1vC6sm",
+ "sort": 57,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Armour"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "rxs0nPvW4wGlUr8i",
+ "_key": "!items!rxs0nPvW4wGlUr8i",
+ "name": "Yarrow poultice",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 sp</p><p><strong>Notes:</strong> +2 Healing to stop bleeding; stabilises a dying character on a DC 10 Healing check</p>"
+  },
+  "price": 0.2,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "BIN7MmF4P8EZ6Vw6",
+ "sort": 201,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age remedies and substances"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

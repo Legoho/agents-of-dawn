@@ -1,0 +1,27 @@
+{
+ "_id": "KAMfua8P1CiY6zvQ",
+ "_key": "!items!KAMfua8P1CiY6zvQ",
+ "name": "Greater Spell Focus",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Any caster</em></p><p><strong>Prerequisites:</strong> Spell Focus, CL 7</p><p><strong>Benefit:</strong> +1 more on the same focus</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 460,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Any caster"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

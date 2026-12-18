@@ -1,0 +1,27 @@
+{
+ "_id": "YEm0gxbD1Polmn90",
+ "_key": "!items!YEm0gxbD1Polmn90",
+ "name": "Knife in the Clinch",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Weapons and style</em></p><p><strong>Prerequisites:</strong> Glíma</p><p><strong>Benefit:</strong> While grappling, attack with a light weapon with no grapple penalty</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 810,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Weapons and style"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

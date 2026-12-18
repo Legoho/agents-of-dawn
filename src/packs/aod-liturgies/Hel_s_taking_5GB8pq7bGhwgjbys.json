@@ -1,0 +1,29 @@
+{
+ "_id": "5GB8pq7bGhwgjbys",
+ "_key": "!items!5GB8pq7bGhwgjbys",
+ "name": "Hel's taking",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> One creature dies (Fort: 10d6 instead) [destruction]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> Children</p>"
+  },
+  "level": 7
+ },
+ "folder": "Et2VX0Ro1g8Du3O2",
+ "sort": 100,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "children",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

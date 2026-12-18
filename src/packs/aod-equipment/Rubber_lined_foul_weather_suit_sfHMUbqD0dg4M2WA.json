@@ -1,0 +1,31 @@
+{
+ "_id": "sfHMUbqD0dg4M2WA",
+ "_key": "!items!sfHMUbqD0dg4M2WA",
+ "name": "Rubber-lined foul-weather suit",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>50 gp; Light; +1 AC; Max Dex +6; ACP −1; resist cold 2; keeps a swimmer dry for an hour. Tech: Tier 2 (Rune-engines) · Science DC 18 · none</p>"
+  },
+  "price": 50.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "sOr8YFjHwSbXZB96",
+ "sort": 74,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made armour",
+   "tech": "Tier 2 (Rune-engines) · Science DC 18 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

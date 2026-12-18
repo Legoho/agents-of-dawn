@@ -1,0 +1,32 @@
+{
+ "_id": "O9LQTmZq43BlftAd",
+ "_key": "!items!O9LQTmZq43BlftAd",
+ "name": "Spring-loaded seax",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>25 gp; 1d4; 19–20/×2; 1 lb; P. Draw and attack as one standard action; Concealable. Tech: Tier 1 (Forge-dawn, clockwork) · Engineering DC 15 · spring</p><p><em>Built and sold normally where the local tier is at least the listed tier; elsewhere see the tier gate.</em></p>"
+  },
+  "price": 25.0,
+  "weight": {
+   "value": 1.0
+  },
+  "subType": "exotic"
+ },
+ "folder": "GYSkNfBQuKb7jtz3",
+ "sort": 34,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made weapons",
+   "tech": "Tier 1 (Forge-dawn, clockwork) · Engineering DC 15 · spring",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

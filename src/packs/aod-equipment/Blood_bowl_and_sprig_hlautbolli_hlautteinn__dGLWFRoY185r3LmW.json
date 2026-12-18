@@ -1,0 +1,29 @@
+{
+ "_id": "dGLWFRoY185r3LmW",
+ "_key": "!items!dGLWFRoY185r3LmW",
+ "name": "Blood bowl and sprig (hlautbolli, hlautteinn)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 10 gp</p><p><strong>Weight:</strong> 2 lb</p><p><strong>Notes:</strong> Needed to lead a blót; +2 Rites for the rite</p>"
+  },
+  "price": 10.0,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "x4CCfm9dLm4SJHOx",
+ "sort": 184,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Divine magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

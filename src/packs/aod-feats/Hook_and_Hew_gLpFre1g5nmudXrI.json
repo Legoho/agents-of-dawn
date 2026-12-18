@@ -1,0 +1,27 @@
+{
+ "_id": "gLpFre1g5nmudXrI",
+ "_key": "!items!gLpFre1g5nmudXrI",
+ "name": "Hook and Hew",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Weapons and style</em></p><p><strong>Prerequisites:</strong> Two-Weapon Fighting, BAB +4</p><p><strong>Benefit:</strong> When both weapons hit one foe in a round and one is Hooking, make a free trip, disarm or shield-pull against it</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 780,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Weapons and style"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

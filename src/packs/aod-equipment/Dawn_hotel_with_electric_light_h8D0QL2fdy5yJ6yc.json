@@ -1,0 +1,29 @@
+{
+ "_id": "h8D0QL2fdy5yJ6yc",
+ "_key": "!items!h8D0QL2fdy5yJ6yc",
+ "name": "Dawn hotel with electric light",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost per night:</strong> 3 gp</p><p><strong>Notes:</strong> Tech: Tier 3 (Lightning-age)</p>"
+  },
+  "price": 3.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "DNjbKDvN16pglgIB",
+ "sort": 258,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Lodging"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

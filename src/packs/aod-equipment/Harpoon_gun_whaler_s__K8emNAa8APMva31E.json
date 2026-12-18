@@ -1,0 +1,32 @@
+{
+ "_id": "K8emNAa8APMva31E",
+ "_key": "!items!K8emNAa8APMva31E",
+ "name": "Harpoon gun (whaler's)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>600 gp; 2d8; ×3; range 60 ft; 30 lb; mounted on a ship's rail or a tripod. Tech: Tier 2 (Rune-engines, gunpowder) · Engineering DC 20 · powder</p><p><em>Built and sold normally where the local tier is at least the listed tier; elsewhere see the tier gate.</em></p>"
+  },
+  "price": 600.0,
+  "weight": {
+   "value": 30.0
+  },
+  "subType": "exotic"
+ },
+ "folder": "GYSkNfBQuKb7jtz3",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made weapons",
+   "tech": "Tier 2 (Rune-engines, gunpowder) · Engineering DC 20 · powder",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

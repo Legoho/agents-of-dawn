@@ -1,0 +1,29 @@
+{
+ "_id": "qRIDOz3AKm7EV4Dk",
+ "_key": "!items!qRIDOz3AKm7EV4Dk",
+ "name": "Tent, leather (2 people)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 10 gp</p><p><strong>Weight:</strong> 20 lb</p>"
+  },
+  "price": 10.0,
+  "weight": {
+   "value": 20.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 94,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "5ysQQqZ4quiVgSWF",
+ "_key": "!items!5ysQQqZ4quiVgSWF",
+ "name": "X-ray plate apparatus",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>8,000 gp; a room. Find any hidden Wound, bone break or swallowed object; +5 Medicine to diagnose. Tech: Tier 3 (Lightning-age) · Electronics DC 28 · generator</p>"
+  },
+  "price": 8000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "njiwSlA35fj6AuUf",
+ "sort": 229,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made medicine and chemistry",
+   "tech": "Tier 3 (Lightning-age) · Electronics DC 28 · generator",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "LtNcHbRtNELdPpqi",
+ "_key": "!items!LtNcHbRtNELdPpqi",
+ "name": "God's indifference",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Spell resistance 12 + CL for 1 min / level [spell resistance]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 5
+ },
+ "folder": "4aUvQKzL76HKV55W",
+ "sort": 80,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "UQgzceh67lji22t7",
+ "_key": "!items!UQgzceh67lji22t7",
+ "name": "Ale, mug",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 4 cp</p>"
+  },
+  "price": 0.04,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "Lc3DAxBS8aFbFAim",
+ "sort": 248,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Food and drink"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "7JkWPomhLHh3EGrx",
+ "_key": "!items!7JkWPomhLHh3EGrx",
+ "name": "Hunting knife (stainless)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>30 gp. As a seax; never rusts. Copy: Tier 2 (machine tools)</p><p><em>Few hoppers were armed when they were taken. These are rare, and their ammunition is finite until the copy tier.</em></p>"
+  },
+  "price": 30.0,
+  "weight": {
+   "value": 0
+  },
+  "subType": "exotic"
+ },
+ "folder": "9BN3R0muf9Xg3DO7",
+ "sort": 351,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Weapon relics",
+   "tech": null,
+   "copy": "Tier 2 (machine tools)"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

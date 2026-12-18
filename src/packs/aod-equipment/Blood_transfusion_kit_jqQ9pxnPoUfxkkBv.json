@@ -1,0 +1,31 @@
+{
+ "_id": "jqQ9pxnPoUfxkkBv",
+ "_key": "!items!jqQ9pxnPoUfxkkBv",
+ "name": "Blood-transfusion kit",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>300 gp; 5 lb. Restores 2d8 hp to a dying patient on a DC 20 Medicine check; needs a matched donor. Tech: Tier 3 (Lightning-age) · Medicine DC 22 · none</p>"
+  },
+  "price": 300.0,
+  "weight": {
+   "value": 5.0
+  }
+ },
+ "folder": "njiwSlA35fj6AuUf",
+ "sort": 228,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made medicine and chemistry",
+   "tech": "Tier 3 (Lightning-age) · Medicine DC 22 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

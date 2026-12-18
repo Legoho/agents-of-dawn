@@ -1,0 +1,29 @@
+{
+ "_id": "4xoeKcqWY5V3d5WU",
+ "_key": "!items!4xoeKcqWY5V3d5WU",
+ "name": "Spangenhelm",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 10 gp</p><p><strong>Weight:</strong> 3 lb</p><p><strong>Effect:</strong> Ignore the first critical hit to the head each day (becomes a normal hit)</p>"
+  },
+  "price": 10.0,
+  "weight": {
+   "value": 3.0
+  }
+ },
+ "folder": "ZFzzIcRMgt1vC6sm",
+ "sort": 65,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Armour"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

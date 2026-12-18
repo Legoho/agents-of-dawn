@@ -1,0 +1,29 @@
+{
+ "_id": "taV6MoemURNokBO6",
+ "_key": "!items!taV6MoemURNokBO6",
+ "name": "Sea-chest",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 gp</p><p><strong>Weight:</strong> 25 lb</p><p><strong>Notes:</strong> Doubles as a rowing bench; lockable</p>"
+  },
+  "price": 5.0,
+  "weight": {
+   "value": 25.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 89,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

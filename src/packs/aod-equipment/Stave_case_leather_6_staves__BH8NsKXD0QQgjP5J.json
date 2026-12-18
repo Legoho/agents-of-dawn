@@ -1,0 +1,29 @@
+{
+ "_id": "BH8NsKXD0QQgjP5J",
+ "_key": "!items!BH8NsKXD0QQgjP5J",
+ "name": "Stave case (leather, 6 staves)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> Staves inside can't be seized individually; the case can</p>"
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "qLg3nELMCuC0xVG4",
+ "sort": 173,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Rune magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

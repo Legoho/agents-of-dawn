@@ -1,0 +1,16 @@
+{
+ "_id": "VS3P3EqMZ06Il4f6",
+ "_key": "!folders!VS3P3EqMZ06Il4f6",
+ "name": "Weapons — Martial weapons",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 12,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

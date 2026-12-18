@@ -1,0 +1,27 @@
+{
+ "_id": "DvGkKTW0FPoOHjIK",
+ "_key": "!items!DvGkKTW0FPoOHjIK",
+ "name": "Careful Carver",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Runic</em></p><p><strong>Prerequisites:</strong> Runic caster</p><p><strong>Benefit:</strong> +2 on Inscription checks (+4 at CL 10)</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 270,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Runic"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "0JADXkxX8u9xWXiX",
+ "_key": "!items!0JADXkxX8u9xWXiX",
+ "name": "Flint and steel (eldstál)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 gp</p><p><strong>Notes:</strong> Light a fire as a full-round action</p>"
+  },
+  "price": 1.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 100,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

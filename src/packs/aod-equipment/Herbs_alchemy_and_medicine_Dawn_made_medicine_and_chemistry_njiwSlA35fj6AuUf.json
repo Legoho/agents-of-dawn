@@ -1,0 +1,16 @@
+{
+ "_id": "njiwSlA35fj6AuUf",
+ "_key": "!folders!njiwSlA35fj6AuUf",
+ "name": "Herbs, alchemy and medicine — Dawn-made medicine and chemistry",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 218,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

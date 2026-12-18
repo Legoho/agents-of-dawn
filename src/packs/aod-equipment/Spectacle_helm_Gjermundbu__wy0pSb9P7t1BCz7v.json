@@ -1,0 +1,29 @@
+{
+ "_id": "wy0pSb9P7t1BCz7v",
+ "_key": "!items!wy0pSb9P7t1BCz7v",
+ "name": "Spectacle helm (Gjermundbu)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 30 gp</p><p><strong>Weight:</strong> 4 lb</p><p><strong>Effect:</strong> As spangenhelm; −2 Perception</p>"
+  },
+  "price": 30.0,
+  "weight": {
+   "value": 4.0
+  }
+ },
+ "folder": "ZFzzIcRMgt1vC6sm",
+ "sort": 66,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Armour"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

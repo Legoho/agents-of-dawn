@@ -1,0 +1,28 @@
+{
+ "_id": "QB0Ll8DrmgoSbhmh",
+ "_key": "!items!QB0Ll8DrmgoSbhmh",
+ "name": "Thing-peace",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Tyr (the One-Handed).</em></p><p><strong>Effect:</strong> Everyone within 30 ft hears the speaker clearly and knows a Thing is in session</p>"
+  },
+  "level": 0
+ },
+ "folder": "MTeR3PYEaM0J5wNq",
+ "sort": 143,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "tyr",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

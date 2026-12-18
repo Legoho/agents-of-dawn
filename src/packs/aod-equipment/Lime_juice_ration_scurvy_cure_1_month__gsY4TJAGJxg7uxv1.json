@@ -1,0 +1,31 @@
+{
+ "_id": "gsY4TJAGJxg7uxv1",
+ "_key": "!items!gsY4TJAGJxg7uxv1",
+ "name": "Lime-juice ration (scurvy cure, 1 month)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>3 gp. A crew that drinks it suffers no scurvy on long voyages. Tech: Tier 1 (Forge-dawn) · bought, not built; the know-how is the breakthrough · none</p>"
+  },
+  "price": 3.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "njiwSlA35fj6AuUf",
+ "sort": 220,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made medicine and chemistry",
+   "tech": "Tier 1 (Forge-dawn) · bought, not built; the know-how is the breakthrough · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

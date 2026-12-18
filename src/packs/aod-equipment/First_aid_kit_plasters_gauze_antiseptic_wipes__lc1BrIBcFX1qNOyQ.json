@@ -1,0 +1,31 @@
+{
+ "_id": "lc1BrIBcFX1qNOyQ",
+ "_key": "!items!lc1BrIBcFX1qNOyQ",
+ "name": "First-aid kit (plasters, gauze, antiseptic wipes)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>100 gp. Proper kit for Medicine; 10 uses. Copy: Tier 1 (antiseptic kit)</p>"
+  },
+  "price": 100.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "mqY61dGp3cTZhdrA",
+ "sort": 340,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Medical relics",
+   "tech": null,
+   "copy": "Tier 1 (antiseptic kit)"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

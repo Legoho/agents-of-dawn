@@ -1,0 +1,29 @@
+{
+ "_id": "A4NWhJSrTWwUke0f",
+ "_key": "!items!A4NWhJSrTWwUke0f",
+ "name": "Healer's satchel (moss, linen, splints, herbs)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 10 gp</p><p><strong>Weight:</strong> 3 lb</p><p><strong>Notes:</strong> Proper kit for Healing; 10 uses</p>"
+  },
+  "price": 10.0,
+  "weight": {
+   "value": 3.0
+  }
+ },
+ "folder": "ofdCsJnXwjxomwo2",
+ "sort": 166,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Craft and trade tools"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

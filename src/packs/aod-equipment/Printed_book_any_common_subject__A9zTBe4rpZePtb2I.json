@@ -1,0 +1,31 @@
+{
+ "_id": "A9zTBe4rpZePtb2I",
+ "_key": "!items!A9zTBe4rpZePtb2I",
+ "name": "Printed book (any common subject)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>5 gp. A Saga-born reader learning a modern skill from it halves the teacher's time for that skill (to 2 weeks). Tech: Tier 2 (Rune-engines, printing press) · bought, not built · none</p>"
+  },
+  "price": 5.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 144,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 2 (Rune-engines, printing press) · bought, not built · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

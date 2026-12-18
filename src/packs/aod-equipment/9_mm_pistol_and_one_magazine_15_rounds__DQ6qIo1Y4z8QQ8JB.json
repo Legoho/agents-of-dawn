@@ -1,0 +1,32 @@
+{
+ "_id": "DQ6qIo1Y4z8QQ8JB",
+ "_key": "!items!DQ6qIo1Y4z8QQ8JB",
+ "name": "9 mm pistol and one magazine (15 rounds)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p>10,000 gp. 2d6; ×3; range 30 ft. Each round fired is gone forever until Tier 3 cartridges exist. Copy: Tier 3 (Lightning-age); Tier 2 for a flintlock pistol</p><p><em>Few hoppers were armed when they were taken. These are rare, and their ammunition is finite until the copy tier.</em></p>"
+  },
+  "price": 10000.0,
+  "weight": {
+   "value": 0
+  },
+  "subType": "exotic"
+ },
+ "folder": "9BN3R0muf9Xg3DO7",
+ "sort": 348,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Weapon relics",
+   "tech": null,
+   "copy": "Tier 3 (Lightning-age); Tier 2 for a flintlock pistol"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

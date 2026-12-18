@@ -1,0 +1,29 @@
+{
+ "_id": "GNcNGwB1vl1OHlp1",
+ "_key": "!items!GNcNGwB1vl1OHlp1",
+ "name": "Metal cartridges (20)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 20 gp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> Tech: Tier 3 · Engineering DC 20</p>"
+  },
+  "price": 20.0,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "vLugInkU5rgIcZLw",
+ "sort": 54,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ammunition"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

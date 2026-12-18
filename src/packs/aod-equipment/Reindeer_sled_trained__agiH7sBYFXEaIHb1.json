@@ -1,0 +1,29 @@
+{
+ "_id": "agiH7sBYFXEaIHb1",
+ "_key": "!items!agiH7sBYFXEaIHb1",
+ "name": "Reindeer (sled-trained)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 25 gp</p><p><strong>Speed:</strong> 40 ft</p><p><strong>Notes:</strong> Pulls a sled over snow at full speed</p>"
+  },
+  "price": 25.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "uLdgjMCDMZ9c1s7k",
+ "sort": 279,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Mounts and animals"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

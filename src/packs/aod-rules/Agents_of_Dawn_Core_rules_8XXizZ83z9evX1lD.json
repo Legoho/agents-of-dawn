@@ -1,0 +1,204 @@
+{
+ "_id": "8XXizZ83z9evX1lD",
+ "_key": "!journal!8XXizZ83z9evX1lD",
+ "name": "Agents of Dawn — Core rules",
+ "pages": [
+  {
+   "_id": "O2d8wM4rjLrrvs4c",
+   "_key": "!journal.pages!8XXizZ83z9evX1lD.O2d8wM4rjLrrvs4c",
+   "name": "How the core rules work",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Agents of Dawn is a d20 game built on the Pathfinder 1st Edition (PF1e) chassis. Where this doc is silent, use the PF1e Core Rulebook rule, then adjust it by the Agents of Dawn docs.</p>\n<p>Three changes run through every doc:</p>\n<ul>\n<li><strong>Degrees of success</strong> from PF2e replace confirmation rolls and most pass/fail checks.</li>\n<li><strong>Alignment</strong> measures temperament, not morality. There is no good or evil and no law or chaos. The two axes are Bold–Wary and Cunning–Forthright.</li>\n<li><strong>Saga resources</strong> (Glory, Strain, Favor, Wounds) sit beside hit points and spell slots.</li>\n</ul>\n<p>The other docs fill in the detail: Magic system, Combat system, Classes, Feats, Races, Skills, Backgrounds, Item creation, Equipment, Gods and Spell lists. When a specific doc conflicts with this one, the specific doc wins.</p>"
+   },
+   "sort": 200000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "U421FEOW5VFjaS7o",
+   "_key": "!journal.pages!8XXizZ83z9evX1lD.U421FEOW5VFjaS7o",
+   "name": "The core mechanic",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Roll a d20, add modifiers, and compare the total to a target number: a Difficulty Class (DC) or an Armour Class (AC). Meet or beat it to succeed.</p>\n<h3>Degrees of success</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Result</th>\n<th>Degree</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Beat the DC by 10 or more</td>\n<td>Critical success</td>\n</tr>\n<tr>\n<td>Meet or beat the DC</td>\n<td>Success</td>\n</tr>\n<tr>\n<td>Miss the DC by 1–9</td>\n<td>Failure</td>\n</tr>\n<tr>\n<td>Miss the DC by 10 or more</td>\n<td>Critical failure</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li><strong>Natural 20:</strong> improves the result by one degree. On attack rolls it always hits.</li>\n<li><strong>Natural 1:</strong> worsens the result by one degree. On attack rolls it always misses.</li>\n<li><strong>Threat range:</strong> on attacks, a natural roll in the weapon's threat range improves a hit by one degree (Combat system doc).</li>\n<li>Checks with no listed critical effect treat a critical success as a success and a critical failure as a failure.</li>\n</ul>\n<h3>Typical DCs</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Task</th>\n<th>DC</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Very easy</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Easy</td>\n<td>5</td>\n</tr>\n<tr>\n<td>Average</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Tough</td>\n<td>15</td>\n</tr>\n<tr>\n<td>Challenging</td>\n<td>20</td>\n</tr>\n<tr>\n<td>Formidable</td>\n<td>25</td>\n</tr>\n<tr>\n<td>Heroic</td>\n<td>30</td>\n</tr>\n<tr>\n<td>Nearly impossible</td>\n<td>40</td>\n</tr>\n</tbody>\n</table>\n<h3>Taking 10 and taking 20</h3>\n<ul>\n<li><strong>Take 10:</strong> when not threatened or distracted, treat the d20 as a 10. The result can be a success but never a critical success.</li>\n<li><strong>Take 20:</strong> when you have 20 times the normal time and failure has no cost, treat the d20 as a 20. It cannot be used for saves, attacks, Inscription, Surge or Petition rolls, or anything that earns Glory.</li>\n</ul>\n<h3>Rounding and multiplying</h3>\n<ul>\n<li>Round fractions down unless a rule says otherwise. A minimum of 1 applies to damage.</li>\n<li>Two multipliers add as PF1e: ×2 and ×2 is ×3, not ×4.</li>\n</ul>\n<h3>Bonuses and penalties</h3>\n<p>Bonuses of the same type do not stack: use the highest. Untyped bonuses, dodge bonuses and circumstance bonuses from different sources stack. Penalties always stack unless they come from the same source.</p>\n<p>Bonus types: ability, alchemical, armour, circumstance, competence, deflection, dodge, enhancement, inherent, insight, luck, morale, natural armour, profane, racial, resistance, sacred, shield, size, trait. <strong>Profane</strong> comes from the Children of the End, <strong>sacred</strong> from the Asgardian Council and the Wanderers; neither cancels the other.</p>"
+   },
+   "sort": 300000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "5aqzEo4xt9je54hI",
+   "_key": "!journal.pages!8XXizZ83z9evX1lD.5aqzEo4xt9je54hI",
+   "name": "Ability scores",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Every character has the six PF1e abilities. The modifier is (score − 10) ÷ 2, rounded down: 10–11 is +0, 12–13 is +1, 8–9 is −1.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Ability</th>\n<th>Governs</th>\n<th>Casting tradition</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Strength (Str)</td>\n<td>Melee attacks and damage, CMB, carrying</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Dexterity (Dex)</td>\n<td>AC, ranged attacks, Reflex, initiative</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Constitution (Con)</td>\n<td>Hit points, Fortitude</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Intelligence (Int)</td>\n<td>Skill ranks, knowledge</td>\n<td>Runic magic</td>\n</tr>\n<tr>\n<td>Wisdom (Wis)</td>\n<td>Will, perception</td>\n<td>Name magic</td>\n</tr>\n<tr>\n<td>Charisma (Cha)</td>\n<td>Social skills, racial gifts</td>\n<td>Divine magic</td>\n</tr>\n</tbody>\n</table>\n<h3>Generating scores</h3>\n<p><strong>Point buy (default).</strong> All scores start at 10. Spend points from the budget; scores may not go below 7 or above 18 before racial adjustments.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Score</th>\n<th>7</th>\n<th>8</th>\n<th>9</th>\n<th>10</th>\n<th>11</th>\n<th>12</th>\n<th>13</th>\n<th>14</th>\n<th>15</th>\n<th>16</th>\n<th>17</th>\n<th>18</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Cost</td>\n<td>−4</td>\n<td>−2</td>\n<td>−1</td>\n<td>0</td>\n<td>1</td>\n<td>2</td>\n<td>3</td>\n<td>5</td>\n<td>7</td>\n<td>10</td>\n<td>13</td>\n<td>17</td>\n</tr>\n</tbody>\n</table>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Campaign</th>\n<th>Budget</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Low saga (gritty, ordinary folk)</td>\n<td>10</td>\n</tr>\n<tr>\n<td>Standard saga</td>\n<td>15</td>\n</tr>\n<tr>\n<td>High saga</td>\n<td>20</td>\n</tr>\n<tr>\n<td>Epic saga</td>\n<td>25</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Rolling (optional).</strong> Roll 4d6, drop the lowest, six times, and assign as you like.</p>\n<h3>Raising scores</h3>\n<p>At 4th level and every 4 levels after (8th, 12th, 16th, 20th), add +1 to one ability score.</p>"
+   },
+   "sort": 400000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "VsTyFjPMdd5wlQaD",
+   "_key": "!journal.pages!8XXizZ83z9evX1lD.VsTyFjPMdd5wlQaD",
+   "name": "Character creation",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Build a character in this order. Steps 3 and 4 are the Agents of Dawn additions to the PF1e sequence.</p>\n<ol>\n<li><strong>Ability scores.</strong> Point buy or roll (Ability scores, above).</li>\n<li><strong>Race.</strong> Apply racial adjustments, traits, gifts and favored class (Races doc). Humans of Midgard and Earthborn hoppers are both human.</li>\n<li><strong>Era of origin.</strong> Saga-born (born on Midgard) or Earthborn (taken from Earth in 2010) (Skills doc).</li>\n<li><strong>Background.</strong> One background from your era: 2 class skills, 1 rank in each, a feature, kit and two hooks (Backgrounds doc).</li>\n<li><strong>Class.</strong> Take 1st level in a class. Ordained characters choose a priesthood and god (Classes and Gods docs).</li>\n<li><strong>Skills.</strong> Ranks = class ranks + Int modifier per level, minimum 1 (Skills doc).</li>\n<li><strong>Feats.</strong> One feat at 1st level, plus any bonus feats from race or class (Feats doc).</li>\n<li><strong>Alignment.</strong> Pick one of the nine alignments (Alignment, below).</li>\n<li><strong>Equipment.</strong> Saga-born buy kit with starting gold by class (PF1e table). Earthborn have only what they carried when taken, plus their background kit (Equipment doc).</li>\n<li><strong>Details.</strong> Hit points (maximum at 1st level), AC, saves, BAB, CMB/CMD, initiative, Glory 0, Favor 0 for the ordained, name, appearance and saga.</li>\n</ol>\n<h3>Starting wealth</h3>\n<p>Saga-born characters roll starting gold by class, using the PF1e value of each class's model. Earthborn characters start with no gold: only what they carried when taken and their background kit (step 9).</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Class</th>\n<th>PF1e model</th>\n<th>Starting gold</th>\n<th>Average</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Berserker</td>\n<td>Barbarian</td>\n<td>3d6 × 10 gp</td>\n<td>105 gp</td>\n</tr>\n<tr>\n<td>Goði / Gyðja</td>\n<td>Cleric</td>\n<td>4d6 × 10 gp</td>\n<td>140 gp</td>\n</tr>\n<tr>\n<td>Namespeaker</td>\n<td>Sorcerer</td>\n<td>2d6 × 10 gp</td>\n<td>70 gp</td>\n</tr>\n<tr>\n<td>Oathsworn</td>\n<td>Paladin</td>\n<td>5d6 × 10 gp</td>\n<td>175 gp</td>\n</tr>\n<tr>\n<td>Rune Carver</td>\n<td>Wizard</td>\n<td>2d6 × 10 gp</td>\n<td>70 gp</td>\n</tr>\n<tr>\n<td>Rune-Warrior</td>\n<td>Magus</td>\n<td>4d6 × 10 gp</td>\n<td>140 gp</td>\n</tr>\n<tr>\n<td>Seiðr-seer</td>\n<td>Magus</td>\n<td>4d6 × 10 gp</td>\n<td>140 gp</td>\n</tr>\n<tr>\n<td>Shield-Maiden / Huskarl</td>\n<td>Fighter</td>\n<td>5d6 × 10 gp</td>\n<td>175 gp</td>\n</tr>\n<tr>\n<td>Skald</td>\n<td>Bard</td>\n<td>3d6 × 10 gp</td>\n<td>105 gp</td>\n</tr>\n<tr>\n<td>Wanderer</td>\n<td>Druid and rogue (between 2d6 and 4d6)</td>\n<td>3d6 × 10 gp</td>\n<td>105 gp</td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 500000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "ABKWU9ocVm0QNsOj",
+   "_key": "!journal.pages!8XXizZ83z9evX1lD.ABKWU9ocVm0QNsOj",
+   "name": "Alignment",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Alignment describes how a character meets danger and how they think their way through it. It is not a moral scale: Midgard's gods are neither good nor evil, and a Wary character is no worse than a Bold one.</p>\n<h3>The two axes</h3>\n<ul>\n<li><strong>Courage: Bold – Steady – Wary.</strong> Bold characters seek risk and glory. Steady characters hold their ground but do not go looking for trouble. Wary characters weigh every risk and keep a way out; wariness is prudence, not fear, and the old sayings of the North praise it as often as daring.</li>\n<li><strong>Wit: Cunning – Practical – Forthright.</strong> Cunning characters work by guile, misdirection and long plans. Practical characters use whatever works. Forthright characters act openly, say what they mean and trust plain plans; forthright is a choice of method, not a lack of intelligence.</li>\n</ul>\n<p>The two axes combine into nine alignments, each named for a beast of the sagas.</p>\n<p><em>Diagram: Nine alignments from two axes: courage and wit (alignment chart · courage × wit, 9 alignments)</em></p>\n<h3>The nine alignments</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Alignment</th>\n<th>Beast</th>\n<th>In short</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Bold Cunning</td>\n<td>Wolf</td>\n<td>Strikes first, by a plan nobody saw coming.</td>\n</tr>\n<tr>\n<td>Bold Practical</td>\n<td>Eagle</td>\n<td>Takes big risks when the prize is worth it, by whatever route works.</td>\n</tr>\n<tr>\n<td>Bold Forthright</td>\n<td>Bear</td>\n<td>Goes straight at the problem, in the open, and says so first.</td>\n</tr>\n<tr>\n<td>Steady Cunning</td>\n<td>Raven</td>\n<td>Keeps their nerve, watches and acts on what others do not know.</td>\n</tr>\n<tr>\n<td>Steady Practical</td>\n<td>Stag</td>\n<td>The middle way: neither reckless nor timid, neither sly nor blunt.</td>\n</tr>\n<tr>\n<td>Steady Forthright</td>\n<td>Horse</td>\n<td>Dependable and plain-spoken; does the work in front of them.</td>\n</tr>\n<tr>\n<td>Wary Cunning</td>\n<td>Serpent</td>\n<td>Stays hidden, waits and wins by guile.</td>\n</tr>\n<tr>\n<td>Wary Practical</td>\n<td>Squirrel</td>\n<td>A survivor: reads danger early and always keeps a way out.</td>\n</tr>\n<tr>\n<td>Wary Forthright</td>\n<td>Ox</td>\n<td>Patient and honest; trusts proven ways and avoids needless fights.</td>\n</tr>\n</tbody>\n</table>\n<h3>Alignment in play</h3>\n<ul>\n<li><strong>No detection.</strong> No spell, rune, Name or liturgy reveals alignment. Characters learn it by watching deeds. Sense Motive can read a stranger's lean on one axis (DC 20).</li>\n<li><strong>Priesthoods judge deeds, not alignment.</strong> Favor comes from tenets, rites and taboos (Gods doc). Any alignment may be ordained, and no god favors an alignment for petitions or ordination.</li>\n<li><strong>True to nature (needs playtesting).</strong> Once per session, when your alignment leads you into real cost or danger, the GM may award 1 Glory. A Wary character who refuses a fool's fight and pays for it qualifies as much as a Bold one who charges.</li>\n<li><strong>Class leanings.</strong> Berserkers cannot be Wary. All other classes take any alignment; an Oathsworn of Odin or Hel may well be Cunning.</li>\n</ul>\n<h3>Drift</h3>\n<p>Alignment can change through play. When a character acts against their alignment at a moment that matters, the GM gives a drift mark on that axis, toward the side they acted on.</p>\n<ul>\n<li>Three marks toward one side move the character one step on that axis (for example Bold to Steady), then all marks on that axis clear.</li>\n<li>A mark toward the opposite side cancels one existing mark.</li>\n<li>A player may also change alignment at a level-up if the story supports it.</li>\n<li>A Berserker who drifts to Wary keeps their class features but cannot take further Berserker levels until they drift back.</li>\n</ul>"
+   },
+   "sort": 600000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "l9JsESjVGfzmvLKA",
+   "_key": "!journal.pages!8XXizZ83z9evX1lD.l9JsESjVGfzmvLKA",
+   "name": "Advancement",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Characters advance from 1st to 20th level by earning experience points (XP), exactly as in PF1e. The GM picks one of three speeds before play; medium is the default.</p>\n<h3>Experience tables</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Level</th>\n<th>Slow</th>\n<th>Medium</th>\n<th>Fast</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>0</td>\n<td>0</td>\n<td>0</td>\n</tr>\n<tr>\n<td>2</td>\n<td>3,000</td>\n<td>2,000</td>\n<td>1,300</td>\n</tr>\n<tr>\n<td>3</td>\n<td>7,500</td>\n<td>5,000</td>\n<td>3,300</td>\n</tr>\n<tr>\n<td>4</td>\n<td>14,000</td>\n<td>9,000</td>\n<td>6,000</td>\n</tr>\n<tr>\n<td>5</td>\n<td>23,000</td>\n<td>15,000</td>\n<td>10,000</td>\n</tr>\n<tr>\n<td>6</td>\n<td>35,000</td>\n<td>23,000</td>\n<td>15,000</td>\n</tr>\n<tr>\n<td>7</td>\n<td>53,000</td>\n<td>35,000</td>\n<td>23,000</td>\n</tr>\n<tr>\n<td>8</td>\n<td>77,000</td>\n<td>51,000</td>\n<td>34,000</td>\n</tr>\n<tr>\n<td>9</td>\n<td>115,000</td>\n<td>75,000</td>\n<td>50,000</td>\n</tr>\n<tr>\n<td>10</td>\n<td>160,000</td>\n<td>105,000</td>\n<td>71,000</td>\n</tr>\n<tr>\n<td>11</td>\n<td>235,000</td>\n<td>155,000</td>\n<td>105,000</td>\n</tr>\n<tr>\n<td>12</td>\n<td>330,000</td>\n<td>220,000</td>\n<td>145,000</td>\n</tr>\n<tr>\n<td>13</td>\n<td>475,000</td>\n<td>315,000</td>\n<td>210,000</td>\n</tr>\n<tr>\n<td>14</td>\n<td>665,000</td>\n<td>445,000</td>\n<td>295,000</td>\n</tr>\n<tr>\n<td>15</td>\n<td>955,000</td>\n<td>635,000</td>\n<td>425,000</td>\n</tr>\n<tr>\n<td>16</td>\n<td>1,350,000</td>\n<td>890,000</td>\n<td>600,000</td>\n</tr>\n<tr>\n<td>17</td>\n<td>1,900,000</td>\n<td>1,300,000</td>\n<td>850,000</td>\n</tr>\n<tr>\n<td>18</td>\n<td>2,700,000</td>\n<td>1,800,000</td>\n<td>1,200,000</td>\n</tr>\n<tr>\n<td>19</td>\n<td>3,850,000</td>\n<td>2,550,000</td>\n<td>1,700,000</td>\n</tr>\n<tr>\n<td>20</td>\n<td>5,350,000</td>\n<td>3,600,000</td>\n<td>2,400,000</td>\n</tr>\n</tbody>\n</table>\n<h3>What you gain each level</h3>\n<ul>\n<li><strong>Hit points:</strong> one class Hit Die + Con modifier (maximum at 1st level; average rounded up after, or roll if the table agrees).</li>\n<li><strong>Class features:</strong> BAB, saves, spells and features from the class table.</li>\n<li><strong>Skill ranks:</strong> class ranks + Int modifier (minimum 1).</li>\n<li><strong>Favored class bonus:</strong> +1 hp, +1 skill rank or the racial alternate reward, for each level in your favored class.</li>\n<li><strong>Feats:</strong> one at 1st level and every odd level (3rd, 5th … 19th).</li>\n<li><strong>Ability score:</strong> +1 to one score at 4th, 8th, 12th, 16th and 20th.</li>\n</ul>\n<h3>Awarding XP</h3>\n<p>Overcoming a challenge awards XP by its Challenge Rating (CR), split evenly among the characters who took part. \"Overcoming\" includes driving off, outwitting or out-talking a foe, not only killing it.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>CR</th>\n<th>Total XP</th>\n<th>CR</th>\n<th>Total XP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1/8</td>\n<td>50</td>\n<td>10</td>\n<td>9,600</td>\n</tr>\n<tr>\n<td>1/6</td>\n<td>65</td>\n<td>11</td>\n<td>12,800</td>\n</tr>\n<tr>\n<td>1/4</td>\n<td>100</td>\n<td>12</td>\n<td>19,200</td>\n</tr>\n<tr>\n<td>1/3</td>\n<td>135</td>\n<td>13</td>\n<td>25,600</td>\n</tr>\n<tr>\n<td>1/2</td>\n<td>200</td>\n<td>14</td>\n<td>38,400</td>\n</tr>\n<tr>\n<td>1</td>\n<td>400</td>\n<td>15</td>\n<td>51,200</td>\n</tr>\n<tr>\n<td>2</td>\n<td>600</td>\n<td>16</td>\n<td>76,800</td>\n</tr>\n<tr>\n<td>3</td>\n<td>800</td>\n<td>17</td>\n<td>102,400</td>\n</tr>\n<tr>\n<td>4</td>\n<td>1,200</td>\n<td>18</td>\n<td>153,600</td>\n</tr>\n<tr>\n<td>5</td>\n<td>1,600</td>\n<td>19</td>\n<td>204,800</td>\n</tr>\n<tr>\n<td>6</td>\n<td>2,400</td>\n<td>20</td>\n<td>307,200</td>\n</tr>\n<tr>\n<td>7</td>\n<td>3,200</td>\n<td>21</td>\n<td>409,600</td>\n</tr>\n<tr>\n<td>8</td>\n<td>4,800</td>\n<td>22</td>\n<td>614,400</td>\n</tr>\n<tr>\n<td>9</td>\n<td>6,400</td>\n<td>23</td>\n<td>819,200</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Saga deeds.</strong> A deed worthy of a saga (winning a flyting at a Thing, sealing a peace between the Council and the Children, building a Tier breakthrough) is worth XP as a challenge with CR equal to the party's average level.</p>\n<p><strong>Milestones (optional).</strong> The GM may skip XP and level the party at the end of each story arc, about every 3–4 sessions.</p>\n<h3>Multiclassing</h3>\n<p>As PF1e: take a new class at any level-up, with no XP penalty. BAB, saves, hit points and skill ranks add across classes. Favored class rewards apply only to levels in the favored class. Casters keep each tradition separate: slots, Strain, Favor and caster level do not combine across classes. Class leanings (Alignment, above) apply when you take a level.</p>\n<h3>Wealth by level</h3>\n<p>Use the PF1e wealth table for characters made above 1st level and to pace treasure. Earthborn characters made above 1st level still start with their hopper kit; it does not count toward this wealth.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Level</th>\n<th>Wealth (gp)</th>\n<th>Level</th>\n<th>Wealth (gp)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2</td>\n<td>1,000</td>\n<td>12</td>\n<td>108,000</td>\n</tr>\n<tr>\n<td>3</td>\n<td>3,000</td>\n<td>13</td>\n<td>140,000</td>\n</tr>\n<tr>\n<td>4</td>\n<td>6,000</td>\n<td>14</td>\n<td>185,000</td>\n</tr>\n<tr>\n<td>5</td>\n<td>10,500</td>\n<td>15</td>\n<td>240,000</td>\n</tr>\n<tr>\n<td>6</td>\n<td>16,000</td>\n<td>16</td>\n<td>315,000</td>\n</tr>\n<tr>\n<td>7</td>\n<td>23,500</td>\n<td>17</td>\n<td>410,000</td>\n</tr>\n<tr>\n<td>8</td>\n<td>33,000</td>\n<td>18</td>\n<td>530,000</td>\n</tr>\n<tr>\n<td>9</td>\n<td>46,000</td>\n<td>19</td>\n<td>685,000</td>\n</tr>\n<tr>\n<td>10</td>\n<td>62,000</td>\n<td>20</td>\n<td>880,000</td>\n</tr>\n<tr>\n<td>11</td>\n<td>82,000</td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 700000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "wTB6XHFOk1mkY1ZX",
+   "_key": "!journal.pages!8XXizZ83z9evX1lD.wTB6XHFOk1mkY1ZX",
+   "name": "Saga resources",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Four trackers sit beside hit points and spell slots. Full rules live in the docs named below.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Tracker</th>\n<th>Range</th>\n<th>Who has it</th>\n<th>Earned or gained by</th>\n<th>Used for</th>\n<th>Full rules</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Glory</td>\n<td>0–5</td>\n<td>Everyone</td>\n<td>Deeds, boasts, Flyting, True to nature</td>\n<td>Rerolls, extra actions, Stand fast; never on Surge, Inscription or Petition rolls</td>\n<td>Combat system</td>\n</tr>\n<tr>\n<td>Strain</td>\n<td>Grows with casting</td>\n<td>Name casters</td>\n<td>Casting Name magic, Overspeak, improvised Forms</td>\n<td>Causes Surges and a growing fever, from headache to delirium</td>\n<td>Magic system</td>\n</tr>\n<tr>\n<td>Favor</td>\n<td>−5 to +5</td>\n<td>Ordained characters</td>\n<td>Rites, blót, deeds for the god; lost by taboos</td>\n<td>Standing with the god: signs at +3, great favor at +5</td>\n<td>Magic system, Gods</td>\n</tr>\n<tr>\n<td>Wounds</td>\n<td>d8 table</td>\n<td>Everyone</td>\n<td>Serious hits</td>\n<td>Lasting injuries, tracked apart from Strain</td>\n<td>Combat system</td>\n</tr>\n</tbody>\n</table>"
+   },
+   "sort": 800000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "jdTp4WP4GX9bPzxq",
+   "_key": "!journal.pages!8XXizZ83z9evX1lD.jdTp4WP4GX9bPzxq",
+   "name": "Time, movement and carrying",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Time, distance and loads follow PF1e. Distances are in feet and miles; 5 feet is one square.</p>\n<h3>Time</h3>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Unit</th>\n<th>Length</th>\n<th>Used for</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Round</td>\n<td>6 seconds</td>\n<td>Combat</td>\n</tr>\n<tr>\n<td>Minute</td>\n<td>10 rounds</td>\n<td>Short spells, searching</td>\n</tr>\n<tr>\n<td>Hour</td>\n<td>60 minutes</td>\n<td>Travel, rituals</td>\n</tr>\n<tr>\n<td>Day</td>\n<td>24 hours</td>\n<td>Rest, crafting, travel</td>\n</tr>\n<tr>\n<td>Week</td>\n<td>7 days</td>\n<td>Downtime, crafting progress, the weekly Sending at Dawn</td>\n</tr>\n</tbody>\n</table>\n<p>A full night's rest (8 hours) restores hit points equal to character level and refreshes daily spells and abilities.</p>\n<h3>Movement</h3>\n<ul>\n<li>Base speed: 30 ft for Medium races, 20 ft for Small races (Races doc may change this).</li>\n<li>Overland, a speed of 30 ft covers 3 miles an hour or 24 miles in an 8-hour day. Speed 20 ft covers 2 miles an hour or 16 miles a day.</li>\n<li><strong>Forced march:</strong> each hour past 8 needs a Con check (DC 10, +2 per extra hour); failure deals 1d6 nonlethal damage and leaves the traveller fatigued.</li>\n<li><strong>Terrain:</strong> trackless forest, marsh and mountain cost ×½ speed; roads and frozen rivers allow full speed. Ships and mounts are in the Equipment doc.</li>\n</ul>\n<h3>Carrying capacity</h3>\n<p>The heavy load limit depends on Strength. A light load is up to a third of it, a medium load up to two thirds.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Str</th>\n<th>Heavy load (lb)</th>\n<th>Str</th>\n<th>Heavy load (lb)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>10</td>\n<td>11</td>\n<td>115</td>\n</tr>\n<tr>\n<td>2</td>\n<td>20</td>\n<td>12</td>\n<td>130</td>\n</tr>\n<tr>\n<td>3</td>\n<td>30</td>\n<td>13</td>\n<td>150</td>\n</tr>\n<tr>\n<td>4</td>\n<td>40</td>\n<td>14</td>\n<td>175</td>\n</tr>\n<tr>\n<td>5</td>\n<td>50</td>\n<td>15</td>\n<td>200</td>\n</tr>\n<tr>\n<td>6</td>\n<td>60</td>\n<td>16</td>\n<td>230</td>\n</tr>\n<tr>\n<td>7</td>\n<td>70</td>\n<td>17</td>\n<td>260</td>\n</tr>\n<tr>\n<td>8</td>\n<td>80</td>\n<td>18</td>\n<td>300</td>\n</tr>\n<tr>\n<td>9</td>\n<td>90</td>\n<td>19</td>\n<td>350</td>\n</tr>\n<tr>\n<td>10</td>\n<td>100</td>\n<td>20</td>\n<td>400</td>\n</tr>\n</tbody>\n</table>\n<p>Above Str 20, find the score 10 lower and multiply by 4. Small creatures carry ×¾, Large ×2.</p>\n<table class=\"aod-table\">\n<thead>\n<tr>\n<th>Load</th>\n<th>Max Dex to AC</th>\n<th>Check penalty</th>\n<th>Speed 30 ft / 20 ft</th>\n<th>Run</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Light</td>\n<td>—</td>\n<td>—</td>\n<td>30 / 20</td>\n<td>×4</td>\n</tr>\n<tr>\n<td>Medium</td>\n<td>+3</td>\n<td>−3</td>\n<td>20 / 15</td>\n<td>×4</td>\n</tr>\n<tr>\n<td>Heavy</td>\n<td>+1</td>\n<td>−6</td>\n<td>20 / 15</td>\n<td>×3</td>\n</tr>\n</tbody>\n</table>\n<p>Load penalties do not stack with armour: use the worse of the two.</p>"
+   },
+   "sort": 900000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  },
+  {
+   "_id": "td0xKHsZrjFt7HHe",
+   "_key": "!journal.pages!8XXizZ83z9evX1lD.td0xKHsZrjFt7HHe",
+   "name": "Open questions",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<ul>\n<li>[ ] True to nature: playtest whether 1 Glory per session is right and whether it crowds the Combat doc's Glory sources.</li>\n<li>[ ] Saga deeds: build a short list of example deeds and their XP.</li>\n</ul>"
+   },
+   "sort": 1000000,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "pf1",
+    "systemVersion": "12.0"
+   }
+  }
+ ],
+ "folder": null,
+ "sort": 200000,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

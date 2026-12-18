@@ -1,0 +1,29 @@
+{
+ "_id": "E8egW4nC4BNW6UvV",
+ "_key": "!items!E8egW4nC4BNW6UvV",
+ "name": "Sphagnum moss dressing (5)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 sp</p><p><strong>Notes:</strong> Stops a wound festering; +1 Healing to treat a Wound</p>"
+  },
+  "price": 0.2,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "BIN7MmF4P8EZ6Vw6",
+ "sort": 205,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age remedies and substances"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

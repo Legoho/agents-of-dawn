@@ -1,0 +1,30 @@
+{
+ "_id": "5DH4MopfB7MXyLih",
+ "_key": "!items!5DH4MopfB7MXyLih",
+ "name": "Sword (Ulfberht-type, crucible steel)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 300 gp</p><p><strong>Damage:</strong> 1d8</p><p><strong>Crit:</strong> 19–20/×2</p><p><strong>Weight:</strong> 3.5 lb</p><p><strong>Type:</strong> S or P</p><p><strong>Traits:</strong> Masterwork; hardness 12</p>"
+  },
+  "subType": "martial",
+  "price": 300.0,
+  "weight": {
+   "value": 3.5
+  }
+ },
+ "folder": "VS3P3EqMZ06Il4f6",
+ "sort": 14,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Martial weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

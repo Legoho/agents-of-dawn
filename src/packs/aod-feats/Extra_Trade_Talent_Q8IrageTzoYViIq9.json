@@ -1,0 +1,27 @@
+{
+ "_id": "Q8IrageTzoYViIq9",
+ "_key": "!items!Q8IrageTzoYViIq9",
+ "name": "Extra Trade-Talent",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Class support</em></p><p><strong>Prerequisites:</strong> Trade-talents</p><p><strong>Benefit:</strong> Gain one trade-talent you qualify for</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 590,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Class support"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

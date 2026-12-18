@@ -1,0 +1,27 @@
+{
+ "_id": "seC8gKHdHm8fPbDZ",
+ "_key": "!items!seC8gKHdHm8fPbDZ",
+ "name": "Hidden Faith",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Skills and lore</em></p><p><strong>Benefit:</strong> Checks to recognise your priesthood take +10 to their DC. If you are ordained, hiding your god's signs this way costs no Favor unless you deny the god aloud</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 190,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Skills and lore"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "ye36pyfJj92KlpWD",
+ "_key": "!items!ye36pyfJj92KlpWD",
+ "name": "Weave terminal",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>10,000 gp. Reads and writes the World Tree's network; talks to any other terminal in the same realm; counts as proper kit for Computers. Tech: Tier 4 (Weave of Yggdrasil, the computer and Weave link) · Computers DC 30 · the Weave</p>"
+  },
+  "price": 10000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 153,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 4 (Weave of Yggdrasil, the computer and Weave link) · Computers DC 30 · the Weave",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

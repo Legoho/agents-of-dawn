@@ -1,0 +1,29 @@
+{
+ "_id": "7w6SIWyt0EtyOC81",
+ "_key": "!items!7w6SIWyt0EtyOC81",
+ "name": "River barge",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 500 gp</p><p><strong>Crew:</strong> 4</p><p><strong>Passengers:</strong> 10 + 10 tons</p><p><strong>Speed:</strong> 2 mph</p>"
+  },
+  "price": 500.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 305,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

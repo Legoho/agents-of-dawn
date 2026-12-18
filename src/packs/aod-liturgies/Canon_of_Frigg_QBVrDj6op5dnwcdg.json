@@ -1,0 +1,16 @@
+{
+ "_id": "QBVrDj6op5dnwcdg",
+ "_key": "!folders!QBVrDj6op5dnwcdg",
+ "name": "Canon of Frigg",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 102,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

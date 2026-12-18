@@ -1,0 +1,29 @@
+{
+ "_id": "oaClaf51vsh07c2e",
+ "_key": "!items!oaClaf51vsh07c2e",
+ "name": "Cold-water cloths and ice bag",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 sp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> +2 Healing to ease Strain fever</p>"
+  },
+  "price": 0.5,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "F1S8XbGRpmkfvrAP",
+ "sort": 181,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Name magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

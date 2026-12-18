@@ -1,0 +1,27 @@
+{
+ "_id": "YZy547NL9GtBFkGA",
+ "_key": "!items!YZy547NL9GtBFkGA",
+ "name": "Name-Breaker",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Fighting casters</em></p><p><strong>Prerequisites:</strong> BAB +4</p><p><strong>Benefit:</strong> Once per round, when you damage a Name caster, they gain +1 Strain</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 1070,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Fighting casters"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "ZWXjvZcWLU6FXuyx",
+ "_key": "!items!ZWXjvZcWLU6FXuyx",
+ "name": "Waterproof greatcoat (rubberised)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 15 gp</p><p><strong>Weight:</strong> 5 lb</p><p><strong>Notes:</strong> Tech: Tier 2 (Rune-engines) · Science DC 18 · none</p>"
+  },
+  "price": 15.0,
+  "weight": {
+   "value": 5.0
+  }
+ },
+ "folder": "EoXplg54Kk9WWTUM",
+ "sort": 243,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

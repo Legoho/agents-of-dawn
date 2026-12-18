@@ -1,0 +1,27 @@
+{
+ "_id": "LE6NBDW8ly6WYdZe",
+ "_key": "!items!LE6NBDW8ly6WYdZe",
+ "name": "Choir of the Faithful",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Casters together</em></p><p><strong>Prerequisites:</strong> Divine caster, ordained</p><p><strong>Benefit:</strong> Once per day, when a partner of your priesthood makes a Petition check, spend a Boon of the same tier to give them +4</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1480,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Casters together"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

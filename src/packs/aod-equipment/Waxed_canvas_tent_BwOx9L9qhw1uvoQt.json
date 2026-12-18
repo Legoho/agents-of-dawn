@@ -1,0 +1,31 @@
+{
+ "_id": "BwOx9L9qhw1uvoQt",
+ "_key": "!items!BwOx9L9qhw1uvoQt",
+ "name": "Waxed-canvas tent",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>15 gp; 12 lb. Sleeps 2; dry in any rain. Tech: Tier 2 (Rune-engines) · Science DC 15 · none</p>"
+  },
+  "price": 15.0,
+  "weight": {
+   "value": 12.0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 145,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 2 (Rune-engines) · Science DC 15 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

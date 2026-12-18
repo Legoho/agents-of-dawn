@@ -1,0 +1,27 @@
+{
+ "_id": "n4WRW0DSr98jt6ow",
+ "_key": "!items!n4WRW0DSr98jt6ow",
+ "name": "Name-Weavers",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Casters together</em></p><p><strong>Prerequisites:</strong> Name caster</p><p><strong>Benefit:</strong> Within 30 ft of a partner, when either of you gains Strain, the other can take up to half of it (rounded down) instead</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1470,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Casters together"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

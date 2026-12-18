@@ -1,0 +1,27 @@
+{
+ "_id": "ghzP0nt8pEOXVwxZ",
+ "_key": "!items!ghzP0nt8pEOXVwxZ",
+ "name": "Silent Spell",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Metamagic feat</em></p><p><strong>Increase:</strong> +1</p><p><strong>Effect:</strong> Cast with no voice, even gagged or silenced</p><p><strong>Tradition:</strong> Name and divine (runic casting is already silent)</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "y5KaBvKbskHhDFXH",
+ "sort": 1160,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "metamagic",
+   "group": ""
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

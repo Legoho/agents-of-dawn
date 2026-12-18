@@ -1,0 +1,29 @@
+{
+ "_id": "3WJRXtUKRk7ss42A",
+ "_key": "!items!3WJRXtUKRk7ss42A",
+ "name": "Woman's outfit (apron-dress, shift, oval brooches)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 3 gp</p><p><strong>Weight:</strong> 5 lb</p><p><strong>Notes:</strong> Brooches carry keys, knife, needle-case</p>"
+  },
+  "price": 3.0,
+  "weight": {
+   "value": 5.0
+  }
+ },
+ "folder": "EoXplg54Kk9WWTUM",
+ "sort": 233,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

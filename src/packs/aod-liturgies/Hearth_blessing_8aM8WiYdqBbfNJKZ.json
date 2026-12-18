@@ -1,0 +1,29 @@
+{
+ "_id": "8aM8WiYdqBbfNJKZ",
+ "_key": "!items!8aM8WiYdqBbfNJKZ",
+ "name": "Hearth-blessing",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Purify food and drink for up to 6 people [purify food and drink]</p><p><strong>Lists:</strong> G W · S0</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 0
+ },
+ "folder": "voGpCvK7NfUHbeyq",
+ "sort": 4,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · S0",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

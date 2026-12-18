@@ -1,0 +1,28 @@
+{
+ "_id": "ZBxt9OX0Pu0OUPQq",
+ "_key": "!items!ZBxt9OX0Pu0OUPQq",
+ "name": "Fensalir's counsel",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Frigg (the Silent Seer).</em></p><p><strong>Effect:</strong> Learn whether a plan will bring harm to the caster's kin</p>"
+  },
+  "level": 4
+ },
+ "folder": "QBVrDj6op5dnwcdg",
+ "sort": 140,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "frigg",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

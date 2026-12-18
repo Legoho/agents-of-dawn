@@ -1,0 +1,29 @@
+{
+ "_id": "y2z3SuInfeVOTJE0",
+ "_key": "!items!y2z3SuInfeVOTJE0",
+ "name": "Private sleeping-closet (lokrekkja)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost per night:</strong> 1 gp</p>"
+  },
+  "price": 1.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "DNjbKDvN16pglgIB",
+ "sort": 256,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Lodging"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

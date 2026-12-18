@@ -1,0 +1,26 @@
+{
+ "_id": "xlmIv7isrC75pCD1",
+ "_key": "!items!xlmIv7isrC75pCD1",
+ "name": "Dwarf-wrought",
+ "type": "race",
+ "img": "icons/environment/people/group.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>10 race points.</em></p><p>The dwarf-wrought are thinking beings forged and rune-quickened in dwarven smithies. In Skáldskaparmál, Brokkr and Eitri forge the golden boar Gullinbursti, and the sons of Ívaldi make hair for Sif that grows like her own. In the same tale the giants build Mökkurkálfi, a clay giant with a mare's heart, to fight Thor. The dwarf-wrought are what that craft makes when it aims at a person.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (dwarf-wrought, half-construct); +2 saves vs disease, mind-affecting effects, poison, fatigue and exhaustion; no need to breathe, eat or sleep; can't be raised or resurrected</td>\n<td>7</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Str, +2 Int, –2 Cha</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Dvergmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Natural armor</td>\n<td>+1 natural armour bonus to AC</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Rune-quickened <em>(adapted)</em></td>\n<td>+2 saves vs runic spells; runic magic that mends objects also heals you</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>10</strong></td>\n</tr>\n</tbody>\n</table>\n<p>Half-construct is the Advanced Race Guide's option for a construct-flavoured standard race. The full construct type costs 20 RP and would make this a monstrous race.</p>\n<p><strong>Favored class:</strong> Rune-Warrior. Alternate reward: +1/2 on Craft (armor) or Craft (weapons) checks per level.</p>"
+  },
+  "size": "med"
+ },
+ "folder": null,
+ "sort": 17000,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "rp": 10
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

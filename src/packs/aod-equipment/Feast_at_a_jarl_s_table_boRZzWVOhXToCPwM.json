@@ -1,0 +1,29 @@
+{
+ "_id": "boRZzWVOhXToCPwM",
+ "_key": "!items!boRZzWVOhXToCPwM",
+ "name": "Feast at a jarl's table",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp</p><p><strong>Notes:</strong> Guests are expected to boast; a good Flyting check earns Glory</p>"
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "Lc3DAxBS8aFbFAim",
+ "sort": 247,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Food and drink"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

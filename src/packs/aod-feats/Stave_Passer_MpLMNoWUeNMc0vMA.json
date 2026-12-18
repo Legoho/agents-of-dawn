@@ -1,0 +1,27 @@
+{
+ "_id": "MpLMNoWUeNMc0vMA",
+ "_key": "!items!MpLMNoWUeNMc0vMA",
+ "name": "Stave-Passer",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Casters together</em></p><p><strong>Benefit:</strong> Hand or toss (up to 10 ft) a stave or stone to a partner as a free action, once per round. The partner catches it without an action</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1450,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Casters together"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "uE9iqRXi3bwdcDYS",
+ "_key": "!items!uE9iqRXi3bwdcDYS",
+ "name": "Shipwright's tools and caulking",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 15 gp</p><p><strong>Weight:</strong> 20 lb</p><p><strong>Notes:</strong> Repair a hull at sea; 5 uses of tarred wool</p>"
+  },
+  "price": 15.0,
+  "weight": {
+   "value": 20.0
+  }
+ },
+ "folder": "ofdCsJnXwjxomwo2",
+ "sort": 158,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Craft and trade tools"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

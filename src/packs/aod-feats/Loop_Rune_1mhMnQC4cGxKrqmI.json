@@ -1,0 +1,27 @@
+{
+ "_id": "1mhMnQC4cGxKrqmI",
+ "_key": "!items!1mhMnQC4cGxKrqmI",
+ "name": "Loop Rune",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Metamagic feat</em></p><p><strong>Increase:</strong> +3</p><p><strong>Effect:</strong> A controlled Loop: the stave fires again at the start of your next turn, once, then goes dark</p><p><strong>Tradition:</strong> Runic only</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "y5KaBvKbskHhDFXH",
+ "sort": 1280,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "metamagic",
+   "group": ""
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

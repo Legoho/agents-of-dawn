@@ -1,0 +1,27 @@
+{
+ "_id": "RlAHR5GFDSKSeYIs",
+ "_key": "!items!RlAHR5GFDSKSeYIs",
+ "name": "Breath of Calm",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Name</em></p><p><strong>Prerequisites:</strong> Name caster</p><p><strong>Benefit:</strong> Once per fight, as a full-round action that does not provoke, lower your Strain by 1. Meditation takes 5 minutes instead of 10</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 360,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Name"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

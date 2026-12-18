@@ -1,0 +1,16 @@
+{
+ "_id": "mqY61dGp3cTZhdrA",
+ "_key": "!folders!mqY61dGp3cTZhdrA",
+ "name": "Hopper relics — Medical relics",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 337,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

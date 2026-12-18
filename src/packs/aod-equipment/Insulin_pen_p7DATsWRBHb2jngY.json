@@ -1,0 +1,31 @@
+{
+ "_id": "p7DATsWRBHb2jngY",
+ "_key": "!items!p7DATsWRBHb2jngY",
+ "name": "Insulin pen",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>priceless. A diabetic hopper has weeks to months once it runs out, unless a Goði's healing liturgy or a Named cure is found. Copy: Tier 4</p>"
+  },
+  "price": 0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "mqY61dGp3cTZhdrA",
+ "sort": 339,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Medical relics",
+   "tech": null,
+   "copy": "Tier 4"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

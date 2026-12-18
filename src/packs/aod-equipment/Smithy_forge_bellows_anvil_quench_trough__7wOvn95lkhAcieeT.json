@@ -1,0 +1,29 @@
+{
+ "_id": "7wOvn95lkhAcieeT",
+ "_key": "!items!7wOvn95lkhAcieeT",
+ "name": "Smithy (forge, bellows, anvil, quench trough)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 300 gp</p><p><strong>Notes:</strong> Workshop: +2 Craft (smithing)</p>"
+  },
+  "price": 300.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ofdCsJnXwjxomwo2",
+ "sort": 156,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Craft and trade tools"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

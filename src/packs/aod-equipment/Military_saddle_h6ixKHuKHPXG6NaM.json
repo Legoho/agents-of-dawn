@@ -1,0 +1,29 @@
+{
+ "_id": "h6ixKHuKHPXG6NaM",
+ "_key": "!items!h6ixKHuKHPXG6NaM",
+ "name": "Military saddle",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 20 gp</p><p><strong>Notes:</strong> +2 Animal Handling to stay mounted</p>"
+  },
+  "price": 20.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "uLdgjMCDMZ9c1s7k",
+ "sort": 285,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Mounts and animals"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

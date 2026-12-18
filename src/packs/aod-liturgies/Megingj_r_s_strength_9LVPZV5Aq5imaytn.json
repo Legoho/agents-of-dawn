@@ -1,0 +1,28 @@
+{
+ "_id": "9LVPZV5Aq5imaytn",
+ "_key": "!items!9LVPZV5Aq5imaytn",
+ "name": "Megingjörð's strength",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Thor (Midgard's Warder).</em></p><p><strong>Effect:</strong> +4 Strength for 1 min</p>"
+  },
+  "level": 1
+ },
+ "folder": "cbAukGaBobAF3YPR",
+ "sort": 133,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "thor",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

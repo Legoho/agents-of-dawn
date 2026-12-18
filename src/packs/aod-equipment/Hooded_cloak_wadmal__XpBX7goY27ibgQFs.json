@@ -1,0 +1,29 @@
+{
+ "_id": "XpBX7goY27ibgQFs",
+ "_key": "!items!XpBX7goY27ibgQFs",
+ "name": "Hooded cloak (wadmal)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 gp</p><p><strong>Weight:</strong> 3 lb</p>"
+  },
+  "price": 1.0,
+  "weight": {
+   "value": 3.0
+  }
+ },
+ "folder": "EoXplg54Kk9WWTUM",
+ "sort": 234,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "Mj7pA84LZGplJEj2",
+ "_key": "!items!Mj7pA84LZGplJEj2",
+ "name": "Sling bullets, lead (10)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 sp</p><p><strong>Weight:</strong> 5 lb</p><p><strong>Notes:</strong> +1 damage over stones</p>"
+  },
+  "price": 0.1,
+  "weight": {
+   "value": 5.0
+  }
+ },
+ "folder": "vLugInkU5rgIcZLw",
+ "sort": 50,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ammunition"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

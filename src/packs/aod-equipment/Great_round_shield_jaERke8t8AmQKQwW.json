@@ -1,0 +1,34 @@
+{
+ "_id": "jaERke8t8AmQKQwW",
+ "_key": "!items!jaERke8t8AmQKQwW",
+ "name": "Great round shield",
+ "type": "equipment",
+ "img": "icons/equipment/chest/breastplate-scale-grey.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 12 gp</p><p><strong>AC:</strong> +3</p><p><strong>Hardness:</strong> 5</p><p><strong>Shield HP:</strong> 30</p><p><strong>Block:</strong> 5</p><p><strong>ACP:</strong> −2</p><p><strong>Weight:</strong> 15 lb</p>"
+  },
+  "subType": "shield",
+  "armor": {
+   "value": 3,
+   "acp": 2
+  },
+  "price": 12.0,
+  "weight": {
+   "value": 15.0
+  }
+ },
+ "folder": "3f3Xj6ED5x1HLchj",
+ "sort": 81,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Shields"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

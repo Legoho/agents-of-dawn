@@ -1,0 +1,30 @@
+{
+ "_id": "6mfRGQ3adODL820a",
+ "_key": "!items!6mfRGQ3adODL820a",
+ "name": "Halberd (atgeir)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 15 gp</p><p><strong>Damage:</strong> 1d10</p><p><strong>Crit:</strong> ×3</p><p><strong>Weight:</strong> 12 lb</p><p><strong>Type:</strong> P or S</p><p><strong>Traits:</strong> Two hands, Reach, Hooking, Brace; Gunnar's weapon</p>"
+  },
+  "subType": "martial",
+  "price": 15.0,
+  "weight": {
+   "value": 12.0
+  }
+ },
+ "folder": "VS3P3EqMZ06Il4f6",
+ "sort": 20,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Martial weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

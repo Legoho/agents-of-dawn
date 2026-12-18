@@ -1,0 +1,16 @@
+{
+ "_id": "ez8viK8DfVpUCUxZ",
+ "_key": "!folders!ez8viK8DfVpUCUxZ",
+ "name": "Adventuring gear — Saga-age gear",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 88,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

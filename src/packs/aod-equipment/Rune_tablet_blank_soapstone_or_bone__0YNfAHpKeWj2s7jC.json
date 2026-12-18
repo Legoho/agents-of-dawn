@@ -1,0 +1,29 @@
+{
+ "_id": "0YNfAHpKeWj2s7jC",
+ "_key": "!items!0YNfAHpKeWj2s7jC",
+ "name": "Rune-tablet blank (soapstone or bone)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 gp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> The gold-leaf cost of a tablet is in the Classes doc</p>"
+  },
+  "price": 5.0,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "qLg3nELMCuC0xVG4",
+ "sort": 174,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Rune magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

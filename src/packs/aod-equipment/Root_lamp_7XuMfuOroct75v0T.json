@@ -1,0 +1,31 @@
+{
+ "_id": "7XuMfuOroct75v0T",
+ "_key": "!items!7XuMfuOroct75v0T",
+ "name": "Root-lamp",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>100 gp. Living light that draws power from any soil; never runs out while planted. Tech: Tier 4 (Weave of Yggdrasil) · Rites DC 20 with Electronics 1+ rank · the Weave</p>"
+  },
+  "price": 100.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 154,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 4 (Weave of Yggdrasil) · Rites DC 20 with Electronics 1+ rank · the Weave",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

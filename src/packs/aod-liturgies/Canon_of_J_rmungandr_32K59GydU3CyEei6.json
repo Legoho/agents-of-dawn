@@ -1,0 +1,16 @@
+{
+ "_id": "32K59GydU3CyEei6",
+ "_key": "!folders!32K59GydU3CyEei6",
+ "name": "Canon of Jörmungandr",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 110,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

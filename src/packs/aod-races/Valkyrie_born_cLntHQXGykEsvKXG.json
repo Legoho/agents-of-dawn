@@ -1,0 +1,26 @@
+{
+ "_id": "cLntHQXGykEsvKXG",
+ "_key": "!items!cLntHQXGykEsvKXG",
+ "name": "Valkyrie-born",
+ "type": "race",
+ "img": "icons/environment/people/group.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>9 race points.</em></p><p>Valkyrie-born descend from the valkyries, the choosers of the slain, and can still sense who is close to death. In the Helgi poems and Völsunga saga, valkyries such as Sigrún and Brynhildr love and marry mortal men. In Völundarkviða, swan-maidens take off their swan-shirts by a lake. Valhalla takes no more of the dead since Ragnarök, so the gift of choosing has gone quiet in their blood.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Outsider (native); darkvision 60 ft. included</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Dex, +2 Cha, –2 Con</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Chooser's sight <em>(gift)</em></td>\n<td>At will: see how close to death each creature within 30 ft. is (tier 0)</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Swan-shirt <em>(gliding wings)</em></td>\n<td>Take no falling damage; while falling, glide 5 ft. sideways for every 5 ft. down</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Weapon familiarity</td>\n<td>Proficient with spears</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Shield-Maiden / Huskarl. Alternate reward: +1/2 on Ride checks per level.</p>"
+  },
+  "size": "med"
+ },
+ "folder": null,
+ "sort": 16000,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "rp": 9
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

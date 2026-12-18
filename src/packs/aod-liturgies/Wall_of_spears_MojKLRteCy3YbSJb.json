@@ -1,0 +1,29 @@
+{
+ "_id": "MojKLRteCy3YbSJb",
+ "_key": "!items!MojKLRteCy3YbSJb",
+ "name": "Wall of spears",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> A wall of whirling blades deals 1d6 / CL (max 15d6) to those who cross it [blade barrier]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> Council, Children</p>"
+  },
+  "level": 6
+ },
+ "folder": "AGG1X9NhtsLOyY5M",
+ "sort": 98,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "council, children",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

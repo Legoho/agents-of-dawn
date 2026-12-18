@@ -1,0 +1,30 @@
+{
+ "_id": "1xZbiHGqiqefs54l",
+ "_key": "!items!1xZbiHGqiqefs54l",
+ "name": "Long bow (yew)",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 75 gp</p><p><strong>Damage:</strong> 1d8</p><p><strong>Crit:</strong> ×3</p><p><strong>Range:</strong> 100 ft</p><p><strong>Weight:</strong> 3 lb</p><p><strong>Type:</strong> P</p><p><strong>Traits:</strong> Two hands</p>"
+  },
+  "subType": "martial",
+  "price": 75.0,
+  "weight": {
+   "value": 3.0
+  }
+ },
+ "folder": "VS3P3EqMZ06Il4f6",
+ "sort": 23,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Martial weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "69tXyZuhzry0Iq8t",
+ "_key": "!items!69tXyZuhzry0Iq8t",
+ "name": "Woodcarver's tools (axes, adzes, spoon-bits, knives)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 gp</p><p><strong>Weight:</strong> 8 lb</p><p><strong>Notes:</strong> Proper kit for Craft (woodcarving)</p>"
+  },
+  "price": 5.0,
+  "weight": {
+   "value": 8.0
+  }
+ },
+ "folder": "ofdCsJnXwjxomwo2",
+ "sort": 157,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Craft and trade tools"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

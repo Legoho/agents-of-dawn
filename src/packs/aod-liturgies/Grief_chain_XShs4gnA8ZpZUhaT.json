@@ -1,0 +1,28 @@
+{
+ "_id": "XShs4gnA8ZpZUhaT",
+ "_key": "!items!XShs4gnA8ZpZUhaT",
+ "name": "Grief-chain",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Nari (the Bound Son).</em></p><p><strong>Effect:</strong> Chains of black cord entangle one foe for 1 round / level (Reflex negates)</p>"
+  },
+  "level": 2
+ },
+ "folder": "eOSdPPgaiqjcGGdI",
+ "sort": 196,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "nari",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

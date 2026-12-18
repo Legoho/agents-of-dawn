@@ -1,0 +1,31 @@
+{
+ "_id": "aHvMaDUQ1QbjFikh",
+ "_key": "!items!aHvMaDUQ1QbjFikh",
+ "name": "Carbolic disinfectant (1 pint)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>5 gp. As the antiseptic kit, 5 uses; cleans a whole hall. Tech: Tier 2 (Rune-engines) · Science DC 18 · none</p>"
+  },
+  "price": 5.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "njiwSlA35fj6AuUf",
+ "sort": 225,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made medicine and chemistry",
+   "tech": "Tier 2 (Rune-engines) · Science DC 18 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

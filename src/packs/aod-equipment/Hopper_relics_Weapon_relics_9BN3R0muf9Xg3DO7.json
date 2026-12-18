@@ -1,0 +1,16 @@
+{
+ "_id": "9BN3R0muf9Xg3DO7",
+ "_key": "!folders!9BN3R0muf9Xg3DO7",
+ "name": "Hopper relics — Weapon relics",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 348,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

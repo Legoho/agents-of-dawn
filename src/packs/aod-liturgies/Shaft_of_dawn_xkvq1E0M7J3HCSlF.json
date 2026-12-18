@@ -1,0 +1,29 @@
+{
+ "_id": "xkvq1E0M7J3HCSlF",
+ "_key": "!items!xkvq1E0M7J3HCSlF",
+ "name": "Shaft of dawn",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> A beam of sunlight blinds and deals 4d6 (undead 1d6 / CL, max 20d6), once per round for a short time [sunbeam]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 7
+ },
+ "folder": "Et2VX0Ro1g8Du3O2",
+ "sort": 104,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

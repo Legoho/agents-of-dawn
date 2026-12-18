@@ -1,0 +1,16 @@
+{
+ "_id": "OYCyPAADD9a9XVWy",
+ "_key": "!folders!OYCyPAADD9a9XVWy",
+ "name": "Canon of Odin",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 100,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

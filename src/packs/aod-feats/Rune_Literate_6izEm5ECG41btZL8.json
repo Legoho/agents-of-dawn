@@ -1,0 +1,27 @@
+{
+ "_id": "6izEm5ECG41btZL8",
+ "_key": "!items!6izEm5ECG41btZL8",
+ "name": "Rune-Literate",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Skills and lore</em></p><p><strong>Prerequisites:</strong> Int 11</p><p><strong>Benefit:</strong> You read runic writing and can fire rune-tablets. +2 on Linguistics; you can tell which runecaster carved a stave you have seen their work on before</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 170,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Skills and lore"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

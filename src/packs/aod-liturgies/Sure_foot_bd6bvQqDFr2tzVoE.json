@@ -1,0 +1,28 @@
+{
+ "_id": "bd6bvQqDFr2tzVoE",
+ "_key": "!items!bd6bvQqDFr2tzVoE",
+ "name": "Sure-foot",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Sleipnir (the Eight-Legged).</em></p><p><strong>Effect:</strong> Ignore difficult terrain for 1 round</p>"
+  },
+  "level": 0
+ },
+ "folder": "gxfVzdg2gGIjZuj0",
+ "sort": 190,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "sleipnir",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

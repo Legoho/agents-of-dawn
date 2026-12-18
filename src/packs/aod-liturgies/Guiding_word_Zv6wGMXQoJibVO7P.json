@@ -1,0 +1,29 @@
+{
+ "_id": "Zv6wGMXQoJibVO7P",
+ "_key": "!items!Zv6wGMXQoJibVO7P",
+ "name": "Guiding word",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> +1 on one attack, save or skill check within 1 min [guidance]</p><p><strong>Lists:</strong> G W · S0</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 0
+ },
+ "folder": "voGpCvK7NfUHbeyq",
+ "sort": 3,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · S0",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

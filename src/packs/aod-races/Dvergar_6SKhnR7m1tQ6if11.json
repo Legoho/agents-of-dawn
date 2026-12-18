@@ -1,0 +1,26 @@
+{
+ "_id": "6SKhnR7m1tQ6if11",
+ "_key": "!items!6SKhnR7m1tQ6if11",
+ "name": "Dvergar",
+ "type": "race",
+ "img": "icons/environment/people/group.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>9 race points.</em></p><p>Dvergar are stone-born smiths and the natural rune carvers. Snorri says they quickened like maggots in Ymir's flesh; Völuspá says Mótsognir and Durinn shaped them from the giant's blood and bones. They forged Mjölnir, Draupnir, Skíðblaðnir and Gleipnir, the fetter that held Fenrir. In Alvíssmál, Thor keeps the dwarf Alvíss talking until the dawn catches him, and the sun is still their bane.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Humanoid (dvergr)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / slow (20 ft., never reduced by armour or load)</td>\n<td>–1</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Con, +2 Int, –2 Cha</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Dvergmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Hardy</td>\n<td>+2 saves vs poison, spells and gifts</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Stability</td>\n<td>+4 CMD vs bull rush and trip while standing on the ground</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Craftsman</td>\n<td>+2 Craft and Profession checks for metal or stone</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Greed</td>\n<td>+2 Appraise on gold, gems and treasure</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Stonecunning</td>\n<td>+2 Perception vs stonework; automatic check within 10 ft.</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Rune-wise <em>(adapted)</em></td>\n<td>+2 on Inscription checks and on identifying runic work</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Gleipnir's makers <em>(adapted)</em></td>\n<td>+2 CMB to bind or tie a creature; DCs to escape your bonds +2</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Darkvision</td>\n<td>60 ft.</td>\n<td>2</td>\n</tr>\n<tr>\n<td>Sun-caught (light sensitivity)</td>\n<td>Dazzled in bright sunlight</td>\n<td>–1</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>9</strong></td>\n</tr>\n</tbody>\n</table>\n<p>Rune-wise replaces the ARG Arcane focus. Gleipnir's makers is priced as a narrow combat-manoeuvre bonus.</p>\n<p><strong>Favored class:</strong> Rune Carver. Alternate reward: +1/2 on Inscription checks per level.</p>"
+  },
+  "size": "med"
+ },
+ "folder": null,
+ "sort": 1000,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "rp": 9
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

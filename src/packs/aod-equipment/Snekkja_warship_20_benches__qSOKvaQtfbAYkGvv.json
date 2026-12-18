@@ -1,0 +1,29 @@
+{
+ "_id": "qSOKvaQtfbAYkGvv",
+ "_key": "!items!qSOKvaQtfbAYkGvv",
+ "name": "Snekkja (warship, 20 benches)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5,000 gp</p><p><strong>Crew:</strong> 40</p><p><strong>Passengers:</strong> 20</p><p><strong>Speed:</strong> 4 mph oar, 7 mph sail</p><p><strong>Notes:</strong> The raider's ship; beaches anywhere</p>"
+  },
+  "price": 5000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 302,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "_id": "MdtXOCV8LO4RDZBU",
+ "_key": "!folders!MdtXOCV8LO4RDZBU",
+ "name": "Canon of Idunn",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 106,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

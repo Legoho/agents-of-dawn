@@ -1,0 +1,27 @@
+{
+ "_id": "dZKHlT6fC3Q5p7dd",
+ "_key": "!items!dZKHlT6fC3Q5p7dd",
+ "name": "Stave-Breaker",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Fighting casters</em></p><p><strong>Prerequisites:</strong> Improved Sunder</p><p><strong>Benefit:</strong> Sunder staves and stones without provoking. When you destroy one with an On breaking Trigger, you choose whether it fires or goes dark</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 1050,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Fighting casters"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

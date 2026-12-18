@@ -1,0 +1,27 @@
+{
+ "_id": "XwoKmNDVcOyULnwl",
+ "_key": "!items!XwoKmNDVcOyULnwl",
+ "name": "Field Surgeon",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Skills and lore</em></p><p><strong>Prerequisites:</strong> Heal 3 ranks</p><p><strong>Benefit:</strong> Stabilise a dying creature as a move action. Treating a Wound takes 1 hour of care instead of a day (still DC 20)</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 210,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Skills and lore"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

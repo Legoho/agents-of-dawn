@@ -1,0 +1,29 @@
+{
+ "_id": "3xTVRSlN0wXCNHRL",
+ "_key": "!items!3xTVRSlN0wXCNHRL",
+ "name": "Drive out",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> One creature from another of the Nine Worlds is hurled home; the caster gets +1 DC per item hateful to it [banishment]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 6
+ },
+ "folder": "AGG1X9NhtsLOyY5M",
+ "sort": 88,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

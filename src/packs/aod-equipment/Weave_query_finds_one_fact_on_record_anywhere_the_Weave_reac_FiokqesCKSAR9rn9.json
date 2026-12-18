@@ -1,0 +1,29 @@
+{
+ "_id": "FiokqesCKSAR9rn9",
+ "_key": "!items!FiokqesCKSAR9rn9",
+ "name": "Weave query (finds one fact on record anywhere the Weave reaches)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 50 gp</p><p><strong>Notes:</strong> Tech: Tier 4 (Weave of Yggdrasil)</p>"
+  },
+  "price": 50.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 274,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

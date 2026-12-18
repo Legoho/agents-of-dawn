@@ -1,0 +1,29 @@
+{
+ "_id": "DBPIjFsz7zC3JNfX",
+ "_key": "!items!DBPIjFsz7zC3JNfX",
+ "name": "Mail aventail",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 25 gp</p><p><strong>Weight:</strong> 3 lb</p><p><strong>Effect:</strong> +1 DR against crits only</p>"
+  },
+  "price": 25.0,
+  "weight": {
+   "value": 3.0
+  }
+ },
+ "folder": "ZFzzIcRMgt1vC6sm",
+ "sort": 67,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Armour"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

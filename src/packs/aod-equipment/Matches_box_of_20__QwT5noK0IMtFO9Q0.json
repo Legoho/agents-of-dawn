@@ -1,0 +1,31 @@
+{
+ "_id": "QwT5noK0IMtFO9Q0",
+ "_key": "!items!QwT5noK0IMtFO9Q0",
+ "name": "Matches (box of 20)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>1 gp. Light a fire as a move action. Tech: Tier 1 (Forge-dawn, basic chemistry) · Science DC 15 · none</p>"
+  },
+  "price": 1.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "pyaX0iJcfEnHWmYN",
+ "sort": 140,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made gear",
+   "tech": "Tier 1 (Forge-dawn, basic chemistry) · Science DC 15 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "2QzRnrP9YLAgU1M3",
+ "_key": "!items!2QzRnrP9YLAgU1M3",
+ "name": "Willow-bark tea",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 sp</p><p><strong>Notes:</strong> Lowers Strain fever one step for an hour (see Name magic supplies for the stronger draught)</p>"
+  },
+  "price": 0.1,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "BIN7MmF4P8EZ6Vw6",
+ "sort": 204,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age remedies and substances"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

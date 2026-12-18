@@ -1,0 +1,30 @@
+{
+ "_id": "rZhKsolFnlgkGOj2",
+ "_key": "!items!rZhKsolFnlgkGOj2",
+ "name": "Javelin",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 gp</p><p><strong>Damage:</strong> 1d6</p><p><strong>Crit:</strong> ×2</p><p><strong>Range:</strong> 30 ft</p><p><strong>Weight:</strong> 2 lb</p><p><strong>Type:</strong> P</p><p><strong>Traits:</strong> Thrown</p>"
+  },
+  "subType": "simple",
+  "price": 1.0,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "XtIpcSyrodOyicaH",
+ "sort": 6,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Simple weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

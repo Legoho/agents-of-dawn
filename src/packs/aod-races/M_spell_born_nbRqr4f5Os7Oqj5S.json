@@ -1,0 +1,26 @@
+{
+ "_id": "nbRqr4f5Os7Oqj5S",
+ "_key": "!items!nbRqr4f5Os7Oqj5S",
+ "name": "Múspell-born",
+ "type": "race",
+ "img": "icons/environment/people/group.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>8 race points.</em></p><p>Múspell-born are fire-touched folk who carry the heat of Múspellsheimr: hot-blooded, loud and hard to ignore. Before the world existed, Múspell's heat met Niflheimr's ice in Ginnungagap. At Ragnarök Múspell's sons rode out behind Surtr and broke Bifröst beneath them, and Surtr's fire burned the world. Múspell-born were born where that fire passed.</p>\n<table>\n<thead>\n<tr>\n<th>Quality / trait</th>\n<th>Choice</th>\n<th>RP</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Type</td>\n<td>Outsider (native); darkvision 60 ft. included</td>\n<td>3</td>\n</tr>\n<tr>\n<td>Size / speed</td>\n<td>Medium / normal (30 ft.)</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Ability modifiers</td>\n<td>Standard: +2 Con, +2 Cha, –2 Wis</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Languages</td>\n<td>Standard: Norse, Múspellsmál</td>\n<td>0</td>\n</tr>\n<tr>\n<td>Energy resistance</td>\n<td>Fire 5</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Fire-tongued <em>(elemental affinity, adapted)</em></td>\n<td>+1 save DC on fire spells of any tradition</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Surtr's spark <em>(gift)</em></td>\n<td>1/day: a cone of flame (tier 1)</td>\n<td>1</td>\n</tr>\n<tr>\n<td>Skill bonus</td>\n<td>+2 Ride: Múspell's sons rode to the last battle</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td><strong>8</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Favored class:</strong> Berserker. Alternate reward: +1/2 fire resistance per level.</p>"
+  },
+  "size": "med"
+ },
+ "folder": null,
+ "sort": 7000,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "rp": 8
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

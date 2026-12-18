@@ -1,0 +1,21 @@
+{
+ "_id": "R3WjpTdkos2iiPVG",
+ "_key": "!macros!R3WjpTdkos2iiPVG",
+ "name": "Set active DC",
+ "type": "script",
+ "img": "icons/sundries/gaming/dice-runed-brown.webp",
+ "command": "// GM: set the DC that every new d20 roll in chat is read against (degrees of success).\ngame.agentsOfDawn.promptActiveDC();",
+ "scope": "global",
+ "folder": null,
+ "sort": 1000,
+ "author": null,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

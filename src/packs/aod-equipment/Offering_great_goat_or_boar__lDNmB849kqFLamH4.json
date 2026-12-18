@@ -1,0 +1,29 @@
+{
+ "_id": "lDNmB849kqFLamH4",
+ "_key": "!items!lDNmB849kqFLamH4",
+ "name": "Offering, great (goat or boar)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 3 gp</p><p><strong>Notes:</strong> +1 on a Rites check to read Favor</p>"
+  },
+  "price": 3.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "x4CCfm9dLm4SJHOx",
+ "sort": 187,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Divine magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

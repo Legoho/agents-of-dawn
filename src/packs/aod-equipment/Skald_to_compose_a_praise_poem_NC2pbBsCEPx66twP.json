@@ -1,0 +1,29 @@
+{
+ "_id": "NC2pbBsCEPx66twP",
+ "_key": "!items!NC2pbBsCEPx66twP",
+ "name": "Skald to compose a praise-poem",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 10–100 gp</p><p><strong>Notes:</strong> A good poem spreads your name: +1 Glory once per session in the region where it is known</p>"
+  },
+  "price": 100.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 263,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "DM5caVpcoMzyHoNt",
+ "_key": "!items!DM5caVpcoMzyHoNt",
+ "name": "Hand in the mouth",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Tyr (the One-Handed).</em></p><p><strong>Effect:</strong> Seal an oath; whoever breaks it takes 6d6 and bears a visible mark</p>"
+  },
+  "level": 4
+ },
+ "folder": "MTeR3PYEaM0J5wNq",
+ "sort": 145,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "tyr",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

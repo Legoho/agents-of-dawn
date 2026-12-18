@@ -1,0 +1,27 @@
+{
+ "_id": "gqqNNXXUblqzmcow",
+ "_key": "!items!gqqNNXXUblqzmcow",
+ "name": "Peacebinder",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Divine</em></p><p><strong>Prerequisites:</strong> Ordained (Wanderers of the World Tree)</p><p><strong>Benefit:</strong> Your parley DC is +2. A group that refuses your parley still takes −1 on attacks against you for that fight</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 440,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Divine"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

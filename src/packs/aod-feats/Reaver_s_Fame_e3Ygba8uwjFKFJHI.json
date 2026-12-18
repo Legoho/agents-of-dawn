@@ -1,0 +1,27 @@
+{
+ "_id": "e3Ygba8uwjFKFJHI",
+ "_key": "!items!e3Ygba8uwjFKFJHI",
+ "name": "Reaver's Fame",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Glory, Wounds and Hated foe</em></p><p><strong>Prerequisites:</strong> BAB +3</p><p><strong>Benefit:</strong> Once per fight, dropping a foe of CR equal to your level − 2 or higher earns 1 Glory</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 1110,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Glory, Wounds and Hated foe"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

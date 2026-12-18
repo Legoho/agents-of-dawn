@@ -1,0 +1,29 @@
+{
+ "_id": "L86JSr0lWK9KI0lp",
+ "_key": "!items!L86JSr0lWK9KI0lp",
+ "name": "Well-gazing",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> See and hear one creature anywhere on Midgard through still water [scrying]</p><p><strong>Lists:</strong> W</p><p><strong>Priesthood:</strong> Tree</p>"
+  },
+  "level": 4
+ },
+ "folder": "xStahmmUOz97HkNW",
+ "sort": 68,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "W",
+   "priesthood": "tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "36zaohPt5dGHW7Xb",
+ "_key": "!items!36zaohPt5dGHW7Xb",
+ "name": "Manacles, iron",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 15 gp</p><p><strong>Weight:</strong> 2 lb</p><p><strong>Notes:</strong> DC 28 to slip; thralls' fetters are cheaper and DC 20</p>"
+  },
+  "price": 15.0,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 121,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

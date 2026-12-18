@@ -1,0 +1,27 @@
+{
+ "_id": "dnYTj1Ku47DnZyRY",
+ "_key": "!items!dnYTj1Ku47DnZyRY",
+ "name": "Fevered Spell",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Metamagic feat</em></p><p><strong>Increase:</strong> +2</p><p><strong>Effect:</strong> Creatures harmed are sickened for 1 round per tier (Fort negates): the caster's Strain sickness passes into them</p><p><strong>Tradition:</strong> All</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "y5KaBvKbskHhDFXH",
+ "sort": 1240,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "metamagic",
+   "group": ""
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "EytNLS1tXHYvZcME",
+ "_key": "!items!EytNLS1tXHYvZcME",
+ "name": "Mirror, polished bronze",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 10 gp</p><p><strong>Weight:</strong> 0.5 lb</p>"
+  },
+  "price": 10.0,
+  "weight": {
+   "value": 0.5
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 125,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

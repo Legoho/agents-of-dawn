@@ -1,0 +1,29 @@
+{
+ "_id": "5eixLsTAqVCiTGMF",
+ "_key": "!items!5eixLsTAqVCiTGMF",
+ "name": "Grave-chill",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Touch deals 1d3 cold; a dying creature loses 1 hp [bleed]</p><p><strong>Lists:</strong> G</p><p><strong>Priesthood:</strong> Children</p>"
+  },
+  "level": 0
+ },
+ "folder": "voGpCvK7NfUHbeyq",
+ "sort": 2,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G",
+   "priesthood": "children",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

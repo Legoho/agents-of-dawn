@@ -1,0 +1,29 @@
+{
+ "_id": "ZoOlAN0M7UmlNbYU",
+ "_key": "!items!ZoOlAN0M7UmlNbYU",
+ "name": "Throwing-stones (river-smoothed, 10)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 cp</p><p><strong>Weight:</strong> 2 lb</p><p><strong>Notes:</strong> Blanks for thrown rune-stones</p>"
+  },
+  "price": 0.05,
+  "weight": {
+   "value": 2.0
+  }
+ },
+ "folder": "qLg3nELMCuC0xVG4",
+ "sort": 171,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Rune magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

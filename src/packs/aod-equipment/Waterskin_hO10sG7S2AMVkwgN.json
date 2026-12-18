@@ -1,0 +1,29 @@
+{
+ "_id": "hO10sG7S2AMVkwgN",
+ "_key": "!items!hO10sG7S2AMVkwgN",
+ "name": "Waterskin",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 gp</p><p><strong>Weight:</strong> 4 lb (full)</p>"
+  },
+  "price": 1.0,
+  "weight": {
+   "value": 4.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 109,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "yur7nRFIL98e67Wc",
+ "_key": "!items!yur7nRFIL98e67Wc",
+ "name": "Brewer's tubs and kettle",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 8 gp</p><p><strong>Weight:</strong> 30 lb</p><p><strong>Notes:</strong> Proper kit for Craft (brewing)</p>"
+  },
+  "price": 8.0,
+  "weight": {
+   "value": 30.0
+  }
+ },
+ "folder": "ofdCsJnXwjxomwo2",
+ "sort": 163,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Craft and trade tools"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

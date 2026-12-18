@@ -1,0 +1,27 @@
+{
+ "_id": "lDxyFe8xkwDw6N93",
+ "_key": "!items!lDxyFe8xkwDw6N93",
+ "name": "Dazing Spell",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Metamagic feat</em></p><p><strong>Increase:</strong> +3</p><p><strong>Effect:</strong> Creatures harmed are dazed for 1 round per tier (Will negates)</p><p><strong>Tradition:</strong> All</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "y5KaBvKbskHhDFXH",
+ "sort": 1270,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "metamagic",
+   "group": ""
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

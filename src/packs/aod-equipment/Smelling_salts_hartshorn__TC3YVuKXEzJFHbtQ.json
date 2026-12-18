@@ -1,0 +1,29 @@
+{
+ "_id": "TC3YVuKXEzJFHbtQ",
+ "_key": "!items!TC3YVuKXEzJFHbtQ",
+ "name": "Smelling salts (hartshorn)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp</p><p><strong>Notes:</strong> Wake a sleeping or unconscious creature; +2 against nausea for a round</p>"
+  },
+  "price": 2.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "BIN7MmF4P8EZ6Vw6",
+ "sort": 213,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age remedies and substances"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

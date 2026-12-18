@@ -1,0 +1,21 @@
+{
+ "_id": "T3KqCnzjLW0U8DsN",
+ "_key": "!macros!T3KqCnzjLW0U8DsN",
+ "name": "Roll a Wound",
+ "type": "script",
+ "img": "icons/skills/wounds/blood-drip-droplet-red.webp",
+ "command": "// Roll on the d8 Wounds table for the selected token and add it to the Saga sheet.\ngame.agentsOfDawn.rollWound();",
+ "scope": "global",
+ "folder": null,
+ "sort": 3000,
+ "author": null,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

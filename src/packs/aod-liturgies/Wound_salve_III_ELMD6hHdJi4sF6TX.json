@@ -1,0 +1,29 @@
+{
+ "_id": "ELMD6hHdJi4sF6TX",
+ "_key": "!items!ELMD6hHdJi4sF6TX",
+ "name": "Wound-salve III",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Heal 3d8 + CL (max +15) [cure serious wounds]</p><p><strong>Lists:</strong> G W · O4 · S3</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 3
+ },
+ "folder": "iG0B9rJo8uAVtY5s",
+ "sort": 58,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · O4 · S3",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

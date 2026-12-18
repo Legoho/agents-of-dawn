@@ -1,0 +1,27 @@
+{
+ "_id": "F7nKEmULAgBrp2mG",
+ "_key": "!items!F7nKEmULAgBrp2mG",
+ "name": "Hold the Bridge",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Shield wall and the line</em></p><p><strong>Prerequisites:</strong> Wall-Anchor</p><p><strong>Benefit:</strong> Holding a doorway, bridge or wall together counts as holding it alone for Glory; each of you earns it</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1360,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Shield wall and the line"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

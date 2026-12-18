@@ -1,0 +1,30 @@
+{
+ "_id": "cN0ggFxHi5cNS2Cz",
+ "_key": "!items!cN0ggFxHi5cNS2Cz",
+ "name": "Spear",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 gp</p><p><strong>Damage:</strong> 1d8</p><p><strong>Crit:</strong> ×3</p><p><strong>Range:</strong> 20 ft</p><p><strong>Weight:</strong> 6 lb</p><p><strong>Type:</strong> P</p><p><strong>Traits:</strong> One or two hands, Brace, Thrown</p>"
+  },
+  "subType": "simple",
+  "price": 2.0,
+  "weight": {
+   "value": 6.0
+  }
+ },
+ "folder": "XtIpcSyrodOyicaH",
+ "sort": 5,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Simple weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

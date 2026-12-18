@@ -1,0 +1,28 @@
+{
+ "_id": "ZxxvqdsMzQ9sH5iI",
+ "_key": "!items!ZxxvqdsMzQ9sH5iI",
+ "name": "Wolf-shape",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Váli (the Wolf-Son).</em></p><p><strong>Effect:</strong> Become a dire wolf for 1 min / level</p>"
+  },
+  "level": 4
+ },
+ "folder": "4q8PCJ351pd6MpiM",
+ "sort": 202,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "vali",
+   "priesthood": "children"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

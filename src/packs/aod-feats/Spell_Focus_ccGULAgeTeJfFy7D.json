@@ -1,0 +1,27 @@
+{
+ "_id": "ccGULAgeTeJfFy7D",
+ "_key": "!items!ccGULAgeTeJfFy7D",
+ "name": "Spell Focus",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Any caster</em></p><p><strong>Prerequisites:</strong> Any caster</p><p><strong>Benefit:</strong> +1 save DC for one focus: an Effect rune (runic), a Name (Name) or one kind of liturgy, such as healing, harming, warding or binding (divine)</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 450,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Any caster"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

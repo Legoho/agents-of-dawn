@@ -1,0 +1,27 @@
+{
+ "_id": "TPFo8zbvwtCbJAva",
+ "_key": "!items!TPFo8zbvwtCbJAva",
+ "name": "Disrupter",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Fighting casters</em></p><p><strong>Prerequisites:</strong> BAB +4</p><p><strong>Benefit:</strong> Damage you deal to a caster mid full-round casting (field carving, petition) adds +4 to their Concentration DC. +2 on AoOs against a creature carving a rune</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 1060,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Fighting casters"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

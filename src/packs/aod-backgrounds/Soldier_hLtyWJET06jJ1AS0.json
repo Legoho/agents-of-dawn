@@ -1,0 +1,27 @@
+{
+ "_id": "hLtyWJET06jJ1AS0",
+ "_key": "!items!hLtyWJET06jJ1AS0",
+ "name": "Soldier",
+ "type": "feat",
+ "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Earthborn background</em></p><p>A serving or former soldier, comfortable with discipline, small-unit tactics and violence. Midgard's shield walls are older than anything they drilled for, but the logic of holding a line is the same.</p>\n<ul>\n<li><strong>Drilled:</strong> +1 on initiative, and allies adjacent to the Soldier in a shield wall gain +1 on Will saves against fear.</li>\n<li><strong>Kit:</strong> a combat knife, a field kit and their uniform; any firearm and its ammunition follow the weapons doc once firearms are settled.</li>\n<li><strong>Hooks:</strong> a jarl offers them a ship and a crew to train; a comrade taken the same day arrived three centuries earlier and is now a saga-hero of the other side.</li>\n</ul>"
+  },
+  "subType": "trait"
+ },
+ "folder": "IwOT0032qMa4Pns9",
+ "sort": 30,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "background": "soldier",
+   "era": "earthborn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

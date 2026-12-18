@@ -1,0 +1,27 @@
+{
+ "_id": "38kZLFR7mOULkO6g",
+ "_key": "!items!38kZLFR7mOULkO6g",
+ "name": "Winter-Born",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Body and grit</em></p><p><strong>Prerequisites:</strong> Con 13</p><p><strong>Benefit:</strong> Treat severe cold as ordinary cold; +2 on saves against cold effects, including Frost Forms and Isa runes</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 60,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Body and grit"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "K4q4hYiH3XuJG4ez",
+ "_key": "!items!K4q4hYiH3XuJG4ez",
+ "name": "Make whole",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> End one negative level or all ability damage to one score [restoration]</p><p><strong>Lists:</strong> G W · O4</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 4
+ },
+ "folder": "xStahmmUOz97HkNW",
+ "sort": 63,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · O4",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

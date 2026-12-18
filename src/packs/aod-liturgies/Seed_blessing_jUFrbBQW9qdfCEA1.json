@@ -1,0 +1,28 @@
+{
+ "_id": "jUFrbBQW9qdfCEA1",
+ "_key": "!items!jUFrbBQW9qdfCEA1",
+ "name": "Seed-blessing",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Sif (the Golden-Haired).</em></p><p><strong>Effect:</strong> Planted seeds sprout within a day</p>"
+  },
+  "level": 0
+ },
+ "folder": "MLGNFX1ZwYMQuxdL",
+ "sort": 153,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "sif",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

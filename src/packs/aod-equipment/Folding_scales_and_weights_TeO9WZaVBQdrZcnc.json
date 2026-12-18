@@ -1,0 +1,29 @@
+{
+ "_id": "TeO9WZaVBQdrZcnc",
+ "_key": "!items!TeO9WZaVBQdrZcnc",
+ "name": "Folding scales and weights",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 10 gp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> Needed to trade in hack-silver; +2 Appraise-style Profession (merchant) checks</p>"
+  },
+  "price": 10.0,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 126,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

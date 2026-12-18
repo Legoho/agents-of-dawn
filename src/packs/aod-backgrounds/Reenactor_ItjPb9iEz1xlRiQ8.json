@@ -1,0 +1,27 @@
+{
+ "_id": "ItjPb9iEz1xlRiQ8",
+ "_key": "!items!ItjPb9iEz1xlRiQ8",
+ "name": "Reenactor",
+ "type": "feat",
+ "img": "icons/sundries/documents/document-sealed-brown-red.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Earthborn background</em></p><p>A living-history hobbyist who built replica longships, forged their own seax and learned Old Norse from textbooks. They were taken at a festival, dressed for the part, which helps, and speaking a grammar four hundred years out of date, which doesn't.</p>\n<ul>\n<li><strong>Knows the Customs:</strong> no -2 anachronism penalty on Diplomacy at a Thing; the penalty on Lore (Law) and Lore (Sagas) still applies. Locals peg them at once as foreign but well-raised.</li>\n<li><strong>Kit:</strong> replica clothing, a seax and a round shield (ordinary, usable gear); Craft (Smithing) or Craft (Shipwright) as an extra class skill.</li>\n<li><strong>Hooks:</strong> a dvergar smith recognises the pattern of their seax, taught to his grandfather by an earlier hopper; a skald mocks their textbook Norse in a flyting and they must answer.</li>\n</ul>"
+  },
+  "subType": "trait"
+ },
+ "folder": "IwOT0032qMa4Pns9",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "background": "reenactor",
+   "era": "earthborn"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

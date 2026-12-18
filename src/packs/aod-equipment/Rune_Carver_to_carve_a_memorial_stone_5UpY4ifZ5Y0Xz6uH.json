@@ -1,0 +1,29 @@
+{
+ "_id": "5UpY4ifZ5Y0Xz6uH",
+ "_key": "!items!5UpY4ifZ5Y0Xz6uH",
+ "name": "Rune Carver to carve a memorial stone",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 50 gp</p><p><strong>Notes:</strong> Raises a family's standing; Saga-age wealth display</p>"
+  },
+  "price": 50.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 265,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

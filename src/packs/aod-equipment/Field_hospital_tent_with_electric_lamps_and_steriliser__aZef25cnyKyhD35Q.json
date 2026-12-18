@@ -1,0 +1,31 @@
+{
+ "_id": "aZef25cnyKyhD35Q",
+ "_key": "!items!aZef25cnyKyhD35Q",
+ "name": "Field hospital tent (with electric lamps and steriliser)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>5,000 gp; wagon-load. Workshop for Medicine (+2); treats 10 patients at once. Tech: Tier 3 (Lightning-age) · Medicine DC 20 with Electronics 1+ rank · generator or rune-cells</p>"
+  },
+  "price": 5000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "4FFaP5dzCgX0GlgT",
+ "sort": 199,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made kits",
+   "tech": "Tier 3 (Lightning-age) · Medicine DC 20 with Electronics 1+ rank · generator or rune-cells",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

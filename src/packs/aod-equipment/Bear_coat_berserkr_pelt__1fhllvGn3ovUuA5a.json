@@ -1,0 +1,35 @@
+{
+ "_id": "1fhllvGn3ovUuA5a",
+ "_key": "!items!1fhllvGn3ovUuA5a",
+ "name": "Bear-coat (berserkr pelt)",
+ "type": "equipment",
+ "img": "icons/equipment/chest/breastplate-scale-grey.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 40 gp</p><p><strong>Category:</strong> Light</p><p><strong>AC:</strong> +3</p><p><strong>Max Dex:</strong> +4</p><p><strong>ACP:</strong> −2</p><p><strong>Speed:</strong> 30 ft</p><p><strong>Weight:</strong> 20 lb</p>"
+  },
+  "subType": "armor",
+  "armor": {
+   "value": 3,
+   "dex": 4,
+   "acp": 2
+  },
+  "price": 40.0,
+  "weight": {
+   "value": 20.0
+  }
+ },
+ "folder": "ZFzzIcRMgt1vC6sm",
+ "sort": 59,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Armour"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

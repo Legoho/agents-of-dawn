@@ -1,0 +1,28 @@
+{
+ "_id": "M2I0PVASQXyoeX6Q",
+ "_key": "!items!M2I0PVASQXyoeX6Q",
+ "name": "Norn's glance",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Yggdrasil (the World Ash).</em></p><p><strong>Effect:</strong> See the most likely fate of one creature over the next day</p>"
+  },
+  "level": 5
+ },
+ "folder": "hryc2bdQz3cEiSED",
+ "sort": 208,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "yggdrasil",
+   "priesthood": "tree"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

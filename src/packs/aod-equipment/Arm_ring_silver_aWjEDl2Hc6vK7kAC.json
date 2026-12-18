@@ -1,0 +1,29 @@
+{
+ "_id": "aWjEDl2Hc6vK7kAC",
+ "_key": "!items!aWjEDl2Hc6vK7kAC",
+ "name": "Arm-ring, silver",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 20 gp</p><p><strong>Notes:</strong> Hack-silver you wear; a lord's gift binds a follower (two arm-rings hold two items in the wrist slot)</p>"
+  },
+  "price": 20.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "EoXplg54Kk9WWTUM",
+ "sort": 240,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

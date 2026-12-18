@@ -1,0 +1,27 @@
+{
+ "_id": "5iGIN5BGBLPkuzan",
+ "_key": "!items!5iGIN5BGBLPkuzan",
+ "name": "Combat Reflexes",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Mobility and reflexes</em></p><p><strong>Benefit:</strong> Extra attacks of opportunity per round equal to your Dex mod</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 1020,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Mobility and reflexes"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "YW9afXAb3jNBExtR",
+ "_key": "!items!YW9afXAb3jNBExtR",
+ "name": "Breath of return",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> A creature that died within 1 round returns at 1d8 + CL hp [breath of life]</p><p><strong>Lists:</strong> G W</p><p><strong>Priesthood:</strong> Council, Tree</p>"
+  },
+  "level": 5
+ },
+ "folder": "4aUvQKzL76HKV55W",
+ "sort": 76,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W",
+   "priesthood": "council, tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "iOqadFwz20rlENb8",
+ "_key": "!items!iOqadFwz20rlENb8",
+ "name": "Foe-Slayer",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Glory, Wounds and Hated foe</em></p><p><strong>Prerequisites:</strong> Ordained or sworn follower, BAB +3</p><p><strong>Benefit:</strong> Your Hated foe bonus also adds +2 damage</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 1140,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Glory, Wounds and Hated foe"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "iZkfl7sKLhKRXfsk",
+ "_key": "!items!iZkfl7sKLhKRXfsk",
+ "name": "Guest-right",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Foes must pass a Will save to attack the caster, until the caster attacks [sanctuary]</p><p><strong>Lists:</strong> G W · O1 · S1</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 1
+ },
+ "folder": "wJjADTJM5jPsSMPW",
+ "sort": 15,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · O1 · S1",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

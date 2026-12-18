@@ -1,0 +1,29 @@
+{
+ "_id": "sUB7v0OzMgpATW38",
+ "_key": "!items!sUB7v0OzMgpATW38",
+ "name": "Lambskin hood and catskin gloves",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 8 gp</p><p><strong>Weight:</strong> 1 lb</p><p><strong>Notes:</strong> The seer's garb; +1 Diplomacy with folk who hire seers</p>"
+  },
+  "price": 8.0,
+  "weight": {
+   "value": 1.0
+  }
+ },
+ "folder": "F1S8XbGRpmkfvrAP",
+ "sort": 179,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Name magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

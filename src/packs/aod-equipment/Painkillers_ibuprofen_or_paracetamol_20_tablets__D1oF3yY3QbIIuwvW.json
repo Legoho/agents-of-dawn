@@ -1,0 +1,31 @@
+{
+ "_id": "D1oF3yY3QbIIuwvW",
+ "_key": "!items!D1oF3yY3QbIIuwvW",
+ "name": "Painkillers (ibuprofen or paracetamol, 20 tablets)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>30 gp. As aspirin: lower Strain fever one step for 4 hours. Copy: Tier 2 (aspirin)</p>"
+  },
+  "price": 30.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "mqY61dGp3cTZhdrA",
+ "sort": 337,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Medical relics",
+   "tech": null,
+   "copy": "Tier 2 (aspirin)"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

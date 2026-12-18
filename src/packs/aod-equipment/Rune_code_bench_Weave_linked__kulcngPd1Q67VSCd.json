@@ -1,0 +1,31 @@
+{
+ "_id": "kulcngPd1Q67VSCd",
+ "_key": "!items!kulcngPd1Q67VSCd",
+ "name": "Rune-code bench (Weave-linked)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>15,000 gp. Workshop for both Runelore and Computers; a Rune Carver can test a rune program in the Weave before carving it (no Bug on a natural 1). Tech: Tier 4 (Weave of Yggdrasil, the computer) · Computers DC 30 with Runelore · the Weave</p>"
+  },
+  "price": 15000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "4FFaP5dzCgX0GlgT",
+ "sort": 200,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made kits",
+   "tech": "Tier 4 (Weave of Yggdrasil, the computer) · Computers DC 30 with Runelore · the Weave",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "dqm7QupAjt3ncqyA",
+ "_key": "!items!dqm7QupAjt3ncqyA",
+ "name": "Jarl's outfit (dyed silk-trimmed tunic, gold-woven band)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 75 gp</p><p><strong>Weight:</strong> 6 lb</p><p><strong>Notes:</strong> +2 Diplomacy at a jarl's hall</p>"
+  },
+  "price": 75.0,
+  "weight": {
+   "value": 6.0
+  }
+ },
+ "folder": "EoXplg54Kk9WWTUM",
+ "sort": 238,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

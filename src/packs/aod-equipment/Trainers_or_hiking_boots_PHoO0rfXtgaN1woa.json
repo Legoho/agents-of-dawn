@@ -1,0 +1,31 @@
+{
+ "_id": "PHoO0rfXtgaN1woa",
+ "_key": "!items!PHoO0rfXtgaN1woa",
+ "name": "Trainers or hiking boots",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>40 gp. +1 Acrobatics; wear out in about 5 years of travel. Copy: Tier 2 (vulcanised rubber soles)</p>"
+  },
+  "price": 40.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "a2lB7RRSgClswxwP",
+ "sort": 343,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing and gear relics",
+   "tech": null,
+   "copy": "Tier 2 (vulcanised rubber soles)"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

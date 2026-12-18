@@ -1,0 +1,29 @@
+{
+ "_id": "ChMztaAO65fSHVU6",
+ "_key": "!items!ChMztaAO65fSHVU6",
+ "name": "Disguise kit (dyes, wigs, cloaks)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 25 gp</p><p><strong>Weight:</strong> 5 lb</p><p><strong>Notes:</strong> +2 Guile to disguise; 10 uses</p>"
+  },
+  "price": 25.0,
+  "weight": {
+   "value": 5.0
+  }
+ },
+ "folder": "ofdCsJnXwjxomwo2",
+ "sort": 165,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Craft and trade tools"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

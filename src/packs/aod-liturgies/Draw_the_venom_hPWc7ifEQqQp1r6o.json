@@ -1,0 +1,29 @@
+{
+ "_id": "hPWc7ifEQqQp1r6o",
+ "_key": "!items!hPWc7ifEQqQp1r6o",
+ "name": "Draw the venom",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> End one poison and grant immunity to it for 10 min / level [neutralize poison]</p><p><strong>Lists:</strong> G W · O4 · S4</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 4
+ },
+ "folder": "xStahmmUOz97HkNW",
+ "sort": 60,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · O4 · S4",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

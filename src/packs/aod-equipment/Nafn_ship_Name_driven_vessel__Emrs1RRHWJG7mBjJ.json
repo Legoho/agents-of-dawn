@@ -1,0 +1,31 @@
+{
+ "_id": "Emrs1RRHWJG7mBjJ",
+ "_key": "!items!Emrs1RRHWJG7mBjJ",
+ "name": "Nafn-ship (Name-driven vessel)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>20,000 gp. A ship whose true Name has been woken; it answers its Namer and moves against wind and current at 8 mph. Steered with Vehicles; builds Strain in its Namer on hard sailing. Tech: Tier 2 (Rune-engines) · Engineering DC 22 + a Namespeaker's bridge · Named will</p>"
+  },
+  "price": 20000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 312,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats",
+   "tech": "Tier 2 (Rune-engines) · Engineering DC 22 + a Namespeaker's bridge · Named will",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

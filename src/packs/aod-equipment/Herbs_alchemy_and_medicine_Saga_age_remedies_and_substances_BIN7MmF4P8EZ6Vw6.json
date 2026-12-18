@@ -1,0 +1,16 @@
+{
+ "_id": "BIN7MmF4P8EZ6Vw6",
+ "_key": "!folders!BIN7MmF4P8EZ6Vw6",
+ "name": "Herbs, alchemy and medicine — Saga-age remedies and substances",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 201,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

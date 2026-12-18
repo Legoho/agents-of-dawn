@@ -1,0 +1,16 @@
+{
+ "_id": "hbPlBOFbub0vb00a",
+ "_key": "!folders!hbPlBOFbub0vb00a",
+ "name": "Canon of Hel",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 111,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

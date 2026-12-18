@@ -1,0 +1,28 @@
+{
+ "_id": "F91gxKISD4Dn0pvK",
+ "_key": "!items!F91gxKISD4Dn0pvK",
+ "name": "Thunder over Midgard",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Thor (Midgard's Warder).</em></p><p><strong>Effect:</strong> Command the storm over 10 miles for a day; call a lightning bolt (10d10) each round</p>"
+  },
+  "level": 9
+ },
+ "folder": "cbAukGaBobAF3YPR",
+ "sort": 137,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "thor",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

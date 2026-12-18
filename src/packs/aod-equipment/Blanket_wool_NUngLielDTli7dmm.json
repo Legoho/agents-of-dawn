@@ -1,0 +1,29 @@
+{
+ "_id": "NUngLielDTli7dmm",
+ "_key": "!items!NUngLielDTli7dmm",
+ "name": "Blanket, wool",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 sp</p><p><strong>Weight:</strong> 3 lb</p>"
+  },
+  "price": 0.5,
+  "weight": {
+   "value": 3.0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 93,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

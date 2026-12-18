@@ -1,0 +1,29 @@
+{
+ "_id": "84FHamyphECRO6mS",
+ "_key": "!items!84FHamyphECRO6mS",
+ "name": "Tablet-weaving cards and heddle",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 gp</p><p><strong>Notes:</strong> Proper kit for braids and trim</p>"
+  },
+  "price": 1.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ofdCsJnXwjxomwo2",
+ "sort": 161,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Craft and trade tools"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

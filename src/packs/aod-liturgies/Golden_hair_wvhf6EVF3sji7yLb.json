@@ -1,0 +1,28 @@
+{
+ "_id": "wvhf6EVF3sji7yLb",
+ "_key": "!items!wvhf6EVF3sji7yLb",
+ "name": "Golden hair",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Sif (the Golden-Haired).</em></p><p><strong>Effect:</strong> Regrow a lost limb, or lift a blight from a district</p>"
+  },
+  "level": 6
+ },
+ "folder": "MLGNFX1ZwYMQuxdL",
+ "sort": 156,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "sif",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

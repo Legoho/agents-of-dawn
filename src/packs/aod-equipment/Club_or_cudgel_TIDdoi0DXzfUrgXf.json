@@ -1,0 +1,30 @@
+{
+ "_id": "TIDdoi0DXzfUrgXf",
+ "_key": "!items!TIDdoi0DXzfUrgXf",
+ "name": "Club or cudgel",
+ "type": "weapon",
+ "img": "icons/weapons/axes/axe-broad-black.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Damage:</strong> 1d6</p><p><strong>Crit:</strong> ×2</p><p><strong>Range:</strong> 10 ft</p><p><strong>Weight:</strong> 3 lb</p><p><strong>Type:</strong> B</p><p><strong>Traits:</strong> Thrown</p>"
+  },
+  "subType": "simple",
+  "price": 0,
+  "weight": {
+   "value": 3.0
+  }
+ },
+ "folder": "XtIpcSyrodOyicaH",
+ "sort": 2,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Simple weapons"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

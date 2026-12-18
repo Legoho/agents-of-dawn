@@ -1,0 +1,29 @@
+{
+ "_id": "Vnq3gJh1DnumMnHX",
+ "_key": "!items!Vnq3gJh1DnumMnHX",
+ "name": "Candle, tallow",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 cp</p>"
+  },
+  "price": 0.01,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 96,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

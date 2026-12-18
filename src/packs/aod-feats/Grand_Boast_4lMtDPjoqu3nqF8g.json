@@ -1,0 +1,27 @@
+{
+ "_id": "4lMtDPjoqu3nqF8g",
+ "_key": "!items!4lMtDPjoqu3nqF8g",
+ "name": "Grand Boast",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Glory and fame</em></p><p><strong>Prerequisites:</strong> Cha 13, level 5</p><p><strong>Benefit:</strong> Once per session, make a grand boast the GM judges very hard. Fulfilled: +3 Glory, and your Glory maximum is 6 for the rest of the session. Broken: lose all Glory and earn none for the rest of the session</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 240,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Glory and fame"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

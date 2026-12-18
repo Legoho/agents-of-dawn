@@ -1,0 +1,28 @@
+{
+ "_id": "kPbOcK7iJnbM5Jro",
+ "_key": "!items!kPbOcK7iJnbM5Jro",
+ "name": "Threshold-ward",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Canon liturgy of Heimdall (the Watchman).</em></p><p><strong>Effect:</strong> One door or gate; anyone who crosses it unseen is revealed and the caster wakes</p>"
+  },
+  "level": 3
+ },
+ "folder": "jG5yVGRXruo3KmG5",
+ "sort": 149,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "canon": "heimdall",
+   "priesthood": "council"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

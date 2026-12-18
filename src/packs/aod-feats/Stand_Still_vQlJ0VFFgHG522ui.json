@@ -1,0 +1,27 @@
+{
+ "_id": "vQlJ0VFFgHG522ui",
+ "_key": "!items!vQlJ0VFFgHG522ui",
+ "name": "Stand Still",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Mobility and reflexes</em></p><p><strong>Prerequisites:</strong> Combat Reflexes</p><p><strong>Benefit:</strong> When your AoO against a moving foe hits, it stops moving for the turn</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 1030,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Mobility and reflexes"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

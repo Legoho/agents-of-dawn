@@ -1,0 +1,29 @@
+{
+ "_id": "HAB6qYgJUqq73v1v",
+ "_key": "!items!HAB6qYgJUqq73v1v",
+ "name": "Sunrise in the hall",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Bright light in 60 ft for 10 min / level; dispels darkness of tier 3 or lower [daylight]</p><p><strong>Lists:</strong> G W · O3</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 3
+ },
+ "folder": "iG0B9rJo8uAVtY5s",
+ "sort": 54,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · O3",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

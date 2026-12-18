@@ -1,0 +1,29 @@
+{
+ "_id": "z6NNaRZItPZOx7dT",
+ "_key": "!items!z6NNaRZItPZOx7dT",
+ "name": "Ferry crossing",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 2 cp</p>"
+  },
+  "price": 0.02,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 268,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

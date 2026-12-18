@@ -1,0 +1,27 @@
+{
+ "_id": "yHGMGdGZwZybrK7f",
+ "_key": "!items!yHGMGdGZwZybrK7f",
+ "name": "Greater maneuver",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Maneuvers</em></p><p><strong>Prerequisites:</strong> The Improved feat for that maneuver, BAB +6</p><p><strong>Benefit:</strong> As above; take once per maneuver</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 910,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Maneuvers"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

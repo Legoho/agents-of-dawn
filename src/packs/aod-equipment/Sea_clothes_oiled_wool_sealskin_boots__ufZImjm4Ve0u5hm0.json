@@ -1,0 +1,29 @@
+{
+ "_id": "ufZImjm4Ve0u5hm0",
+ "_key": "!items!ufZImjm4Ve0u5hm0",
+ "name": "Sea-clothes (oiled wool, sealskin boots)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 5 gp</p><p><strong>Weight:</strong> 6 lb</p><p><strong>Notes:</strong> +2 Fort against cold and wet at sea</p>"
+  },
+  "price": 5.0,
+  "weight": {
+   "value": 6.0
+  }
+ },
+ "folder": "EoXplg54Kk9WWTUM",
+ "sort": 237,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Clothing"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

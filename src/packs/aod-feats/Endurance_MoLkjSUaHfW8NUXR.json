@@ -1,0 +1,27 @@
+{
+ "_id": "MoLkjSUaHfW8NUXR",
+ "_key": "!items!MoLkjSUaHfW8NUXR",
+ "name": "Endurance",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>General feat · Body and grit</em></p><p><strong>Benefit:</strong> +4 on checks and saves against hunger, thirst, cold, forced marches and long swims. You can sleep in medium armour without waking fatigued</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "Ct2RuEMBaLhvbcG0",
+ "sort": 40,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "general",
+   "group": "Body and grit"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

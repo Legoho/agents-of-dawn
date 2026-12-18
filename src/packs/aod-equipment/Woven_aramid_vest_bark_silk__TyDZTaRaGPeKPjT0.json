@@ -1,0 +1,31 @@
+{
+ "_id": "TyDZTaRaGPeKPjT0",
+ "_key": "!items!TyDZTaRaGPeKPjT0",
+ "name": "Woven aramid vest (bark-silk)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>2,500 gp; Light; +4 AC; Max Dex +5; ACP 0; DR 3 against firearms and piercing only; 30 ft; 8 lb. Rebuilt from hopper relic vests; a Tier 3 region can make it only as a prototype or with an Earth part. Tech: Tier 4 (Weave of Yggdrasil) · Science DC 28 · none</p>"
+  },
+  "price": 2500.0,
+  "weight": {
+   "value": 8.0
+  }
+ },
+ "folder": "sOr8YFjHwSbXZB96",
+ "sort": 76,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made armour",
+   "tech": "Tier 4 (Weave of Yggdrasil) · Science DC 28 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

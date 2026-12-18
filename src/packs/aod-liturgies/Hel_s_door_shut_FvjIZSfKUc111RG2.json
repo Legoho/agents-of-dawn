@@ -1,0 +1,29 @@
+{
+ "_id": "FvjIZSfKUc111RG2",
+ "_key": "!items!FvjIZSfKUc111RG2",
+ "name": "Hel's door shut",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Immune to death effects and negative levels for 1 min / level [death ward]</p><p><strong>Lists:</strong> G W · O4</p><p><strong>Priesthood:</strong> Council, Tree</p>"
+  },
+  "level": 4
+ },
+ "folder": "xStahmmUOz97HkNW",
+ "sort": 62,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · O4",
+   "priesthood": "council, tree",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

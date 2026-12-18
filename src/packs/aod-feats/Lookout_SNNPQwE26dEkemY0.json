@@ -1,0 +1,27 @@
+{
+ "_id": "SNNPQwE26dEkemY0",
+ "_key": "!items!SNNPQwE26dEkemY0",
+ "name": "Lookout",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Warband</em></p><p><strong>Benefit:</strong> If a partner is aware of foes at the start of a fight, so are you, and you act in the surprise round</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1420,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Warband"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "GcIlpTw75kvdrIHM",
+ "_key": "!items!GcIlpTw75kvdrIHM",
+ "name": "Cleave",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Weapons and style</em></p><p><strong>Prerequisites:</strong> Hard Blow, BAB +4</p><p><strong>Benefit:</strong> Once per round, when you drop a foe, make one attack against an adjacent foe</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 720,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Weapons and style"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

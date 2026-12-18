@@ -1,0 +1,27 @@
+{
+ "_id": "IJZNFwBTAc9vbwKn",
+ "_key": "!items!IJZNFwBTAc9vbwKn",
+ "name": "Twin Name",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Metamagic feat</em></p><p><strong>Increase:</strong> +1</p><p><strong>Effect:</strong> Add the energy of a second Name you know; half the damage is of each kind. A controlled Bleed</p><p><strong>Tradition:</strong> Name only</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "y5KaBvKbskHhDFXH",
+ "sort": 1200,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "metamagic",
+   "group": ""
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

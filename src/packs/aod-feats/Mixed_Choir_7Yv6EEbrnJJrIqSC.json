@@ -1,0 +1,27 @@
+{
+ "_id": "7Yv6EEbrnJJrIqSC",
+ "_key": "!items!7Yv6EEbrnJJrIqSC",
+ "name": "Mixed Choir",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Teamwork feat · Casters together</em></p><p><strong>Prerequisites:</strong> Any caster</p><p><strong>Benefit:</strong> When you counter or make a caster level check, an adjacent partner of another tradition lets you ignore the cross-tradition penalty</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "g0PJpfzYsQNjrBAw",
+ "sort": 1490,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "teamwork",
+   "group": "Casters together"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "EHw4TtbwW0OLnzE6",
+ "_key": "!items!EHw4TtbwW0OLnzE6",
+ "name": "Aspirin tablets (20)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>15 gp. Lower Strain fever one step for 4 hours (Strain itself stays); +2 Fort against pain effects. Tech: Tier 2 (Rune-engines) · Science DC 22 · none</p>"
+  },
+  "price": 15.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "njiwSlA35fj6AuUf",
+ "sort": 226,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made medicine and chemistry",
+   "tech": "Tier 2 (Rune-engines) · Science DC 22 · none",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

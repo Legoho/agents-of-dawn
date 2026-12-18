@@ -1,0 +1,29 @@
+{
+ "_id": "CztkxOaBAS8VZT1n",
+ "_key": "!items!CztkxOaBAS8VZT1n",
+ "name": "Seer's distaff (iron-capped staff)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 15 gp</p><p><strong>Weight:</strong> 4 lb</p><p><strong>Notes:</strong> Badge of a völva or Seiðr-seer; usable as a quarterstaff</p>"
+  },
+  "price": 15.0,
+  "weight": {
+   "value": 4.0
+  }
+ },
+ "folder": "F1S8XbGRpmkfvrAP",
+ "sort": 177,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Name magic supplies"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

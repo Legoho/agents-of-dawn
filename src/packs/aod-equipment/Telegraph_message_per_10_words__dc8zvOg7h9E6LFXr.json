@@ -1,0 +1,29 @@
+{
+ "_id": "dc8zvOg7h9E6LFXr",
+ "_key": "!items!dc8zvOg7h9E6LFXr",
+ "name": "Telegraph message (per 10 words)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 gp</p><p><strong>Notes:</strong> Tech: Tier 3 (Lightning-age, rune-circuit wiring); only between stations</p>"
+  },
+  "price": 1.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "TRUxctCwEDt4xzct",
+ "sort": 271,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Services"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

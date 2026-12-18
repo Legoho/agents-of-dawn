@@ -1,0 +1,27 @@
+{
+ "_id": "v4FyC4WNlbg6n4OJ",
+ "_key": "!items!v4FyC4WNlbg6n4OJ",
+ "name": "Improved Grapple",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Maneuvers</em></p><p><strong>Prerequisites:</strong> Dex 13, Glíma</p><p><strong>Benefit:</strong> As above</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 840,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Maneuvers"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "_id": "tAUUD5YVZy5TvfCY",
+ "_key": "!items!tAUUD5YVZy5TvfCY",
+ "name": "Iron Rim",
+ "type": "feat",
+ "img": "icons/sundries/scrolls/scroll-runed-brown-purple.webp",
+ "system": {
+  "description": {
+   "value": "<p><em>Combat feat · Shields</em></p><p><strong>Prerequisites:</strong> Shield proficiency</p><p><strong>Benefit:</strong> +2 Block value on every shield you use</p>"
+  },
+  "subType": "feat"
+ },
+ "folder": "OCF47kQwqq8hxnAH",
+ "sort": 610,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "featType": "combat",
+   "group": "Shields"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "_id": "2gL4Kj1Q1OZPeAQg",
+ "_key": "!items!2gL4Kj1Q1OZPeAQg",
+ "name": "Tinder fungus (box)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 1 cp</p><p><strong>Notes:</strong> +2 to light fires in wet weather</p>"
+  },
+  "price": 0.01,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "ez8viK8DfVpUCUxZ",
+ "sort": 101,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Saga-age gear"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

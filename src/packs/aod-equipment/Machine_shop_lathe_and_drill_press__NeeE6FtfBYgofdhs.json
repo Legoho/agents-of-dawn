@@ -1,0 +1,31 @@
+{
+ "_id": "NeeE6FtfBYgofdhs",
+ "_key": "!items!NeeE6FtfBYgofdhs",
+ "name": "Machine shop (lathe and drill press)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>3,000 gp. Workshop for Engineering; builds Tier 2 parts. Tech: Tier 2 (Rune-engines, machine tools) · Engineering DC 22 · steam or rune-engine</p>"
+  },
+  "price": 3000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "4FFaP5dzCgX0GlgT",
+ "sort": 196,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made kits",
+   "tech": "Tier 2 (Rune-engines, machine tools) · Engineering DC 22 · steam or rune-engine",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

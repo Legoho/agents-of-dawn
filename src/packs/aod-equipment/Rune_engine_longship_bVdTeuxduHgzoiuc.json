@@ -1,0 +1,31 @@
+{
+ "_id": "bVdTeuxduHgzoiuc",
+ "_key": "!items!bVdTeuxduHgzoiuc",
+ "name": "Rune-engine longship",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>10,000 gp beyond the hull. A snekkja with a carved rune-engine turning a screw; 8 mph with no rowers. Steered with Vehicles; a Bug stalls the engine. Tech: Tier 2 (Rune-engines, rune-engine) · Engineering DC 22 + a Rune Carver's work · rune-engine</p>"
+  },
+  "price": 10000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 311,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats",
+   "tech": "Tier 2 (Rune-engines, rune-engine) · Engineering DC 22 + a Rune Carver's work · rune-engine",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

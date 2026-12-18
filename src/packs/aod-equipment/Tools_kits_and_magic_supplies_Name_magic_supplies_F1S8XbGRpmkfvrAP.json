@@ -1,0 +1,16 @@
+{
+ "_id": "F1S8XbGRpmkfvrAP",
+ "_key": "!folders!F1S8XbGRpmkfvrAP",
+ "name": "Tools, kits and magic supplies — Name magic supplies",
+ "type": "Item",
+ "folder": null,
+ "sorting": "m",
+ "sort": 177,
+ "color": null,
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

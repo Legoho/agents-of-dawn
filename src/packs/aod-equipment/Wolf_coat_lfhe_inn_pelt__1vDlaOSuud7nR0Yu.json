@@ -1,0 +1,35 @@
+{
+ "_id": "1vDlaOSuud7nR0Yu",
+ "_key": "!items!1vDlaOSuud7nR0Yu",
+ "name": "Wolf-coat (úlfheðinn pelt)",
+ "type": "equipment",
+ "img": "icons/equipment/chest/breastplate-scale-grey.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 30 gp</p><p><strong>Category:</strong> Light</p><p><strong>AC:</strong> +2</p><p><strong>Max Dex:</strong> +5</p><p><strong>ACP:</strong> −1</p><p><strong>Speed:</strong> 30 ft</p><p><strong>Weight:</strong> 15 lb</p>"
+  },
+  "subType": "armor",
+  "armor": {
+   "value": 2,
+   "dex": 5,
+   "acp": 1
+  },
+  "price": 30.0,
+  "weight": {
+   "value": 15.0
+  }
+ },
+ "folder": "ZFzzIcRMgt1vC6sm",
+ "sort": 58,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Armour"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

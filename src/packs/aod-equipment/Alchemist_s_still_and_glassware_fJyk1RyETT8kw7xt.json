@@ -1,0 +1,31 @@
+{
+ "_id": "fJyk1RyETT8kw7xt",
+ "_key": "!items!fJyk1RyETT8kw7xt",
+ "name": "Alchemist's still and glassware",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p>150 gp; 30 lb. Proper kit for Science (chemistry); workshop if set up in a hall. Tech: Tier 1 (Forge-dawn, distillation) · Science DC 18 · fire</p>"
+  },
+  "price": 150.0,
+  "weight": {
+   "value": 30.0
+  }
+ },
+ "folder": "4FFaP5dzCgX0GlgT",
+ "sort": 194,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Dawn-made kits",
+   "tech": "Tier 1 (Forge-dawn, distillation) · Science DC 18 · fire",
+   "copy": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

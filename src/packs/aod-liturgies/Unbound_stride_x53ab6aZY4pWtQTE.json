@@ -1,0 +1,29 @@
+{
+ "_id": "x53ab6aZY4pWtQTE",
+ "_key": "!items!x53ab6aZY4pWtQTE",
+ "name": "Unbound stride",
+ "type": "spell",
+ "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Effect:</strong> Move and attack normally despite magic that hinders movement, for 10 min / level [freedom of movement]</p><p><strong>Lists:</strong> G W · O4 · S4</p><p><strong>Priesthood:</strong> All</p>"
+  },
+  "level": 4
+ },
+ "folder": "xStahmmUOz97HkNW",
+ "sort": 67,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "tradition": "divine",
+   "lists": "G W · O4 · S4",
+   "priesthood": "all",
+   "canon": null
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

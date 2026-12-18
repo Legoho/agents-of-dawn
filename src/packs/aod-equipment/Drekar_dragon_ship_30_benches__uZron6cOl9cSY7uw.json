@@ -1,0 +1,29 @@
+{
+ "_id": "uZron6cOl9cSY7uw",
+ "_key": "!items!uZron6cOl9cSY7uw",
+ "name": "Drekar (dragon ship, 30+ benches)",
+ "type": "loot",
+ "img": "icons/containers/bags/pack-leather-brown.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 15,000 gp</p><p><strong>Crew:</strong> 60–80</p><p><strong>Passengers:</strong> 30</p><p><strong>Speed:</strong> 4 mph oar, 7 mph sail</p><p><strong>Notes:</strong> A king's ship; carved prow frightens land-spirits (take it down near home shores)</p>"
+  },
+  "price": 15000.0,
+  "weight": {
+   "value": 0
+  }
+ },
+ "folder": "G7Lxth3OLHJqXeHl",
+ "sort": 303,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Ships and boats"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}

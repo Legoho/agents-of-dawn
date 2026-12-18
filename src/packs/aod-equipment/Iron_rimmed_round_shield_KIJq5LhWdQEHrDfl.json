@@ -1,0 +1,34 @@
+{
+ "_id": "KIJq5LhWdQEHrDfl",
+ "_key": "!items!KIJq5LhWdQEHrDfl",
+ "name": "Iron-rimmed round shield",
+ "type": "equipment",
+ "img": "icons/equipment/chest/breastplate-scale-grey.webp",
+ "system": {
+  "description": {
+   "value": "<p><strong>Cost:</strong> 15 gp</p><p><strong>AC:</strong> +2</p><p><strong>Hardness:</strong> 7</p><p><strong>Shield HP:</strong> 25</p><p><strong>Block:</strong> 7</p><p><strong>ACP:</strong> −1</p><p><strong>Weight:</strong> 13 lb</p>"
+  },
+  "subType": "shield",
+  "armor": {
+   "value": 2,
+   "acp": 1
+  },
+  "price": 15.0,
+  "weight": {
+   "value": 13.0
+  }
+ },
+ "folder": "3f3Xj6ED5x1HLchj",
+ "sort": 80,
+ "effects": [],
+ "flags": {
+  "agents-of-dawn": {
+   "section": "Shields"
+  }
+ },
+ "_stats": {
+  "coreVersion": "14.371",
+  "systemId": "pf1",
+  "systemVersion": "12.0"
+ }
+}
