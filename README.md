@@ -18,8 +18,8 @@ Then enable **Agents of Dawn** in a Pathfinder 1e world under *Manage Modules*. 
 ## Releasing a new version
 
 1. Commit your changes. Compendium contents live as JSON in `src/packs/`; the database files in `packs/` are built during the release and never committed.
-2. On GitHub, publish a release with a tag like `v0.1.2`.
-3. The *Release* workflow sets the version and download link in `module.json`, builds the compendiums, and attaches `module.json` and `agents-of-dawn.zip` to the release.
+2. Push a tag like `v0.1.2` (`git tag v0.1.2 && git push origin v0.1.2`), or publish a GitHub release with that tag.
+3. The *Release* workflow creates the release if needed, sets the version and download link in `module.json`, builds the compendiums, and attaches `module.json` and `agents-of-dawn.zip` to the release.
 
 To build the compendiums locally: `npm install`, then `npm run build:packs`.
 
